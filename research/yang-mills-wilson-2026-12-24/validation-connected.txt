@@ -1,0 +1,18 @@
+test_centered_correlation_improves_density_bound (connected_certificate.Tests.test_centered_correlation_improves_density_bound) ... ok
+test_certificate_reference_forms (connected_certificate.Tests.test_certificate_reference_forms) ... ok
+test_certificates_for_connected_sizes (connected_certificate.Tests.test_certificates_for_connected_sizes) ... ok
+test_kernel_against_independent_edge_enumeration (connected_certificate.Tests.test_kernel_against_independent_edge_enumeration) ... ok
+test_perron_certificate_on_known_ground_vector (connected_certificate.Tests.test_perron_certificate_on_known_ground_vector) ... ok
+test_rounding_is_outward (connected_certificate.Tests.test_rounding_is_outward) ... ok
+test_shared_edge_couples_fluxes (connected_certificate.Tests.test_shared_edge_couples_fluxes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.201s
+
+OK
+
+18 exact rational parameter certificates generated: n=2,3,4, s=1/2,1/3,1/5, b=1,4.
+Smallest outward-rounded gamma lower: 0.47683638
+Smallest outward-rounded kappa lower: 0.97986732
+Largest outward-rounded squared operator norm upper: 0.53276361
+These are finite Z2 spatial ladder certificate bounds, not continuum evidence.

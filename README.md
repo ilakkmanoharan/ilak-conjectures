@@ -20,3 +20,7 @@ A public research record for conjectures, exact reductions, conditional hypothes
 Proof status is declaration-specific: **Lean checked**, **paper proof**, **conditional reduction**, **finite experimental evidence**, **conjecture** and **physical hypothesis**. Independent review remains distinct from a successful kernel check. All universal Collatz and fractal-cycle-entry conjectures remain open. The catalogue gives a shared arithmetic framework, not proof that the universe is elliptical.
 
 Original source files preserve rights notices and attribution. Individual paper licenses are in their metadata; no new blanket license applies. Private PR descriptions, reviewer discussions and third-party source code are not bulk republished. Source PR links preserve attribution and live states. The public archive is a dated snapshot, not a Jira synchronization.
+
+## Yang–Mills Wilson physical-scale research
+
+- [Research draft and milestones](research/yang-mills-wilson-2026-12-24/README.md) · [physical-scale separator certificate](research/yang-mills-wilson-2026-12-24/PhysicalScaleBlocks.md) · [PR provenance and routing](research/yang-mills-wilson-2026-12-24/PR-PROVENANCE.md). Conditional analytic results, restricted scalar formal proofs and finite calibrations; actual uniform compact-group continuum estimates and full reconstruction remain open.
