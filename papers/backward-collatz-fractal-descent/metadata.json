@@ -1,0 +1,89 @@
+{
+  "slug": "backward-collatz-fractal-descent",
+  "title": "The Backward Collatz Fractal and the Problem of Descent",
+  "abstract": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent. A successful finite parity prefix certifies an entire arithmetic progression when its least eligible member descends. A bounded infinite surviving branch would give a positive integer that never descends. Exact computation finds 283 certified classes for 4,096 frontier starts, with precision from 1 to 105 bits. Lean 4.33.1 checks the lifting law, certificate equivalence, bounded-survivor implication, and two frontier progressions. Universal descent remains open. Version 3 establishes, in Lean, surviving classes whose least representatives stay fixed for arbitrarily many refinements, excluding a uniform waiting time for representative growth. Version 4 gives a Lean-verified exit bound from the representative and its odd-step count, and proves that universal success of this test is equivalent to universal convergence.",
+  "articleType": "Technical Note",
+  "version": 4,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-12-07",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "Collatz conjecture",
+    "inverse tree",
+    "discrete dynamics",
+    "number theory",
+    "Lean 4"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA"
+    }
+  ],
+  "manuscriptFile": "manuscript-v4.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-12-07",
+      "summary": "Initial preprint with the inverse-tree analysis, Lean audit, and exact-integer scan."
+    },
+    {
+      "version": 2,
+      "manuscriptFile": "manuscript-v2.md",
+      "commit": "content-v2",
+      "createdAt": "2026-12-07",
+      "summary": "Adds growing-precision descent certificates, exact sieve data, and Lean-checked bounded-survivor and frontier results."
+    },
+    {
+      "version": 3,
+      "manuscriptFile": "manuscript-v3.md",
+      "commit": "content-v3",
+      "createdAt": "2026-12-07",
+      "summary": "Adds the Lean-verified plateau theorem, a 256-case exact scan, and a comparison with observed first descent."
+    },
+    {
+      "version": 4,
+      "manuscriptFile": "manuscript-v4.md",
+      "commit": "content-v4",
+      "createdAt": "2026-12-07",
+      "summary": "Adds the representative-dependent exit test, the 11h bound after reaching 1, the formal equivalence, and exact experiments."
+    }
+  ],
+  "repositoryLinks": [
+    {
+      "label": "Paper (PDF)",
+      "href": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+    },
+    {
+      "label": "Lean and computational artifacts",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent"
+    },
+    {
+      "label": "Interactive tree and orbit simulation",
+      "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#backward-fractal"
+    },
+    {
+      "label": "LeftToSolve problem brief",
+      "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt"
+    },
+    {
+      "label": "CCC bibliography",
+      "href": "https://ccchallenge.org/#Manoharan2026j"
+    },
+    {
+      "label": "BackwardCollatz.lean",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/BackwardCollatz.lean"
+    },
+    {
+      "label": "ResidueDescent.lean",
+      "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/ResidueDescent.lean"
+    }
+  ]
+}
