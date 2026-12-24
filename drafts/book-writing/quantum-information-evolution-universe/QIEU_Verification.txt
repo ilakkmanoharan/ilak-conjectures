@@ -1,0 +1,35 @@
+QIEU FORMAL VERIFICATION REPORT
+Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6)
+Compiler run: exit status 0; 29 theorem declarations across 22 modules.
+Axiom audit: only standard Lean foundations (propext, Quot.sound, Classical.choice) or no axioms. No sorryAx.
+Scope: finite/symbolic certificates, not verification of the physical QIEU ontology or continuum claims.
+
+'QIEU.q01_left_restriction' depends on axioms: [propext, Quot.sound]
+'QIEU.q01_right_restriction' depends on axioms: [propext, Quot.sound]
+'QIEU.q02_light_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEU.q03_traveling_wave' depends on axioms: [propext, Quot.sound]
+'QIEU.q04_dark_mode' depends on axioms: [propext, Quot.sound]
+'QIEU.q05_energy_conservation' depends on axioms: [propext]
+'QIEU.q06_counterpropagating' depends on axioms: [propext, Quot.sound]
+'QIEU.q06_single_null' depends on axioms: [propext]
+'QIEU.q07_sector_invariance' does not depend on any axioms
+'QIEU.q08_discrete_wave' depends on axioms: [propext, Quot.sound]
+'QIEU.q09_triangle' does not depend on any axioms
+'QIEU.q10_scale' depends on axioms: [propext, Quot.sound]
+'QIEU.q11_null_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEU.q12_deficit_difference' depends on axioms: [propext, Quot.sound]
+'QIEU.q13_conservation_constraint' does not depend on any axioms
+'QIEU.q14_measurement_partition' depends on axioms: [propext]
+'QIEU.q15_access_equivalence' does not depend on any axioms
+'QIEU.q16_record_consistency' does not depend on any axioms
+'QIEU.q17_branch_count' depends on axioms: [propext]
+'QIEU.q18_coarse_idempotence' does not depend on any axioms
+'QIEU.q19_reaction_conservation' depends on axioms: [propext, Quot.sound]
+'QIEU.q20_noninjective_sensor' does not depend on any axioms
+'QIEU.q21_dense_size' depends on axioms: [propext, Quot.sound]
+'QIEU.q22_observational_equivalence' does not depend on any axioms
+'QIEU.q01_bell_not_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEU.q02_hadamard_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEU.q02_hadamard_twice' depends on axioms: [propext, Quot.sound]
+'QIEU.q14_interference' does not depend on any axioms
+'QIEU.q11_boost_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]

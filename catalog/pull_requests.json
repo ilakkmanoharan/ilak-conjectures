@@ -160,6 +160,46 @@
     "updated": "2026-12-23T02:29:48Z"
   },
   {
+    "repository": "ilakkmanoharan/cslib-frontier",
+    "number": 1,
+    "title": "feat(CNF): archive the anchored selector residual proof",
+    "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/1",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:20:18Z",
+    "updated": "2026-12-17T00:20:18Z"
+  },
+  {
+    "repository": "ilakkmanoharan/cslib-frontier",
+    "number": 2,
+    "title": "feat(CNF): archive the exhaustive selector-cache cardinality proof",
+    "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/2",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:20:22Z",
+    "updated": "2026-12-17T00:20:22Z"
+  },
+  {
+    "repository": "ilakkmanoharan/cslib-frontier",
+    "number": 3,
+    "title": "feat(MarkovChain): characterize existence of a unique factor chain",
+    "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/3",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-23T21:02:34Z",
+    "updated": "2026-12-23T21:04:32Z"
+  },
+  {
+    "repository": "ilakkmanoharan/cslib-frontier",
+    "number": 4,
+    "title": "feat(CNF): prove restrictBy equality under boundary agreement",
+    "url": "https://github.com/ilakkmanoharan/cslib-frontier/pull/4",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-23T21:03:28Z",
+    "updated": "2026-12-23T21:06:09Z"
+  },
+  {
     "repository": "ilakkmanoharan/FractalDynamicsAtlas",
     "number": 19,
     "title": "[FDA-016] Physical geometry and falsifiability",
@@ -1428,6 +1468,616 @@
     "status": "merged",
     "created": "2026-12-24T21:42:03Z",
     "updated": "2026-12-24T21:43:15Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 1,
+    "title": "Review the synchronized Collatz Archive port",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/1",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-15T23:07:03Z",
+    "updated": "2026-12-15T23:07:03Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 2,
+    "title": "Review well-founded orbit entry in the Mathlib fork",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/2",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:20:57Z",
+    "updated": "2026-12-17T00:20:57Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 3,
+    "title": "Review orbit injectivity on nonperiodic iterates in the Mathlib fork",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/3",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:21:01Z",
+    "updated": "2026-12-17T00:21:01Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 4,
+    "title": "Review least and greatest elements of directed intersections",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/4",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:26:38Z",
+    "updated": "2026-12-17T00:26:38Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 5,
+    "title": "Review when delaying the start preserves the first hitting time",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/5",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:26:44Z",
+    "updated": "2026-12-17T00:26:44Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 6,
+    "title": "Review iteration at a Birkhoff sum of variable step lengths",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/6",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:26:52Z",
+    "updated": "2026-12-17T00:26:52Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 7,
+    "title": "Review the ordered-ring endpoint bound for geometric sums",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/7",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:26:57Z",
+    "updated": "2026-12-17T00:26:57Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 8,
+    "title": "Review geometric-sum expansion of a constant affine recurrence",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/8",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:27:00Z",
+    "updated": "2026-12-17T00:27:00Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 9,
+    "title": "Review periodic entry from infinitely many finite-set visits",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/9",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:27:05Z",
+    "updated": "2026-12-17T00:27:05Z"
+  },
+  {
+    "repository": "ilakkmanoharan/mathlib4",
+    "number": 10,
+    "title": "Review initial congruence from orbit residues in the Mathlib fork",
+    "url": "https://github.com/ilakkmanoharan/mathlib4/pull/10",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:27:54Z",
+    "updated": "2026-12-17T00:27:54Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 1,
+    "title": "Lean checks for adaptive SAT splitting and renaming caches",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-05T20:28:49Z",
+    "updated": "2026-12-17T22:50:46Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 2,
+    "title": "Lean-verified witness recovery for fixed-order SAT",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/2",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-09T09:04:01Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 3,
+    "title": "Lean-verified bound on distinguishable R2.H3 prefixes",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/3",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-09T09:44:06Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 4,
+    "title": "Lean-checked proof of the proposed bounded-replay step R2.H3.R2.H3.",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/4",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-09T10:22:14Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 5,
+    "title": "Collatz research: Lean-verified orbit-intersection sieve modulo 4608",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/5",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-10T01:56:58Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 6,
+    "title": "Exact descent after three expansions in the ternary seven-cycle map",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-14T21:42:04Z",
+    "updated": "2026-12-17T22:50:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 7,
+    "title": "Recover exact seed classes from repeated residue factors",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-14T21:50:52Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 8,
+    "title": "Lean foundations for residue-affine descent and survivor stabilization",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-14T22:00:23Z",
+    "updated": "2026-12-17T23:03:21Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 9,
+    "title": "Hilbert octant research: prove initial basin through its boundary",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-15T10:36:24Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 10,
+    "title": "Hilbert curve research: expand the fixed-seven recurrence with varying corrections",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-15T10:49:23Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 11,
+    "title": "Record identity-return progressions for residue-affine maps",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/11",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-15T10:52:00Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 12,
+    "title": "Collatz research: certify arbitrarily long residue representative plateaus",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-15T11:09:06Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 13,
+    "title": "Hilbert octant research: formalize the full strict initial basin",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-15T11:38:42Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 14,
+    "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-15T23:00:00Z",
+    "updated": "2026-12-17T22:56:09Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 15,
+    "title": "Formalize finite Collatz parity words and exact survival thresholds",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/15",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-16T02:55:15Z",
+    "updated": "2026-12-17T22:50:46Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 16,
+    "title": "UAC-034–035 research evidence: finite total-variation error bounds",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/16",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-16T20:43:54Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 17,
+    "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/17",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-16T20:46:34Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 18,
+    "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/18",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-16T21:11:54Z",
+    "updated": "2026-12-17T22:56:45Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 19,
+    "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/19",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-16T21:11:59Z",
+    "updated": "2026-12-17T22:50:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 20,
+    "title": "Review the checked mo-302997 Frobenius perturbation proof in the fork",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/20",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:22:36Z",
+    "updated": "2026-12-17T00:22:36Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 21,
+    "title": "Review the UAC-086–088 symbolic Collatz evidence in the fork",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/21",
+    "visibility": "public author fork",
+    "status": "open draft",
+    "created": "2026-12-17T00:22:42Z",
+    "updated": "2026-12-17T01:42:14Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 22,
+    "title": "Backport the JSON-aware proof-checker test fixture",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/22",
+    "visibility": "public author fork",
+    "status": "merged",
+    "created": "2026-12-17T05:01:00Z",
+    "updated": "2026-12-17T06:02:01Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 23,
+    "title": "Avoid a GNU awk reserved name in the hold filter",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/23",
+    "visibility": "public author fork",
+    "status": "merged",
+    "created": "2026-12-17T05:21:53Z",
+    "updated": "2026-12-17T06:22:48Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 24,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1.R1",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/24",
+    "visibility": "public author fork",
+    "status": "closed, not merged",
+    "created": "2026-12-17T22:46:58Z",
+    "updated": "2026-12-17T22:54:41Z"
+  },
+  {
+    "repository": "ilakkmanoharan/open-math-agents",
+    "number": 25,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1.R1",
+    "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/25",
+    "visibility": "public author fork",
+    "status": "open for review",
+    "created": "2026-12-17T22:54:50Z",
+    "updated": "2026-12-17T22:55:05Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 1,
+    "title": "SG-05 — Einstein–Rosen embedding has a minimum throat",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/1",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:16Z",
+    "updated": "2026-12-24T20:31:37Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 2,
+    "title": "SG-03 — Finite metric comparison and distance distortion",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/2",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:19Z",
+    "updated": "2026-12-24T20:31:42Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 3,
+    "title": "SG-02 — Sinusoidal wrinkle length and asymptotic bound",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/3",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:31Z",
+    "updated": "2026-12-24T20:31:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 4,
+    "title": "SG-04 — Schwarzschild horizon algebra and sign regimes",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/4",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:31Z",
+    "updated": "2026-12-24T20:31:52Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 5,
+    "title": "SG-07 — Throat shape does not imply a black-hole horizon",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/5",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:35Z",
+    "updated": "2026-12-24T20:31:59Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 6,
+    "title": "SG-06 — Spatial bridge versus future-directed causal reachability",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/6",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:36Z",
+    "updated": "2026-12-24T20:31:22Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 7,
+    "title": "SG-01 — Projection versus intrinsic path length",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/7",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:40Z",
+    "updated": "2026-12-24T20:32:03Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 8,
+    "title": "SG-10 — Dimension stability under nonsingular metric changes",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/8",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:24:53Z",
+    "updated": "2026-12-24T20:32:08Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 9,
+    "title": "SG-09 — Recursive metric distortion and product control",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/9",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:04Z",
+    "updated": "2026-12-24T20:31:47Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 10,
+    "title": "SG-08 — Traversability, flare-out and null energy condition",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/10",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:04Z",
+    "updated": "2026-12-24T20:31:12Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 11,
+    "title": "SG-12 — Scale-dependent spectral dimension of multiscale metric models",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/11",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:07Z",
+    "updated": "2026-12-24T20:31:17Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 12,
+    "title": "SG-11 — Singular dimension collapse versus smooth wrinkles",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/12",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:10Z",
+    "updated": "2026-12-24T20:32:13Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 13,
+    "title": "SG-13 — Lensing, gravitational delay and geometry identifiability",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/13",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:21Z",
+    "updated": "2026-12-24T20:31:38Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 14,
+    "title": "SG-15 — Wrinkle arc-length experiment and reproducible tests",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/14",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:21Z",
+    "updated": "2026-12-24T20:31:27Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 15,
+    "title": "SG-14 — Cosmological proper distance and slice dependence",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/15",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-22T22:25:24Z",
+    "updated": "2026-12-24T20:32:18Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 16,
+    "title": "RS-10 — Lensing: multiscale perturbations versus mass-sheet degeneracy",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/16",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:50:46Z",
+    "updated": "2026-12-24T20:50:46Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 17,
+    "title": "RS-06 — Multiscale conformal curvature with controlled distances",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/17",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:50:58Z",
+    "updated": "2026-12-24T20:50:58Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 18,
+    "title": "RS-07 — Conformal causal invariance and directed reachability",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/18",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:04Z",
+    "updated": "2026-12-24T20:51:04Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 19,
+    "title": "RS-02 — Summable metric perturbations and a nondegenerate limit",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/19",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:05Z",
+    "updated": "2026-12-24T20:51:05Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 20,
+    "title": "RS-01 — Recursive graph refinement and coarse-distance invariants",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/20",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:05Z",
+    "updated": "2026-12-24T20:51:05Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 21,
+    "title": "RS-09 — Singular collapse of a compact product and its GH bound",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/21",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:09Z",
+    "updated": "2026-12-24T20:51:09Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 22,
+    "title": "RS-04 — Separate Hausdorff, volume-growth and spectral dimension",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/22",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:09Z",
+    "updated": "2026-12-24T20:51:09Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 23,
+    "title": "RS-11 — Falsification protocol and research roadmap",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/23",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:10Z",
+    "updated": "2026-12-24T20:51:10Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 24,
+    "title": "RS-05 — Sierpinski gasket recursive diffusion experiment",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/24",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:12Z",
+    "updated": "2026-12-24T20:51:12Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 25,
+    "title": "RS-03 — Snowflake metric: same topology, different Hausdorff dimension",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/25",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:17Z",
+    "updated": "2026-12-24T20:51:17Z"
+  },
+  {
+    "repository": "ilakkmanoharan/SpacetimeGeometryLab",
+    "number": 26,
+    "title": "RS-08 — Horizon changes require more than conformal wrinkles",
+    "url": "https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/26",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T20:51:23Z",
+    "updated": "2026-12-24T20:51:23Z"
   },
   {
     "repository": "leanprover-community/mathlib4",

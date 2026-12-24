@@ -1,4 +1,10 @@
-# Publication register — 94 existing SciLayer preprints
+# Publication register — 95 SciLayer preprints
+
+Includes the new Phase 2 paper published December 24, 2026, plus the byte-identical archive of 94 prior papers.
+
+- **Exact Survivor Trees, Exceptional Adic Sets, and Coupled Dynamics in the Collatz–Fractal Atlas** — 2026-12-24, v1, all rights reserved. [SciLayer](https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling) · [Manuscript](research/fractal-atlas-phase2/paper.md) · [PDF](research/fractal-atlas-phase2/paper.pdf)
+
+## Historical catalogue
 
 Source: [author profile](https://sci-layer.vercel.app/authors/0009-0008-8073-5416), and matched original metadata from the author's public SciLayer repository. The existing license of each manuscript is preserved, not superseded by a repository-wide license. A preprint is not a peer-reviewed acceptance or a proof of any open conjecture. The source blob SHA records the snapshot.
 

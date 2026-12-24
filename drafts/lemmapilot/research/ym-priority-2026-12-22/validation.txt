@@ -1,0 +1,17 @@
+test_error_floor (test_priority.PriorityTests.test_error_floor) ... ok
+test_excitation_tail (test_priority.PriorityTests.test_excitation_tail) ... ok
+test_fourier_constants (test_priority.PriorityTests.test_fourier_constants) ... ok
+test_geometric_band_bound (test_priority.PriorityTests.test_geometric_band_bound) ... ok
+test_open_endpoint (test_priority.PriorityTests.test_open_endpoint) ... ok
+test_operator_margin (test_priority.PriorityTests.test_operator_margin) ... ok
+test_row_only_not_hilbert_bound (test_priority.PriorityTests.test_row_only_not_hilbert_bound) ... ok
+test_slow_spectral_component (test_priority.PriorityTests.test_slow_spectral_component) ... ok
+test_two_sided_weighted (test_priority.PriorityTests.test_two_sided_weighted) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.012s
+
+OK
+
+Lean toolchain: unavailable
+Lake: unavailable

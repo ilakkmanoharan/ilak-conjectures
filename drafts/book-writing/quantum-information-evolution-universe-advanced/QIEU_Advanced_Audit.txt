@@ -1,0 +1,48 @@
+QIEU ADVANCED FORMAL VERIFICATION
+Lean 4.33.1; successful compile of both original and supplementary sources.
+41 new theorem declarations; 29 original; 70 total across both files.
+No sorry, admit, custom axioms or native_decide in the supplementary source.
+Axiom audit: standard propext, Quot.sound, Classical.choice or none.
+Scope: exact finite and algebraic certificates, not proof of the QIEU physical ontology.
+
+'QIEUAdvanced.normSq_nonnegative' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.complex_norm_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.conjugation_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.unit_phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.complex_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.determinant_product_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.bell_nonproduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.hadamard_scaled_unitarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.hadamard_square' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.x_unitarity' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.z_unitarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.s_unitarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.tensor_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.cnot_norm' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.cnot_involution' does not depend on any axioms
+'QIEUAdvanced.bell_preparation' does not depend on any axioms
+'QIEUAdvanced.bell_equal_outcomes' does not depend on any axioms
+'QIEUAdvanced.marginal_partition' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.xB_no_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.hB_no_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.hB_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.local_chsh_bound' does not depend on any axioms
+'QIEUAdvanced.rational_axis_normalization' does not depend on any axioms
+'QIEUAdvanced.rational_chsh_violation' does not depend on any axioms
+'QIEUAdvanced.dirac_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.weighted_dark_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.triangulated_gauss_bonnet' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.flux_cancel' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.branching_weight_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.repeated_observational_equivalence' depends on axioms: [propext]
+'QIEUAdvanced.hB_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.xB_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.rotate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.bell_correlations' does not depend on any axioms
+'QIEUAdvanced.bell_chsh_exact' does not depend on any axioms
+'QIEUAdvanced.bell_chsh_exceeds_local' does not depend on any axioms
+'QIEUAdvanced.mixture_chsh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QIEUAdvanced.rotate_zero' depends on axioms: [propext]
+'QIEUAdvanced.walk_support' depends on axioms: [propext, Quot.sound]
+'QIEUAdvanced.walkN_support' depends on axioms: [propext, Quot.sound]

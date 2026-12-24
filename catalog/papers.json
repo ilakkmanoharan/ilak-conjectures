@@ -3613,5 +3613,39 @@
     "archivedPath": "papers/world-as-graph-database-distributed-robotic-intelligence/manuscript.md",
     "sourceBlob": "a867d2bb34fbed419e7ed581f395e772071ba544",
     "repositoryLinks": []
+  },
+  {
+    "slug": "collatz-fractal-atlas-survivor-entropy-coupling",
+    "title": "Exact Survivor Trees, Exceptional Adic Sets, and Coupled Dynamics in the Collatz–Fractal Atlas",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-24",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-fractal-atlas-survivor-entropy-coupling",
+    "archivedPath": "research/fractal-atlas-phase2/paper.md",
+    "sourceBlob": "fae651381fd9c58b2c435ecab500a51595498e4e",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-fractal-atlas-survivor-entropy-coupling/paper.pdf"
+      },
+      {
+        "label": "Public research archive and manuscript",
+        "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/paper.md"
+      },
+      {
+        "label": "Lean source",
+        "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/FractalDynamicsAtlas.lean"
+      },
+      {
+        "label": "Reproduce exact finite experiments",
+        "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/experiments/phase2.py"
+      },
+      {
+        "label": "Finite experiment evidence",
+        "href": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/research/fractal-atlas-phase2/experiments/phase2-evidence.json"
+      }
+    ]
   }
 ]

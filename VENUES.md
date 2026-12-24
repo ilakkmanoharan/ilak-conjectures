@@ -1,6 +1,6 @@
 # External venue register and submission policy
 
-These links come from the author's public article metadata, not a claim of fresh submission or acceptance. Exact PR status is in [PULL_REQUESTS.md](PULL_REQUESTS.md). For papers with several versions/venues, preserve the DOI and use version updates rather than submitting identical research again.
+Newly published and live-verified: [Phase 2 Collatz–Fractal Atlas](https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling) · [PDF](https://sci-layer.vercel.app/papers/collatz-fractal-atlas-survivor-entropy-coupling/paper.pdf). Existing links below come from the author's public article metadata, not claims of newly submitted or newly accepted records. Exact PR status is in [PULL_REQUESTS.md](PULL_REQUESTS.md). For papers with several versions/venues, preserve the DOI and use version updates rather than submitting identical research again.
 
 ## Collatz Conjecture Challenge (CCC)
 

@@ -1,0 +1,20 @@
+test_escape_to_infinite_energy_compactifies_at_zero (test_wilson.WilsonCalibrations.test_escape_to_infinite_energy_compactifies_at_zero) ... ok
+test_excitation_positive_moment_certificate (test_wilson.WilsonCalibrations.test_excitation_positive_moment_certificate) ... ok
+test_rare_joint_probability_not_uniform_row_bound (test_wilson.WilsonCalibrations.test_rare_joint_probability_not_uniform_row_bound) ... ok
+test_su2_character_coefficients_positive_and_nested (test_wilson.WilsonCalibrations.test_su2_character_coefficients_positive_and_nested) ... ok
+test_su2_finite_rank_ratio_certificates (test_wilson.WilsonCalibrations.test_su2_finite_rank_ratio_certificates) ... ok
+test_su2_tensor_dimension_and_parity (test_wilson.WilsonCalibrations.test_su2_tensor_dimension_and_parity) ... ok
+test_thermal_trace_degeneracy_despite_norm_gap (test_wilson.WilsonCalibrations.test_thermal_trace_degeneracy_despite_norm_gap) ... ok
+test_z2_gauge_flux_sector_positive (test_wilson.WilsonCalibrations.test_z2_gauge_flux_sector_positive) ... ok
+test_z2_periodic_trace_matches_direct_temporal_link_integral (test_wilson.WilsonCalibrations.test_z2_periodic_trace_matches_direct_temporal_link_integral) ... ok
+test_z2_wilson_kernel_symmetry_and_gauge_invariance (test_wilson.WilsonCalibrations.test_z2_wilson_kernel_symmetry_and_gauge_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.521s
+
+OK
+
+SU(2) one-loop, normalized kinetic ratio rigorous rational upper bound, D=32; decimals displayed approximately:
+beta=1/2: q_bound≈0.123717928278; scaled tail≤1.3607e-47
+beta=2: q_bound≈0.433127426722; scaled tail≤1.0511e-27
+beta=5: q_bound≈0.719340581364; scaled tail≤1.5718e-14

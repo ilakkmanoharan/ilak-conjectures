@@ -6,9 +6,11 @@ A public research record for conjectures, exact reductions, conditional hypothes
 
 ## Explore
 
-- [94 published preprints](PAPERS.md) — original text and metadata of the author’s SciLayer records, existing licenses and canonical sources.
-- [288 authored GitHub PR records](PULL_REQUESTS.md) — including drafts, merged, closed and open; private links stay access-controlled.
+- [95 published preprints](PAPERS.md) — 94 historical original texts and metadata, plus the new Phase 2 manuscript, existing licenses and canonical sources.
+- [353 authored GitHub PR records](PULL_REQUESTS.md) — including drafts, merged, closed and open; private links stay access-controlled.
+- [Additional research and draft source archive](DRAFTS.md) — 96 author-owned research, book and formal source files.
 - [External venues](VENUES.md) — CCC, alphaXiv, Zenodo, DeepMind, Mathlib, CSLib, TauCeti, LeftToSolve.
+- [Published Phase 2 SciLayer paper](https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling) · [PDF](https://sci-layer.vercel.app/papers/collatz-fractal-atlas-survivor-entropy-coupling/paper.pdf).
 - [Phase 2 research paper](research/fractal-atlas-phase2/paper.md) — 61 clock/map rows, 162,600 cross-checks, 47 rational entropy certificates and 2,400 coupling trials.
 - [Lean sources](research/fractal-atlas-phase2/FractalDynamicsAtlas.lean) · [exact experiment](research/fractal-atlas-phase2/experiments/phase2.py) · [evidence](research/fractal-atlas-phase2/experiments/phase2-evidence.json)
 - [Roadmap](ROADMAP.md) · [TauCeti roadmap draft for human review](submissions/tauceti-roadmap-draft.md).

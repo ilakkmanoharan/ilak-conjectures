@@ -1,6 +1,6 @@
 # Pull request register
 
-Snapshot: 2026-12-24. Status is GitHub state, not a proof-status assessment. Private source links require original access. A closed PR may have been rejected, superseded or withdrawn; a merged PR does not prove a headline conjecture. No reviewer comments, user data, or private repository code is copied here. Public contributor snapshots are linked rather than relicensed.
+Snapshot: 2026-12-24. GitHub state, not a proof-status assessment. Private source links require original access. A closed PR may have been rejected, superseded or withdrawn; a merged PR does not prove a headline conjecture. Public fork and upstream records are both retained (they may concern the same theorem). No reviewer comments or private discussion transcripts are mirrored.
 
 ## cslib-community/cslib-frontier (5)
 
@@ -26,6 +26,13 @@ Snapshot: 2026-12-24. Status is GitHub state, not a proof-status assessment. Pri
 - [#62: Formalize Syracuse inverse-word source injection and finite weight transfer](https://github.com/google-deepmind/formal-papers-2026/pull/62) — **open for review**
 - [#74: Formalize an odd-density criterion for Collatz convergence](https://github.com/google-deepmind/formal-papers-2026/pull/74) — **open for review**
 - [#76: Formalize supporting arithmetic for the Hilbert Collatz-type map](https://github.com/google-deepmind/formal-papers-2026/pull/76) — **open for review**
+
+## ilakkmanoharan/cslib-frontier (4)
+
+- [#1: feat(CNF): archive the anchored selector residual proof](https://github.com/ilakkmanoharan/cslib-frontier/pull/1) — **open draft**
+- [#2: feat(CNF): archive the exhaustive selector-cache cardinality proof](https://github.com/ilakkmanoharan/cslib-frontier/pull/2) — **open draft**
+- [#3: feat(MarkovChain): characterize existence of a unique factor chain](https://github.com/ilakkmanoharan/cslib-frontier/pull/3) — **open for review**
+- [#4: feat(CNF): prove restrictBy equality under boundary agreement](https://github.com/ilakkmanoharan/cslib-frontier/pull/4) — **open for review**
 
 ## ilakkmanoharan/FractalDynamicsAtlas (16)
 
@@ -168,6 +175,76 @@ Snapshot: 2026-12-24. Status is GitHub state, not a proof-status assessment. Pri
 
 - [#1: Archive SpacetimeGeometryLab SG-01–SG-15 research and verification](https://github.com/ilakkmanoharan/LemmaPilot-backup/pull/1) — **merged**
 - [#2: Archive Phase 2 — Recursive Spacetime Curvature and Spectral Dimension](https://github.com/ilakkmanoharan/LemmaPilot-backup/pull/2) — **merged**
+
+## ilakkmanoharan/mathlib4 (10)
+
+- [#1: Review the synchronized Collatz Archive port](https://github.com/ilakkmanoharan/mathlib4/pull/1) — **open draft**
+- [#2: Review well-founded orbit entry in the Mathlib fork](https://github.com/ilakkmanoharan/mathlib4/pull/2) — **open draft**
+- [#3: Review orbit injectivity on nonperiodic iterates in the Mathlib fork](https://github.com/ilakkmanoharan/mathlib4/pull/3) — **open draft**
+- [#4: Review least and greatest elements of directed intersections](https://github.com/ilakkmanoharan/mathlib4/pull/4) — **open draft**
+- [#5: Review when delaying the start preserves the first hitting time](https://github.com/ilakkmanoharan/mathlib4/pull/5) — **open draft**
+- [#6: Review iteration at a Birkhoff sum of variable step lengths](https://github.com/ilakkmanoharan/mathlib4/pull/6) — **open draft**
+- [#7: Review the ordered-ring endpoint bound for geometric sums](https://github.com/ilakkmanoharan/mathlib4/pull/7) — **open draft**
+- [#8: Review geometric-sum expansion of a constant affine recurrence](https://github.com/ilakkmanoharan/mathlib4/pull/8) — **open draft**
+- [#9: Review periodic entry from infinitely many finite-set visits](https://github.com/ilakkmanoharan/mathlib4/pull/9) — **open draft**
+- [#10: Review initial congruence from orbit residues in the Mathlib fork](https://github.com/ilakkmanoharan/mathlib4/pull/10) — **open draft**
+
+## ilakkmanoharan/open-math-agents (25)
+
+- [#1: Lean checks for adaptive SAT splitting and renaming caches](https://github.com/ilakkmanoharan/open-math-agents/pull/1) — **open draft**
+- [#2: Lean-verified witness recovery for fixed-order SAT](https://github.com/ilakkmanoharan/open-math-agents/pull/2) — **open for review**
+- [#3: Lean-verified bound on distinguishable R2.H3 prefixes](https://github.com/ilakkmanoharan/open-math-agents/pull/3) — **open for review**
+- [#4: Lean-checked proof of the proposed bounded-replay step R2.H3.R2.H3.](https://github.com/ilakkmanoharan/open-math-agents/pull/4) — **open for review**
+- [#5: Collatz research: Lean-verified orbit-intersection sieve modulo 4608](https://github.com/ilakkmanoharan/open-math-agents/pull/5) — **open draft**
+- [#6: Exact descent after three expansions in the ternary seven-cycle map](https://github.com/ilakkmanoharan/open-math-agents/pull/6) — **open for review**
+- [#7: Recover exact seed classes from repeated residue factors](https://github.com/ilakkmanoharan/open-math-agents/pull/7) — **open for review**
+- [#8: Lean foundations for residue-affine descent and survivor stabilization](https://github.com/ilakkmanoharan/open-math-agents/pull/8) — **open for review**
+- [#9: Hilbert octant research: prove initial basin through its boundary](https://github.com/ilakkmanoharan/open-math-agents/pull/9) — **open for review**
+- [#10: Hilbert curve research: expand the fixed-seven recurrence with varying corrections](https://github.com/ilakkmanoharan/open-math-agents/pull/10) — **open for review**
+- [#11: Record identity-return progressions for residue-affine maps](https://github.com/ilakkmanoharan/open-math-agents/pull/11) — **open for review**
+- [#12: Collatz research: certify arbitrarily long residue representative plateaus](https://github.com/ilakkmanoharan/open-math-agents/pull/12) — **open for review**
+- [#13: Hilbert octant research: formalize the full strict initial basin](https://github.com/ilakkmanoharan/open-math-agents/pull/13) — **open for review**
+- [#14: Prove the odd-step quota and exact stopping times for a ternary Collatz seed family](https://github.com/ilakkmanoharan/open-math-agents/pull/14) — **open for review**
+- [#15: Formalize finite Collatz parity words and exact survival thresholds](https://github.com/ilakkmanoharan/open-math-agents/pull/15) — **open for review**
+- [#16: UAC-034–035 research evidence: finite total-variation error bounds](https://github.com/ilakkmanoharan/open-math-agents/pull/16) — **open for review**
+- [#17: UAC-019 research evidence: exact predictive closure and strong lumpability](https://github.com/ilakkmanoharan/open-math-agents/pull/17) — **open for review**
+- [#18: UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios](https://github.com/ilakkmanoharan/open-math-agents/pull/18) — **open for review**
+- [#19: UAC-079 research evidence: certify the 80-site diffusion-decay toy model](https://github.com/ilakkmanoharan/open-math-agents/pull/19) — **open for review**
+- [#20: Review the checked mo-302997 Frobenius perturbation proof in the fork](https://github.com/ilakkmanoharan/open-math-agents/pull/20) — **open draft**
+- [#21: Review the UAC-086–088 symbolic Collatz evidence in the fork](https://github.com/ilakkmanoharan/open-math-agents/pull/21) — **open draft**
+- [#22: Backport the JSON-aware proof-checker test fixture](https://github.com/ilakkmanoharan/open-math-agents/pull/22) — **merged**
+- [#23: Avoid a GNU awk reserved name in the hold filter](https://github.com/ilakkmanoharan/open-math-agents/pull/23) — **merged**
+- [#24: CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1.R1](https://github.com/ilakkmanoharan/open-math-agents/pull/24) — **closed, not merged**
+- [#25: CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1.R1](https://github.com/ilakkmanoharan/open-math-agents/pull/25) — **open for review**
+
+## ilakkmanoharan/SpacetimeGeometryLab (26)
+
+- [#1: SG-05 — Einstein–Rosen embedding has a minimum throat](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/1) — **merged**
+- [#2: SG-03 — Finite metric comparison and distance distortion](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/2) — **merged**
+- [#3: SG-02 — Sinusoidal wrinkle length and asymptotic bound](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/3) — **merged**
+- [#4: SG-04 — Schwarzschild horizon algebra and sign regimes](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/4) — **merged**
+- [#5: SG-07 — Throat shape does not imply a black-hole horizon](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/5) — **merged**
+- [#6: SG-06 — Spatial bridge versus future-directed causal reachability](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/6) — **merged**
+- [#7: SG-01 — Projection versus intrinsic path length](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/7) — **merged**
+- [#8: SG-10 — Dimension stability under nonsingular metric changes](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/8) — **merged**
+- [#9: SG-09 — Recursive metric distortion and product control](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/9) — **merged**
+- [#10: SG-08 — Traversability, flare-out and null energy condition](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/10) — **merged**
+- [#11: SG-12 — Scale-dependent spectral dimension of multiscale metric models](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/11) — **merged**
+- [#12: SG-11 — Singular dimension collapse versus smooth wrinkles](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/12) — **merged**
+- [#13: SG-13 — Lensing, gravitational delay and geometry identifiability](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/13) — **merged**
+- [#14: SG-15 — Wrinkle arc-length experiment and reproducible tests](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/14) — **merged**
+- [#15: SG-14 — Cosmological proper distance and slice dependence](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/15) — **merged**
+- [#16: RS-10 — Lensing: multiscale perturbations versus mass-sheet degeneracy](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/16) — **open draft**
+- [#17: RS-06 — Multiscale conformal curvature with controlled distances](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/17) — **open draft**
+- [#18: RS-07 — Conformal causal invariance and directed reachability](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/18) — **open draft**
+- [#19: RS-02 — Summable metric perturbations and a nondegenerate limit](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/19) — **open draft**
+- [#20: RS-01 — Recursive graph refinement and coarse-distance invariants](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/20) — **open draft**
+- [#21: RS-09 — Singular collapse of a compact product and its GH bound](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/21) — **open draft**
+- [#22: RS-04 — Separate Hausdorff, volume-growth and spectral dimension](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/22) — **open draft**
+- [#23: RS-11 — Falsification protocol and research roadmap](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/23) — **open draft**
+- [#24: RS-05 — Sierpinski gasket recursive diffusion experiment](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/24) — **open draft**
+- [#25: RS-03 — Snowflake metric: same topology, different Hausdorff dimension](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/25) — **open draft**
+- [#26: RS-08 — Horizon changes require more than conformal wrinkles](https://github.com/ilakkmanoharan/SpacetimeGeometryLab/pull/26) — **open draft**
 
 ## leanprover-community/mathlib4 (25)
 

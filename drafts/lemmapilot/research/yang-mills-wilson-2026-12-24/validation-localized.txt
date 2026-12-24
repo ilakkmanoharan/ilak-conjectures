@@ -1,0 +1,12 @@
+test_actual_disconnected_wilson_loops_tensorize (test_localized.LocalizedTransferTests.test_actual_disconnected_wilson_loops_tensorize) ... ok
+test_fixed_cutoff_positivity_insufficient_for_physical_time (test_localized.LocalizedTransferTests.test_fixed_cutoff_positivity_insufficient_for_physical_time) ... ok
+test_product_color_bound_no_volume_minorization (test_localized.LocalizedTransferTests.test_product_color_bound_no_volume_minorization) ... ok
+test_relative_rare_pair_loss (test_localized.LocalizedTransferTests.test_relative_rare_pair_loss) ... ok
+test_singleton_averaging_degenerates (test_localized.LocalizedTransferTests.test_singleton_averaging_degenerates) ... ok
+test_small_pair_probability_is_not_small_row (test_localized.LocalizedTransferTests.test_small_pair_probability_is_not_small_row) ... ok
+test_total_variance_identity_and_posterior_pair_formula (test_localized.LocalizedTransferTests.test_total_variance_identity_and_posterior_pair_formula) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.708s
+
+OK

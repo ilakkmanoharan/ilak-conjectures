@@ -1,0 +1,674 @@
+[
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/bsd-h2-selmer-2026-12-21/Level32ShaFormalReduction.lean",
+    "target": "drafts/lemmapilot/research/bsd-h2-selmer-2026-12-21/Level32ShaFormalReduction.lean",
+    "sha": "55b3ead7ddb3a08bb445f368216165cf255e4bb3"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/bsd-h2-selmer-2026-12-21/README.md",
+    "target": "drafts/lemmapilot/research/bsd-h2-selmer-2026-12-21/README.md",
+    "sha": "d8f6e74b0f60e25e5d8acb86dca12347338344d6"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/LeanProofs/RS02_TailBudget.lean",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/LeanProofs/RS02_TailBudget.lean",
+    "sha": "71cbc6625745a9cc01947cda98f2f6656b7c2267"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/LeanProofs/RS07_RelationalInvariance.lean",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/LeanProofs/RS07_RelationalInvariance.lean",
+    "sha": "4064db453f6f3848fc06fd3be5829c07bb6cd85b"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/LeanProofs/RS09_ProductDistortion.lean",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/LeanProofs/RS09_ProductDistortion.lean",
+    "sha": "85a399ea6780aecfd32c8841773f2a51b537cf2b"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/README.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/README.md",
+    "sha": "99746f6dcd13ccb0cd74ad67036852c3222ebddc"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/experiments/test_rs01_refinement.py",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/experiments/test_rs01_refinement.py",
+    "sha": "87a3ed025682684f1fe96165bcfe15afdeb2fde4"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/experiments/test_rs03_snowflake.py",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/experiments/test_rs03_snowflake.py",
+    "sha": "0926834817dc2233dca2429c10eef04a9aeb3c0a"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/experiments/test_rs05_gasket_diffusion.py",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/experiments/test_rs05_gasket_diffusion.py",
+    "sha": "4f6f56e3a0765a6e07ce2b3e5531575ad3b7260a"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/experiments/test_rs06_conformal_curvature.py",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/experiments/test_rs06_conformal_curvature.py",
+    "sha": "8896070e70a0b9fb07db84fd90c0cfdf87b5ca66"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/experiments/test_rs08_causal_escape.py",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/experiments/test_rs08_causal_escape.py",
+    "sha": "a3d304acc742c4107926c76a6a26bfbb2f9d86c3"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/experiments/test_rs10_lens_degeneracy.py",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/experiments/test_rs10_lens_degeneracy.py",
+    "sha": "01199acc0fe0139096855fe529f9aa9fc0882e06"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/lean-toolchain",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/lean-toolchain",
+    "sha": "7aca1d8a939cc24c413eddd793671cdce7070b74"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/ROADMAP.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/ROADMAP.md",
+    "sha": "541cbde1ff3263b9054577ab9224cea25840fcba"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-01.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-01.md",
+    "sha": "f9e59db8587b8cfc9e55026c9a6bc91ee2eb9a67"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-02.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-02.md",
+    "sha": "92b5f6b58c83b4cb4664a5ae92938c4486afd505"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-03.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-03.md",
+    "sha": "9ca6f7ef82bcc24f81d53d864bf161fe32684b26"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-04.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-04.md",
+    "sha": "eed12ed743d5ce33821e5abba3bf777d1f55236e"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-05.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-05.md",
+    "sha": "6e0d22ecc3b914df0386849821545a1b822d81c3"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-06.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-06.md",
+    "sha": "249700b53be8a26c4d37e0a2e62c41fa7beca470"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-07.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-07.md",
+    "sha": "1b48fac1186435d6f4c7396f7c7a8a5c04c10a40"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-08.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-08.md",
+    "sha": "8147db91e87ab86ea19e1d4ae39d896521024575"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-09.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-09.md",
+    "sha": "a8325a0e72e3fa2972f67160761157594fdb454c"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-10.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-10.md",
+    "sha": "d1c4f3a8fb3111de8418113a69c86a19e4344c12"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/research/recursive-spacetime/RS-11.md",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/research/recursive-spacetime/RS-11.md",
+    "sha": "97509104363e336a97ada54ebfb701aba8ac5d2a"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/recursive-spacetime-20261224/scripts/check-lean.sh",
+    "target": "drafts/lemmapilot/research/recursive-spacetime-20261224/scripts/check-lean.sh",
+    "sha": "ce9286a5efca434cfdd3f8f04397e3e9c468bae7"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/COMPLETION_AUDIT.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/COMPLETION_AUDIT.md",
+    "sha": "524ac50e935a819562837a92d10e43958abdf6e3"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG01_Projection.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG01_Projection.lean",
+    "sha": "e0d48b817f4bf88678e72bf82f8a4d330ef7e353"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG03_MetricComparison.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG03_MetricComparison.lean",
+    "sha": "b8b221d59a03e46f259112959bcda1eca73673b4"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG04_Horizon.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG04_Horizon.lean",
+    "sha": "804911d91dae533ef6d2b79f4f9414d2c5889248"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG05_Throat.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG05_Throat.lean",
+    "sha": "530ea8172a6f734eb5b929e97ae62d74b4d907c4"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG06_CausalReach.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG06_CausalReach.lean",
+    "sha": "a63f72b2b050443b08ab4677c6c213f64fd6d942"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG08_Flareout.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG08_Flareout.lean",
+    "sha": "5ad22b4db82113c0b57a61a7b23cf1d588dc0596"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG09_RecursiveDistortion.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG09_RecursiveDistortion.lean",
+    "sha": "303c86d743e6b112308856ac43672178987e2d06"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/LeanProofs/SG10_Dimension.lean",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/LeanProofs/SG10_Dimension.lean",
+    "sha": "858133dd6bafaf87c5057600819639bd32901901"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/README.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/README.md",
+    "sha": "531c55f72f8213e13cf3233f8b2b88e66f845149"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/experiments/test_lensing.py",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/experiments/test_lensing.py",
+    "sha": "3132f3f60c51d56d1b9526709cf4f7aea42505cb"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/experiments/test_spectral.py",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/experiments/test_spectral.py",
+    "sha": "28ace5c33acf55b53a9af4d0266bc5eaf66a04f7"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/experiments/test_wrinkles.py",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/experiments/test_wrinkles.py",
+    "sha": "2cab0939f65070bd8245c90a33555a8fb518df00"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/lean-toolchain",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/lean-toolchain",
+    "sha": "7aca1d8a939cc24c413eddd793671cdce7070b74"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG02_Sinusoidal_Length.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG02_Sinusoidal_Length.md",
+    "sha": "b52a39e633b403196804ff9410aab42b1d1eec4b"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG07_Throat_Counterexample.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG07_Throat_Counterexample.md",
+    "sha": "4d116f7ffef74e0d4d3cab22e06fcf09fbae376d"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG08_Flareout_NEC.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG08_Flareout_NEC.md",
+    "sha": "2f8ee6924ba41475ea062deb84943d83fc07bdde"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG11_Dimension_Collapse.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG11_Dimension_Collapse.md",
+    "sha": "4b6c324e461085948e98c29d60404cb05ceb8565"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG12_Spectral_Dimension.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG12_Spectral_Dimension.md",
+    "sha": "752d12e71669484ec64ad73000c93ed891ce0cec"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG13_Lensing_Delay.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG13_Lensing_Delay.md",
+    "sha": "bfc934b9b01ae0266e48051d0e554f6c2289da8f"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/research/tasks/SG14_Cosmological_Distance.md",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/research/tasks/SG14_Cosmological_Distance.md",
+    "sha": "fccadbe6e38893af4ca63cf8cb4839c318c252c0"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/spacetime-geometry-20261224/scripts/check-lean.sh",
+    "target": "drafts/lemmapilot/research/spacetime-geometry-20261224/scripts/check-lean.sh",
+    "sha": "ce9286a5efca434cfdd3f8f04397e3e9c468bae7"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-priority-2026-12-22/README.md",
+    "target": "drafts/lemmapilot/research/ym-priority-2026-12-22/README.md",
+    "sha": "519312d146b474902c07c78c8768ed2959a7b46f"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-priority-2026-12-22/ScalarCandidates.lean",
+    "target": "drafts/lemmapilot/research/ym-priority-2026-12-22/ScalarCandidates.lean",
+    "sha": "e6296d70a32b4797996e0a03378fe6978fedf539"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-priority-2026-12-22/independent-audit.md",
+    "target": "drafts/lemmapilot/research/ym-priority-2026-12-22/independent-audit.md",
+    "sha": "232e11cb949470e7f914e0507247a1441f745344"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-priority-2026-12-22/test_priority.py",
+    "target": "drafts/lemmapilot/research/ym-priority-2026-12-22/test_priority.py",
+    "sha": "e49407e0222b10d91f856e51801258374a579070"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-priority-2026-12-22/validation.txt",
+    "target": "drafts/lemmapilot/research/ym-priority-2026-12-22/validation.txt",
+    "sha": "d2ebbc770dc0e8f633bb6e3102805d6b97a3ea4d"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-spectral-block-2026-12-22/README.md",
+    "target": "drafts/lemmapilot/research/ym-spectral-block-2026-12-22/README.md",
+    "sha": "0417e099c8dd3cd1ff5651ecf28c5b0a4966b46c"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-spectral-block-2026-12-22/SpectralBlockCandidates.lean",
+    "target": "drafts/lemmapilot/research/ym-spectral-block-2026-12-22/SpectralBlockCandidates.lean",
+    "sha": "76762a0d87aacca8a633c6433550f1d677629e7c"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "main",
+    "path": "research/ym-spectral-block-2026-12-22/test_certificates.py",
+    "target": "drafts/lemmapilot/research/ym-spectral-block-2026-12-22/test_certificates.py",
+    "sha": "e035714810c46e1d77350574e95e9c8ad739942d"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/ConnectedWilson.md",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/ConnectedWilson.md",
+    "sha": "9a57ae3c84b77293a26d7677ff99c9609eff6346"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/LocalizedScalarCertificates.lean",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/LocalizedScalarCertificates.lean",
+    "sha": "d697f069fb2ee1c6488cafcd324f459b8a133da6"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/LocalizedTransfer.md",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/LocalizedTransfer.md",
+    "sha": "47062faf257fb9eef900ac2bc740926d2d2f7c28"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/README.md",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/README.md",
+    "sha": "d4ffed724667710f26ca957c41e0832613892a8b"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/all-regression.txt",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/all-regression.txt",
+    "sha": "67c34f0e8c41981234d5447b2149810ff074008f"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/connected-sweep.json",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/connected-sweep.json",
+    "sha": "87934719ab79c690bef19b0c6f81bdadf45a3122"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/connected_certificate.py",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/connected_certificate.py",
+    "sha": "d5d967057e2caeb45d72a2a43546422c6d4e5171"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/test_localized.py",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/test_localized.py",
+    "sha": "f9d37e44b68102e941609b2a4dd5f52e21129392"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/test_wilson.py",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/test_wilson.py",
+    "sha": "47866e6368ac9d7edc16dad41f1d8fb326e358b8"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/validation-connected.txt",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/validation-connected.txt",
+    "sha": "a3c3c263db4f87a8664b06b56934b4419433fe00"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/validation-localized.txt",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/validation-localized.txt",
+    "sha": "162deec6235f554b5a799e666a86fa13888b8d67"
+  },
+  {
+    "repo": "ilakkmanoharan/LemmaPilot",
+    "ref": "research/ym-physical-block-construction",
+    "path": "research/yang-mills-wilson-2026-12-24/validation.txt",
+    "target": "drafts/lemmapilot/research/yang-mills-wilson-2026-12-24/validation.txt",
+    "sha": "853aa99119989f6ebdb43c9d655804319b8d1b4c"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "asra-nfm-paper/ASRA_NFM_Paper.md",
+    "target": "drafts/book-writing/asra-nfm-paper/ASRA_NFM_Paper.md",
+    "sha": "7cc5f30eea48c90cbb82fb0e16e59d7fff4f5e8d"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/README.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/README.md",
+    "sha": "41f52271ef3e25b2346e5cba2c211123ab6c1dd6"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/01-the-animation.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/01-the-animation.md",
+    "sha": "fde884c2de54a31f6ef9f0c9e60aa9e7143b75b5"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/02-backward-tree-and-geometry.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/02-backward-tree-and-geometry.md",
+    "sha": "0ce872f82698f469e2832dd82c066dde89a1a57c"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/03-parity-fractal.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/03-parity-fractal.md",
+    "sha": "d442c560d9ea21307a4a0efadecde4d8e7892d7d"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/05-designing-maps.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/05-designing-maps.md",
+    "sha": "2464e49b6d746cf38ed4e88737d9840565bfe428"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/06-ternary-seven-cycle.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/06-ternary-seven-cycle.md",
+    "sha": "b5901b5cd4949e39cf702599d2bc3088d9695da4"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/07-atlas-of-29-conjectures.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/07-atlas-of-29-conjectures.md",
+    "sha": "139330b151a307285cac4d42886848a0f6dc52b8"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/10-what-remains-open.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/10-what-remains-open.md",
+    "sha": "98658b50be525a6584300b81c789179d0680af91"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/appendix-ccc-evidence.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/appendix-ccc-evidence.md",
+    "sha": "c3f91cf7e72f7aced717322a134d967cfacbc85b"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/appendix-experimental.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/appendix-experimental.md",
+    "sha": "8a1f92757c525e7bb163a2d751868ffb5dd88d04"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/appendix-left-to-solve-update.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/appendix-left-to-solve-update.md",
+    "sha": "0620b71c6802bf68e6c4ed5bc65fd4b05aee992a"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/appendix-paper-versions.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/appendix-paper-versions.md",
+    "sha": "f668542ad0c4380c168ea329e2141572a60ce284"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/appendix-sources.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/appendix-sources.md",
+    "sha": "7df04b6ea895eb43bd3b43caeebadfca77f88114"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/classical-formal-reductions.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/classical-formal-reductions.md",
+    "sha": "cd4c35f28fd33feaaa469c2d30b30db72750a6d8"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/hilbert-survivors.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/hilbert-survivors.md",
+    "sha": "bb48d0daae49751de5bf9c0ebfaf815d3d4243f7"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/lean-evidence.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/lean-evidence.md",
+    "sha": "3e84dd7beef5dac026400afea011a08a4a120610"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "collatz-and-the-shape-of-a-loop/chapters/ternary-obstructions.md",
+    "target": "drafts/book-writing/collatz-and-the-shape-of-a-loop/chapters/ternary-obstructions.md",
+    "sha": "bf00857e5c53a70187d9b5dfa6641f9f95e74ab1"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/QIEU_Advanced.lean",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/QIEU_Advanced.lean",
+    "sha": "14a7de5ea9110bfeea83bdf88ba12d0a70875a48"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/QIEU_Advanced_Audit.txt",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/QIEU_Advanced_Audit.txt",
+    "sha": "53de4ce88410721ac69b40450d2ff013c30e7bd2"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/QIEU_Advanced_Research.md",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/QIEU_Advanced_Research.md",
+    "sha": "e260a4e88a5ad6d7f304211e80045944b122123a"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/QIEU_LeftToSolve_Proposals.md",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/QIEU_LeftToSolve_Proposals.md",
+    "sha": "0a9651d4781d0e4cef90395bb744d3854e70f2f1"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/QIEU_Walk_Experiment.py",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/QIEU_Walk_Experiment.py",
+    "sha": "2e84b7e93d7d591c0449984dda4e1a0b735e524f"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/test_fibonacci_walk.py",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/test_fibonacci_walk.py",
+    "sha": "573ac6e3f6313a304a70b517201364b14e9ce92c"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe-advanced/test_qieu_conjectures.py",
+    "target": "drafts/book-writing/quantum-information-evolution-universe-advanced/test_qieu_conjectures.py",
+    "sha": "e4e3746eb867418f244d2d37d0a878564016b005"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe/QIEU.lean",
+    "target": "drafts/book-writing/quantum-information-evolution-universe/QIEU.lean",
+    "sha": "3a292546b7ac3ee2a28ad3f9b96955e54f279c00"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe/QIEU_Research_Paper.md",
+    "target": "drafts/book-writing/quantum-information-evolution-universe/QIEU_Research_Paper.md",
+    "sha": "d3434d3fcc358978e56aac8b87ac4daa8409e01d"
+  },
+  {
+    "repo": "ilakkmanoharan/book_writing",
+    "ref": "main",
+    "path": "quantum-information-evolution-universe/QIEU_Verification.txt",
+    "target": "drafts/book-writing/quantum-information-evolution-universe/QIEU_Verification.txt",
+    "sha": "72364bceba726baae9f4f589e87e33a621ca51df"
+  }
+]
