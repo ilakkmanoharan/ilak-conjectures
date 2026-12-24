@@ -1,0 +1,112 @@
+# External venue register and submission policy
+
+These links come from the author's public article metadata, not a claim of fresh submission or acceptance. Exact PR status is in [PULL_REQUESTS.md](PULL_REQUESTS.md). For papers with several versions/venues, preserve the DOI and use version updates rather than submitting identical research again.
+
+## Collatz Conjecture Challenge (CCC)
+
+- [The 17-of-35 Cantor Cycle-Entry Conjecture](https://ccchallenge.org/#Manoharan2026m) — CCC bibliography
+- [The 19-of-39 Cantor Cycle-Entry Conjecture](https://ccchallenge.org/#Manoharan2026n) — CCC bibliography
+- [The 23-of-47 Cantor Cycle-Entry Conjecture](https://ccchallenge.org/#Manoharan2026o) — CCC bibliography
+- [Analytic Collatz Reductions and Finite Descent Certificates](https://ccchallenge.org/#Manoharan2026aa) — Collatz Conjecture Challenge record
+- [The Backward Collatz Fractal and the Problem of Descent](https://ccchallenge.org/#Manoharan2026j) — CCC bibliography
+- [Collatz Curvature and the Ternary Seven-Cycle Conjecture](https://ccchallenge.org/#Manoharan2026g) — CCC bibliography
+- [Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz](https://ccchallenge.org/#Manoharan2026x) — Collatz Conjecture Challenge record
+- [Finite Wave Damping and Parity Certificates for Collatz](https://ccchallenge.org/#Manoharan2026w) — Collatz Conjecture Challenge record
+- [Arithmetic Progression Rigidity for Four Expanding Collatz Blocks](https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/FourBlockRigidity.lean) — Pinned Lean formalization
+- [The Collatz Parity Fractal and the First-Descent Barrier](https://ccchallenge.org/#Manoharan2026h) — CCC bibliography
+- [A Research Note on Geometric Descent for Collatz](https://ccchallenge.org/#Manoharan2026l) — CCC bibliography
+- [Collatz Geometry, Parity, and Descent](https://ccchallenge.org/#Manoharan2026i) — CCC bibliography
+- [Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps](https://ccchallenge.org/#Manoharan2026y) — Collatz Conjecture Challenge record
+- [Recovering Collatz Prefix Residues from Repeated Parity Factors](https://ccchallenge.org/#Manoharan2026p) — CCC bibliography
+- [From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum](https://ccchallenge.org/#Manoharan2026e) — CCC bibliography
+- [Finite parity-witness counts and a pointwise restriction for Collatz](https://ccchallenge.org/#Manoharan2026z) — Collatz Conjecture Challenge record
+- [Exact Seed Residues from Repeated Collatz Parity Factors](https://ccchallenge.org/#Manoharan2026q) — CCC bibliography
+- [The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics](https://ccchallenge.org/#Manoharan2026aa) — Analytic Collatz reductions · partial CCC formalisation
+- [The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics](https://ccchallenge.org/#Manoharan2026v) — Version 1 CCC record
+- [Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures](https://ccchallenge.org/#Manoharan2026u) — Collatz Conjecture Challenge record and Lean formalization
+- [Finite Parity Words and Exact Descent Tests for Shortcut Collatz](https://ccchallenge.org/#Manoharan2026-12-15) — CCC catalogue listing
+- [Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts](https://ccchallenge.org/#Manoharan2026-12-14) — Collatz Conjecture Challenge
+- [The Quadratic Koch Cycle-Entry Conjecture](https://ccchallenge.org/#Manoharan2026r) — CCC bibliography
+- [The Revised Peano Cycle-Entry Conjecture](https://ccchallenge.org/#Manoharan2026s) — CCC bibliography
+- [Seven Fractal-Inspired Collatz Maps](https://ccchallenge.org/#Manoharan2026f) — CCC bibliography
+- [A Shorter Lean Proof of Syracuse Inverse-Word Source Injection](https://ccchallenge.org/#Manoharan2026-12-14b) — Collatz Conjecture Challenge
+- [Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map](https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed) — Pinned Lean source and axiom report
+- [Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map](https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean) — Pinned Lean 4.33.1 source
+- [Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map](https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt) — Pinned Lean axiom report
+- [A Lean Formalization of the Ternary Seven-Cycle's Least Period](https://ccchallenge.org/#Manoharan2026t) — CCC bibliography
+- [Three Dimensional Geometry and Collatz Descent](https://ccchallenge.org/#Manoharan2026k) — CCC bibliography
+- [Twelve Fractal-Inspired Collatz-Type Maps](https://ccchallenge.org/#Manoharan2026c) — Collatz Conjecture Challenge listing
+- [29 Fractal Inspired Collatz Cycle Conjectures](https://ccchallenge.org/#Manoharan2026d) — CCC bibliography
+
+## alphaXiv
+
+- [Adic Geometry and Least-Representative Growth in Collatz Survivor Trees](https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees) — alphaXiv AI Track
+- [Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems](https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics) — alphaXiv AI Track
+- [Local Residue Certificates for Mixed Beal Signatures](https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates) — alphaXiv AI Track
+- [Primitive Normalization and Branch Interfaces for the Beal Conjecture](https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces) — alphaXiv AI Track
+- [Collatz Geometry, Parity, and Descent](https://www.alphaxiv.org/abs/2612.collatz-parity-descent-geometry) — alphaXiv
+- [From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum](https://www.alphaxiv.org/abs/2612.collatz-parity-lean-verified-block-minimum) — alphaXiv
+- [The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics](https://www.alphaxiv.org/abs/2612.collatz-research-record) — Version 1 alphaXiv AI Track
+- [Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures](https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures) — alphaXiv
+- [Finite Parity Words and Exact Descent Tests for Shortcut Collatz](https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent) — alphaXiv AI Track
+- [A Formal Certificate Architecture for Residue-Affine Descent](https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent) — alphaXiv AI Track
+- [Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems](https://www.alphaxiv.org/abs/2612.fractal-structure-exceptional-trajectories) — alphaXiv AI Track
+- [LemmaPilot: Evolving Interfaces for Composable Proof Pieces](https://www.alphaxiv.org/abs/2612.lemmapilot-composable-proof-pieces) — alphaXiv
+- [Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps](https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta) — alphaXiv AI Track
+- [Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics](https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent) — alphaXiv AI Track
+- [Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map](https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent) — alphaXiv AI Track
+
+## Zenodo / DOI
+
+- [Adic Geometry and Least-Representative Growth in Collatz Survivor Trees](https://doi.org/10.5281/zenodo.25213277) — Zenodo DOI
+- [Analytic Collatz Reductions and Finite Descent Certificates](https://doi.org/10.5281/zenodo.25169667) — Zenodo version DOI
+- [Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems](https://doi.org/10.5281/zenodo.25213063) — Zenodo DOI
+- [Local Residue Certificates for Mixed Beal Signatures](https://doi.org/10.5281/zenodo.25076482) — Zenodo archival DOI
+- [A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal’s Conjecture](https://doi.org/10.5281/zenodo.25206091) — Zenodo version 1 DOI
+- [Primitive Normalization and Branch Interfaces for the Beal Conjecture](https://doi.org/10.5281/zenodo.25076495) — Zenodo archival DOI
+- [Collatz Curvature and the Ternary Seven-Cycle Conjecture](https://doi.org/10.5281/zenodo.25014267) — Zenodo archive and DOI
+- [Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz](https://doi.org/10.5281/zenodo.25142251) — Zenodo version 1 DOI
+- [Finite Wave Damping and Parity Certificates for Collatz](https://doi.org/10.5281/zenodo.25139702) — Zenodo version 1 DOI
+- [Arithmetic Progression Rigidity for Four Expanding Collatz Blocks](https://doi.org/10.5281/zenodo.25139713) — Zenodo version 1 DOI
+- [Collatz Geometry, Parity, and Descent](https://doi.org/10.5281/zenodo.25134557) — Zenodo
+- [Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps](https://doi.org/10.5281/zenodo.25142260) — Zenodo version 1 DOI
+- [From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum](https://doi.org/10.5281/zenodo.25134404) — Zenodo
+- [Finite parity-witness counts and a pointwise restriction for Collatz](https://doi.org/10.5281/zenodo.25166722) — Zenodo version 1 DOI
+- [The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics](https://doi.org/10.5281/zenodo.25169667) — Analytic Collatz reductions · Zenodo DOI
+- [The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics](https://doi.org/10.5281/zenodo.25143332) — Archived version 1 on Zenodo
+- [Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures](https://doi.org/10.5281/zenodo.25025763) — Zenodo DOI
+- [Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures](https://doi.org/10.5281/zenodo.25134345) — Zenodo
+- [Finite Parity Words and Exact Descent Tests for Shortcut Collatz](https://doi.org/10.5281/zenodo.25266004) — Zenodo version DOI
+- [Finite Parity Words and Exact Descent Tests for Shortcut Collatz](https://zenodo.org/records/25266004) — Public Zenodo record
+- [A Formal Certificate Architecture for Residue-Affine Descent](https://doi.org/10.5281/zenodo.25213317) — Zenodo DOI
+- [Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals](https://doi.org/10.5281/zenodo.25135110) — Zenodo version 1 DOI
+- [Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems](https://doi.org/10.5281/zenodo.25213304) — Zenodo DOI
+- [LemmaPilot: Evolving Interfaces for Composable Proof Pieces](https://doi.org/10.5281/zenodo.25015176) — Zenodo preprint DOI
+- [The Squarefree Members of OEIS A374464](https://doi.org/10.5281/zenodo.25206150) — Zenodo version 1 DOI
+- [Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts](https://doi.org/10.5281/zenodo.25206066) — Zenodo version 1 DOI
+- [Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps](https://doi.org/10.5281/zenodo.25213328) — Zenodo DOI
+- [A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise](https://doi.org/10.1103/znyd-npk5) — Ji, Lloyd, and Wilde (prior work)
+- [Seven Fractal-Inspired Collatz Maps](https://doi.org/10.5281/zenodo.25025064) — Zenodo archive and DOI
+- [A Shorter Lean Proof of Syracuse Inverse-Word Source Injection](https://doi.org/10.5281/zenodo.25206084) — Zenodo version 1 DOI
+- [Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics](https://doi.org/10.5281/zenodo.25213279) — Zenodo DOI
+- [Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map](https://doi.org/10.5281/zenodo.25213506) — Zenodo DOI
+- [The World as a Vector Database: Mimicking the Design of Nature](https://zenodo.org/records/23928290/files/WVD_Manoharan_submission.pdf?download=1) — Paper PDF (Zenodo)
+- [The World as a Vector Database: Mimicking the Design of Nature](https://doi.org/10.5281/zenodo.23928290) — Zenodo archive and DOI
+- [Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge](https://doi.org/10.5281/zenodo.25027285) — Zenodo archive and DOI
+- [Twelve Fractal-Inspired Collatz-Type Maps](https://doi.org/10.5281/zenodo.25028717) — Zenodo archive and DOI
+
+## Other registry
+
+- [Synchronized Collatz Seeds with Exact First Hitting Times](https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1) — Palomar source PR #1
+
+## Next venues and eligibility
+
+- [Tau Ceti Roadmap](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/CONTRIBUTING.md): human-curated library roadmaps, carefully read by the human contributor; cite source work, disclose AI assistance, specify finite, reusable library milestones. Existing four PRs are in the register. New proposed finite arithmetic roadmap staged in this archive for human review; no blanket port of drafts.
+- [Mathlib](https://leanprover-community.github.io/contribute/index.html): submit reusable, appropriately scoped lemmas meeting the AI contribution policy, not conjectural manuscripts or duplicate PRs.
+- [Google DeepMind formal-conjectures](https://github.com/google-deepmind/formal-conjectures) and [formal-papers-2026](https://github.com/google-deepmind/formal-papers-2026): exact target and existing issue/PR review first.
+- [Left to Solve author](https://lefttosolve.com/a/ilakkmanoharan): registered conjecture/reduction proofs and dependencies, not wholesale paper duplication.
+- [Zenodo](https://zenodo.org/): versioned reproducibility record; link original DOI where present.
+- [arXiv](https://arxiv.org/help/submit): investigate appropriate math.DS/math.NT categories, endorsement and moderation before submitting a new distinct paper.
+- [OSF Preprints](https://osf.io/preprints/): investigate relevant service moderation and AI/preprint policy; do not submit duplicates indiscriminately.
+
+Open: reconcile any unlinked external records and review eligibility; verify each new submission independently. No new external acceptance is asserted.

@@ -1,0 +1,2882 @@
+[
+  {
+    "repository": "cslib-community/cslib-frontier",
+    "number": 17580,
+    "title": "feat(CNF): distinguish anchored selector residuals under renaming",
+    "url": "https://github.com/cslib-community/cslib-frontier/pull/17580",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-15T23:12:42Z",
+    "updated": "2026-12-16T04:06:59Z"
+  },
+  {
+    "repository": "cslib-community/cslib-frontier",
+    "number": 17643,
+    "title": "feat(cnf): bound exhaustive selector cache cardinality",
+    "url": "https://github.com/cslib-community/cslib-frontier/pull/17643",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-16T06:17:54Z",
+    "updated": "2026-12-17T05:20:13Z"
+  },
+  {
+    "repository": "cslib-community/cslib-frontier",
+    "number": 17850,
+    "title": "feat(MarkovChain): characterize existence of a unique factor chain",
+    "url": "https://github.com/cslib-community/cslib-frontier/pull/17850",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-17T01:23:25Z",
+    "updated": "2026-12-23T03:49:27Z"
+  },
+  {
+    "repository": "cslib-community/cslib-frontier",
+    "number": 21187,
+    "title": "feat(CNF): boundary agreement under partial-map restriction",
+    "url": "https://github.com/cslib-community/cslib-frontier/pull/21187",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-23T03:52:22Z",
+    "updated": "2026-12-24T01:07:18Z"
+  },
+  {
+    "repository": "cslib-community/cslib-frontier",
+    "number": 21624,
+    "title": "feat(MarkovChain): characterize existence of a unique factor chain",
+    "url": "https://github.com/cslib-community/cslib-frontier/pull/21624",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-24T00:19:49Z",
+    "updated": "2026-12-24T01:06:02Z"
+  },
+  {
+    "repository": "google-deepmind/formal-conjectures",
+    "number": 10342,
+    "title": "fix(Millennium/BSD): make the Mordell–Weil instance explicit",
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/10342",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-12T18:56:36Z",
+    "updated": "2026-12-15T12:47:24Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 53,
+    "title": "Formalize Residual Compression in SAT Search and the P versus NP Problem",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/53",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-15T12:40:44Z",
+    "updated": "2026-12-15T13:03:56Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 56,
+    "title": "Formalize exact ternary mixed-block descent",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/56",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-16T03:03:50Z",
+    "updated": "2026-12-16T03:05:26Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 57,
+    "title": "Formalize Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/57",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-16T05:30:21Z",
+    "updated": "2026-12-16T05:30:21Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 58,
+    "title": "Formalize A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/58",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T05:24:28Z",
+    "updated": "2026-12-17T05:24:28Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 59,
+    "title": "Formalize finite parity precision and a fixed-residue Collatz obstruction",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/59",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T05:25:21Z",
+    "updated": "2026-12-17T05:25:21Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 60,
+    "title": "Formalize synchronized Collatz seeds and exact first hitting times",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/60",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T05:30:22Z",
+    "updated": "2026-12-17T05:30:22Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 61,
+    "title": "Formalize arithmetic progression rigidity for four Collatz blocks",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/61",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T05:39:24Z",
+    "updated": "2026-12-17T05:39:24Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 62,
+    "title": "Formalize Syracuse inverse-word source injection and finite weight transfer",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/62",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T06:04:46Z",
+    "updated": "2026-12-17T06:04:46Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 74,
+    "title": "Formalize an odd-density criterion for Collatz convergence",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/74",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-23T00:29:20Z",
+    "updated": "2026-12-23T00:29:20Z"
+  },
+  {
+    "repository": "google-deepmind/formal-papers-2026",
+    "number": 76,
+    "title": "Formalize supporting arithmetic for the Hilbert Collatz-type map",
+    "url": "https://github.com/google-deepmind/formal-papers-2026/pull/76",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-23T02:29:48Z",
+    "updated": "2026-12-23T02:29:48Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 19,
+    "title": "[FDA-016] Physical geometry and falsifiability",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/19",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:06Z",
+    "updated": "2026-12-22T22:07:59Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 20,
+    "title": "[FDA-007] Negative uniform slope and competing cycles",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/20",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:09Z",
+    "updated": "2026-12-22T22:08:20Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 21,
+    "title": "[FDA-005] Phase torus and hypersphere embedding",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/21",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:14Z",
+    "updated": "2026-12-22T22:08:23Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 22,
+    "title": "[FDA-006] Exclude a universal raw delay ellipse",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/22",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:19Z",
+    "updated": "2026-12-22T22:08:11Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 23,
+    "title": "[FDA-012] Well-founded energy certificates",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/23",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:22Z",
+    "updated": "2026-12-22T22:08:26Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 24,
+    "title": "[FDA-004] Product recurrence and cycle decomposition",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/24",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:30Z",
+    "updated": "2026-12-22T22:08:10Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 25,
+    "title": "[FDA-002] Reproduce all 60 catalogue maps",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/25",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:35Z",
+    "updated": "2026-12-22T22:08:44Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 26,
+    "title": "[FDA-003] Definitions and assumption register",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/26",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:36Z",
+    "updated": "2026-12-22T22:08:31Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 27,
+    "title": "[FDA-008] Unit refinement and fractal dimensions",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/27",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:40Z",
+    "updated": "2026-12-22T22:08:49Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 28,
+    "title": "[FDA-010] Least survivor divergence equivalence",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/28",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:43Z",
+    "updated": "2026-12-22T22:08:53Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 29,
+    "title": "[FDA-014] Coupled and switched dynamics",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/29",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:46Z",
+    "updated": "2026-12-22T22:08:50Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 30,
+    "title": "[FDA-011] Aperiodic escape and exceptional residue frequencies",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/30",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:07:56Z",
+    "updated": "2026-12-22T22:08:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 31,
+    "title": "[FDA-013] Ellipsoidal and affine contraction certificates",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/31",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:08:01Z",
+    "updated": "2026-12-22T22:08:45Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 32,
+    "title": "[FDA-009] Build and kernel-check initial Lean proofs",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/32",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T22:08:02Z",
+    "updated": "2026-12-22T22:12:54Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 33,
+    "title": "[FDA-015] Exact survivor-tree enumeration for Collatz and ternary seven-cycle",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/33",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-22T22:12:15Z",
+    "updated": "2026-12-22T22:12:15Z"
+  },
+  {
+    "repository": "ilakkmanoharan/FractalDynamicsAtlas",
+    "number": 34,
+    "title": "[FDA Phase 2] Catalogue-wide survivor classes, entropy certificates and coupled geometry",
+    "url": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/34",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-24T22:36:00Z",
+    "updated": "2026-12-24T22:36:00Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 1,
+    "title": "Archive the 64-item tensor geometry roadmap and checked evidence",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/1",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-16T02:47:51Z",
+    "updated": "2026-12-16T22:01:18Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 2,
+    "title": "Modularize the verified Collatz and Beal research components",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/2",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-16T22:37:36Z",
+    "updated": "2026-12-16T22:38:44Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 3,
+    "title": "Archive the public research PR version history",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/3",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-16T23:33:08Z",
+    "updated": "2026-12-16T23:34:59Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 4,
+    "title": "Index public research PR revisions and alternatives",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/4",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T00:10:56Z",
+    "updated": "2026-12-17T00:12:07Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 5,
+    "title": "Preserve public math PR history and verified fork evidence",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/5",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T00:38:45Z",
+    "updated": "2026-12-17T00:42:38Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 6,
+    "title": "Complete public proof snapshots and approval provenance",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/6",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T00:47:16Z",
+    "updated": "2026-12-17T00:48:51Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 7,
+    "title": "Add 112 individual Universe as Computation research records",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/7",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T01:13:41Z",
+    "updated": "2026-12-17T01:16:04Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 8,
+    "title": "Record the direct Lean audit for UAC-012",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/8",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T01:22:17Z",
+    "updated": "2026-12-17T01:23:29Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 9,
+    "title": "Add the checked UAC-022 and UAC-023 coarse-graining corollaries",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/9",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T01:25:27Z",
+    "updated": "2026-12-17T01:27:03Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 10,
+    "title": "Add checked Collatz predecessor-density bridges",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/10",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:27:45Z",
+    "updated": "2026-12-17T01:29:10Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 11,
+    "title": "Record symbolic Collatz CI retry revisions",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/11",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T01:46:50Z",
+    "updated": "2026-12-17T01:48:11Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 12,
+    "title": "Formalize Collatz orbit meetings and periodic residue restrictions",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/12",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T02:34:15Z",
+    "updated": "2026-12-17T02:35:35Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 13,
+    "title": "Add two checked Collatz R3.H1 reductions",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/13",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T05:08:36Z",
+    "updated": "2026-12-17T05:09:40Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 14,
+    "title": "Record the five Left to Solve fork CI refreshes",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/14",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T05:16:31Z",
+    "updated": "2026-12-17T05:23:43Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 15,
+    "title": "Index the new Google DeepMind formalization PRs",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/15",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T05:33:06Z",
+    "updated": "2026-12-17T05:35:39Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 16,
+    "title": "Record the five Left to Solve fork GNU awk CI refreshes",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/16",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T05:46:54Z",
+    "updated": "2026-12-17T05:50:32Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 17,
+    "title": "Index the Four-Block Google DeepMind formalization",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/17",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T05:50:47Z",
+    "updated": "2026-12-17T05:52:20Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 18,
+    "title": "Index the Syracuse Google DeepMind formalization",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/18",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T06:05:30Z",
+    "updated": "2026-12-17T06:08:13Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 19,
+    "title": "Record earlier Left to Solve fork CI refreshes",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/19",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-17T06:21:46Z",
+    "updated": "2026-12-17T06:23:25Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 20,
+    "title": "Four checked follow-ups for the Collatz R3.H1 reductions",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/20",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-17T09:11:57Z",
+    "updated": "2026-12-21T03:14:25Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 21,
+    "title": "BSD proof-audit reproducibility methodology",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/21",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T01:36:55Z",
+    "updated": "2026-12-22T01:38:27Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 22,
+    "title": "Research: verify conditional conductor-32 Sha[3] lemmas and preserve versions",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/22",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-22T03:12:28Z",
+    "updated": "2026-12-22T03:13:37Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 23,
+    "title": "Review YM-31–56 spectral and multiscale research register",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/23",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-22T20:00:15Z",
+    "updated": "2026-12-24T20:54:50Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 24,
+    "title": "Archive SpacetimeGeometryLab SG-01–SG-15 research and verification",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/24",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T20:35:35Z",
+    "updated": "2026-12-24T20:36:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib",
+    "number": 25,
+    "title": "Archive Phase 2 — Recursive Spacetime Curvature and Spectral Dimension",
+    "url": "https://github.com/ilakkmanoharan/lemmalib/pull/25",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T21:42:03Z",
+    "updated": "2026-12-24T21:43:33Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib-backup",
+    "number": 1,
+    "title": "Archive SpacetimeGeometryLab SG-01–SG-15 research and verification",
+    "url": "https://github.com/ilakkmanoharan/lemmalib-backup/pull/1",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T20:35:41Z",
+    "updated": "2026-12-24T20:36:39Z"
+  },
+  {
+    "repository": "ilakkmanoharan/lemmalib-backup",
+    "number": 2,
+    "title": "Archive Phase 2 — Recursive Spacetime Curvature and Spectral Dimension",
+    "url": "https://github.com/ilakkmanoharan/lemmalib-backup/pull/2",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T21:42:00Z",
+    "updated": "2026-12-24T21:43:04Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 1,
+    "title": "Prove interval survival for a family where every fastest pair fails",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/1",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-04T19:40:51Z",
+    "updated": "2026-12-04T22:29:21Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 2,
+    "title": "Lean checks for adaptive SAT splitting and renaming caches",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/2",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-05T10:15:06Z",
+    "updated": "2026-12-15T01:45:06Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 3,
+    "title": "Simulate recursive GPU splitting for 3-SAT",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/3",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-06T01:03:17Z",
+    "updated": "2026-12-06T20:13:31Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 4,
+    "title": "Lean-checked proof-piece fits for Lonely Runner",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/4",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-09T11:59:41Z",
+    "updated": "2026-12-09T14:44:58Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 5,
+    "title": "Add Lean and Rust evidence for the Ternary Seven-Cycle",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/5",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-10T05:12:22Z",
+    "updated": "2026-12-10T05:12:22Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 6,
+    "title": "Document signed credit for Lean-verified mathematical building blocks",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/6",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-10T15:01:59Z",
+    "updated": "2026-12-11T00:02:54Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 7,
+    "title": "Hilbert map: excluding short-repeat strings by exact residue lifts",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/7",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-10T23:30:37Z",
+    "updated": "2026-12-11T00:11:26Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 8,
+    "title": "Bound block complexity of all-expanding ternary itineraries",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-10T23:36:11Z",
+    "updated": "2026-12-11T02:10:11Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 9,
+    "title": "Classical Collatz repeating parity blocks and least positive starts",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/9",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-10T23:51:55Z",
+    "updated": "2026-12-10T23:51:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 10,
+    "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/10",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-10T23:56:36Z",
+    "updated": "2026-12-10T23:56:36Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 11,
+    "title": "Record the verified ternary seven-cycle least-period theorem",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/11",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-11T00:02:55Z",
+    "updated": "2026-12-11T00:02:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 12,
+    "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/12",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-11T00:04:21Z",
+    "updated": "2026-12-11T00:04:21Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 13,
+    "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/13",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-11T00:04:41Z",
+    "updated": "2026-12-11T00:04:41Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 14,
+    "title": "Hilbert map: affine rigidity and the obstruction to equally spaced copies",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/14",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-11T00:11:22Z",
+    "updated": "2026-12-11T00:39:21Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 15,
+    "title": "Classical Collatz: matching parity factors recover exact prefix residues",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-11T00:24:04Z",
+    "updated": "2026-12-11T02:47:11Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 16,
+    "title": "Archive Left to Solve submissions with individual companion records",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/16",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-11T00:25:52Z",
+    "updated": "2026-12-11T00:25:52Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 17,
+    "title": "Collatz research: finite correction bound for distinct odd states",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T00:31:49Z",
+    "updated": "2026-12-13T21:08:13Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 18,
+    "title": "Prove arithmetic progression rigidity for four expanding Collatz blocks",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T00:33:01Z",
+    "updated": "2026-12-13T00:33:01Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 19,
+    "title": "Collatz residue-27 research: five fixed-window parity classes",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T00:34:53Z",
+    "updated": "2026-12-13T21:08:15Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 20,
+    "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:00Z",
+    "updated": "2026-12-13T21:08:19Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 21,
+    "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:00Z",
+    "updated": "2026-12-13T21:08:16Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 22,
+    "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:08Z",
+    "updated": "2026-12-13T21:08:21Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 23,
+    "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:51Z",
+    "updated": "2026-12-13T21:08:18Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 24,
+    "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:56Z",
+    "updated": "2026-12-13T21:08:22Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 25,
+    "title": "Collatz research: finite parity-witness bounds for residue 27",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T19:49:01Z",
+    "updated": "2026-12-13T21:16:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 26,
+    "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T23:01:52Z",
+    "updated": "2026-12-13T23:47:28Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 27,
+    "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T23:04:37Z",
+    "updated": "2026-12-13T23:47:30Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 28,
+    "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-13T23:14:21Z",
+    "updated": "2026-12-13T23:47:31Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 29,
+    "title": "Recover exact seed classes from repeated residue factors",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-14T21:37:37Z",
+    "updated": "2026-12-16T03:14:17Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 30,
+    "title": "Exact descent after three expansions in the ternary seven-cycle map",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-14T21:42:09Z",
+    "updated": "2026-12-16T03:05:23Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 31,
+    "title": "Archive seven tensor geometry and arithmetic dynamics preprints",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/31",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-14T21:51:35Z",
+    "updated": "2026-12-16T06:03:26Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 32,
+    "title": "Lean foundations for residue-affine descent and survivor stabilization",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-14T22:00:30Z",
+    "updated": "2026-12-16T03:14:12Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 33,
+    "title": "Track Left to Solve and Mathlib contributions from published research",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/33",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-15T10:33:17Z",
+    "updated": "2026-12-15T12:38:07Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 34,
+    "title": "Archive the 100-PR Left to Solve research manuscript",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/34",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-15T12:48:32Z",
+    "updated": "2026-12-15T12:48:32Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 35,
+    "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-15T23:01:01Z",
+    "updated": "2026-12-15T23:01:01Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 36,
+    "title": "Archive 104 Left to Solve PRs and 14 companion fork PRs",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/36",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-15T23:02:38Z",
+    "updated": "2026-12-15T23:05:24Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 37,
+    "title": "Archive 104 checker intake decisions and modular follow-up proofs",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/37",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-15T23:35:40Z",
+    "updated": "2026-12-16T01:52:20Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 38,
+    "title": "Formalize finite Collatz parity words and exact survival thresholds",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T02:55:32Z",
+    "updated": "2026-12-16T05:31:15Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 39,
+    "title": "UAC-034–035 research evidence: finite total-variation error bounds",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T20:43:48Z",
+    "updated": "2026-12-16T20:48:49Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 40,
+    "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/40",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T20:46:25Z",
+    "updated": "2026-12-16T20:47:54Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 41,
+    "title": "UAC-086–088 research evidence: finite Collatz parity precision and quotient obstruction",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T20:46:30Z",
+    "updated": "2026-12-16T20:48:18Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 42,
+    "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/42",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T21:11:53Z",
+    "updated": "2026-12-16T21:13:14Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 43,
+    "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/43",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T21:12:05Z",
+    "updated": "2026-12-16T21:15:37Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 44,
+    "title": "Archive the exact mo-302997 shorter proof and target audit",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/44",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-16T22:33:30Z",
+    "updated": "2026-12-16T22:34:59Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 45,
+    "title": "UAC-005: One-step factorization implies all finite-time projection identities",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/45",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:15:43Z",
+    "updated": "2026-12-17T01:16:33Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 46,
+    "title": "UAC-016: One-step intertwining of microscopic and macroscopic distributions",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/46",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:15:43Z",
+    "updated": "2026-12-17T01:17:12Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 47,
+    "title": "UAC-015: Representative-independent macro kernel",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/47",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:15:44Z",
+    "updated": "2026-12-17T01:16:44Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 48,
+    "title": "UAC-030: Markov kernel contraction in total variation",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/48",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:15:52Z",
+    "updated": "2026-12-17T01:16:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 49,
+    "title": "UAC-018: One-step closure necessity using point masses",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/49",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:15:52Z",
+    "updated": "2026-12-17T01:17:32Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 50,
+    "title": "UAC-017: All-time projection theorem",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/50",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:15:52Z",
+    "updated": "2026-12-17T01:17:25Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 51,
+    "title": "UAC-034: Accumulated finite-time prediction error",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/51",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:00Z",
+    "updated": "2026-12-17T01:17:25Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 52,
+    "title": "UAC-033: One-step approximate projection identity",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/52",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:00Z",
+    "updated": "2026-12-17T01:17:10Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 53,
+    "title": "UAC-035: Refined error bound under a contractive macro kernel",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/53",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:01Z",
+    "updated": "2026-12-17T01:17:39Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 54,
+    "title": "UAC-065: Spherical Newtonian surface-gravity identity",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/54",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:09Z",
+    "updated": "2026-12-17T01:17:26Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 55,
+    "title": "UAC-066: Earth–Mars gravity ratio from paper data",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/55",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:09Z",
+    "updated": "2026-12-17T01:17:10Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 56,
+    "title": "UAC-067: Distinguish gravitational acceleration and tidal gradient",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/56",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:10Z",
+    "updated": "2026-12-17T01:17:09Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 57,
+    "title": "UAC-087: Fixed finite-modulus quotient obstruction for shortcut Collatz",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/57",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:17Z",
+    "updated": "2026-12-17T01:18:06Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 58,
+    "title": "UAC-086: Collatz shortcut parity words depend on finite residue precision",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/58",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:17Z",
+    "updated": "2026-12-17T01:17:44Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 59,
+    "title": "UAC-088: Universal strict descent implies cycle entry by well-founded induction",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/59",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:16:18Z",
+    "updated": "2026-12-17T01:17:46Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 60,
+    "title": "UAC-012: Stochastic evolution preserves normalization and positivity",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/60",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:21:24Z",
+    "updated": "2026-12-17T01:22:42Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 61,
+    "title": "UAC-022: Composition of strongly lumpable scales",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/61",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:25:07Z",
+    "updated": "2026-12-17T01:26:32Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 62,
+    "title": "UAC-023: Stationary distribution projection",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/62",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:25:15Z",
+    "updated": "2026-12-17T01:26:38Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 63,
+    "title": "Formalize Collatz predecessor-density bridges",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/63",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T01:27:45Z",
+    "updated": "2026-12-17T01:28:50Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 64,
+    "title": "Formalize Collatz orbit meetings and periodic residue restrictions",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/64",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T02:34:14Z",
+    "updated": "2026-12-17T02:35:45Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 65,
+    "title": "Archive the Collatz orbit and cycle PR opening versions",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/65",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T04:32:46Z",
+    "updated": "2026-12-17T04:36:55Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 66,
+    "title": "Verify two Collatz R3.H1 descendant reductions",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/66",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T05:08:36Z",
+    "updated": "2026-12-17T05:10:00Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 67,
+    "title": "Four checked follow-ups for the Collatz R3.H1 reductions",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/67",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-17T09:11:54Z",
+    "updated": "2026-12-21T03:14:22Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 68,
+    "title": "Add LemmaPilot Research Record (Volume II)",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/68",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-17T21:25:41Z",
+    "updated": "2026-12-17T21:25:52Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 69,
+    "title": "Kernel-certify the exact 20-block Collatz survival minimum in Lean",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/69",
+    "visibility": "private source (link requires authorization)",
+    "status": "open for review",
+    "created": "2026-12-19T22:38:10Z",
+    "updated": "2026-12-20T00:14:23Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 70,
+    "title": "Draft: Yang–Mills scale and incomplete-sector countermodels",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/70",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-21T04:36:11Z",
+    "updated": "2026-12-21T04:40:18Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 71,
+    "title": "Draft: recursive contraction and survivor-tree Lean certificates",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/71",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-21T04:36:15Z",
+    "updated": "2026-12-21T04:52:26Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 72,
+    "title": "Draft: Yang–Mills lower-gap Laplace band reduction and 30-PR research plan",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/72",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-21T04:36:19Z",
+    "updated": "2026-12-24T21:38:07Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 73,
+    "title": "Draft: Wilson physical-block contraction and continuum construction obligations",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/73",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-21T04:51:01Z",
+    "updated": "2026-12-24T21:51:31Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 74,
+    "title": "Draft: four-block Fourier escape reduction of Yang–Mills orthogonal-sector step",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/74",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-21T22:17:20Z",
+    "updated": "2026-12-22T18:23:08Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 75,
+    "title": "Draft: single-field raw Laplace band-exclusion reduction of Yang–Mills real-time step",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/75",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-21T22:20:52Z",
+    "updated": "2026-12-22T18:37:58Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 76,
+    "title": "BSD proof audit: pinned preflight and replay capture",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/76",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-22T01:18:16Z",
+    "updated": "2026-12-22T01:50:33Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 77,
+    "title": "Draft: exact H2 finite-measure band-exclusion proof for LeftToSolve #333550",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/77",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-22T18:07:52Z",
+    "updated": "2026-12-22T18:14:52Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 78,
+    "title": "Draft: exact H2 finite-measure Fourier averaging proof for LeftToSolve #336178",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/78",
+    "visibility": "private source (link requires authorization)",
+    "status": "open draft",
+    "created": "2026-12-22T18:22:19Z",
+    "updated": "2026-12-22T18:37:10Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 79,
+    "title": "Define LemmaPilot MVP and proof acceptance policy",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/79",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T01:40:19Z",
+    "updated": "2026-12-24T19:20:00Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 80,
+    "title": "L1/L2: closed-certificate proof jobs and pinned Lean CI",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/80",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T19:23:59Z",
+    "updated": "2026-12-24T19:25:58Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 81,
+    "title": "Archive SpacetimeGeometryLab SG-01–SG-15 research and verification",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/81",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T20:35:38Z",
+    "updated": "2026-12-24T20:37:03Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot",
+    "number": 82,
+    "title": "Archive Phase 2 — Recursive Spacetime Curvature and Spectral Dimension",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/82",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T21:42:00Z",
+    "updated": "2026-12-24T21:43:27Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot-backup",
+    "number": 1,
+    "title": "Archive SpacetimeGeometryLab SG-01–SG-15 research and verification",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot-backup/pull/1",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T20:35:31Z",
+    "updated": "2026-12-24T20:36:29Z"
+  },
+  {
+    "repository": "ilakkmanoharan/LemmaPilot-backup",
+    "number": 2,
+    "title": "Archive Phase 2 — Recursive Spacetime Curvature and Spectral Dimension",
+    "url": "https://github.com/ilakkmanoharan/LemmaPilot-backup/pull/2",
+    "visibility": "private source (link requires authorization)",
+    "status": "merged",
+    "created": "2026-12-24T21:42:03Z",
+    "updated": "2026-12-24T21:43:15Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47363,
+    "title": "feat(Logic/Function/Iterate): add orbit entry from well-founded descent",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T22:12:22Z",
+    "updated": "2026-12-15T12:21:31Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47365,
+    "title": "feat(Algebra/Ring/GeomSum): express affine recurrences by geometric sums",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47365",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T22:49:32Z",
+    "updated": "2026-12-15T12:21:32Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47366,
+    "title": "feat(Dynamics/PeriodicPts): prove periodicity from infinitely many finite-set visits",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47366",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T22:49:35Z",
+    "updated": "2026-12-15T12:21:33Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47367,
+    "title": "feat(Archive): formalize a finite Collatz parity certificate",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47367",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T22:49:38Z",
+    "updated": "2026-12-15T12:21:34Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47368,
+    "title": "feat(Archive): reduce a Collatz parity window to a shifted tail hypothesis",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47368",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T22:50:34Z",
+    "updated": "2026-12-15T12:21:44Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47369,
+    "title": "feat(Archive): formalize the Collatz halving-block endpoint",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47369",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T23:06:19Z",
+    "updated": "2026-12-15T12:21:46Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47370,
+    "title": "feat(Dynamics/BirkhoffSum): sum variable iterate step lengths",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47370",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T23:06:22Z",
+    "updated": "2026-12-15T12:21:37Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47371,
+    "title": "feat(Dynamics/HittingTime): characterize invariance under delaying the start",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47371",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T23:06:24Z",
+    "updated": "2026-12-15T12:21:38Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47372,
+    "title": "feat(Dynamics): recover initial congruence from orbit residues",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T23:06:27Z",
+    "updated": "2026-12-15T12:21:38Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47373,
+    "title": "feat(Archive): formalize a ternary Collatz cycle and a sharp descent block",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47373",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-14T23:06:29Z",
+    "updated": "2026-12-15T12:21:39Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47375,
+    "title": "feat(SimpleGraph/Trails): count incident edge parity along walks",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47375",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T01:43:11Z",
+    "updated": "2026-12-15T12:21:40Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47376,
+    "title": "feat(SimpleGraph/Girth): bound common neighbors without four-cycles",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47376",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T01:43:11Z",
+    "updated": "2026-12-15T12:21:41Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47377,
+    "title": "feat(Data/Tree/Basic): bound the number of leaves by height",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47377",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T01:43:12Z",
+    "updated": "2026-12-15T12:21:42Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47378,
+    "title": "feat(Order/Bounds/Basic): characterize least elements of directed intersections",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47378",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T02:22:50Z",
+    "updated": "2026-12-15T12:21:42Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47379,
+    "title": "feat(Archive/Collatz): certify the residue-27 shortcut parity window",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47379",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T02:22:55Z",
+    "updated": "2026-12-15T12:21:43Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47380,
+    "title": "feat(Archive/Collatz): prove four-block progression rigidity",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47380",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T02:23:00Z",
+    "updated": "2026-12-15T12:21:44Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47381,
+    "title": "feat(Algebra/Order/Ring/GeomSum): bound a geometric sum by its endpoints",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47381",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T02:23:06Z",
+    "updated": "2026-12-15T12:21:45Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47393,
+    "title": "feat(Dynamics/PeriodicPts): prove injectivity at nonperiodic orbit points",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47393",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T10:47:44Z",
+    "updated": "2026-12-15T12:21:46Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47394,
+    "title": "feat(Algebra/Ring/GeomSum): expand affine recurrences with varying corrections",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T10:51:13Z",
+    "updated": "2026-12-15T12:21:47Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47395,
+    "title": "feat(Algebra/Order): preserve midpoints under bounded corrections",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47395",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T10:52:23Z",
+    "updated": "2026-12-15T12:21:47Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47396,
+    "title": "feat(SimpleGraph/Clique): extract infinite independent subsets",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47396",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T10:57:31Z",
+    "updated": "2026-12-15T12:21:48Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47397,
+    "title": "feat(Order/Nat): bound the final value of a finite descent trace",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47397",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T11:09:15Z",
+    "updated": "2026-12-15T12:21:49Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47398,
+    "title": "feat(Archive): formalize the Hilbert octant initial basin",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T11:38:07Z",
+    "updated": "2026-12-15T12:21:50Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47399,
+    "title": "feat(Archive/Collatz): formalize finite residue plateaus",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47399",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T11:39:16Z",
+    "updated": "2026-12-15T12:21:51Z"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "number": 47400,
+    "title": "feat(Analysis/Normed/Group/AddCircle): bound escape under multiplication",
+    "url": "https://github.com/leanprover-community/mathlib4/pull/47400",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T11:45:06Z",
+    "updated": "2026-12-15T12:26:24Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 188764,
+    "title": "oeis-a374464.R1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/188764",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-04T01:30:34Z",
+    "updated": "2026-12-15T14:36:49Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 225197,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/225197",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-07T22:21:18Z",
+    "updated": "2026-12-12T19:49:29Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 231185,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/231185",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-09T02:13:19Z",
+    "updated": "2026-12-12T19:49:26Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 235868,
+    "title": "Physics proposal: Symmetric retrocausal quantum capacity of two qubit erasure channels",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/235868",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T09:11:10Z",
+    "updated": "2026-12-24T08:07:55Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241198,
+    "title": "Problem proposal: Ternary Seven-Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241198",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T20:43:32Z",
+    "updated": "2026-12-24T11:20:52Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241598,
+    "title": "Problem proposal: Sierpinski Triangle Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241598",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T21:51:42Z",
+    "updated": "2026-12-24T11:21:54Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241599,
+    "title": "Problem proposal: Koch Curve Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241599",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T21:51:51Z",
+    "updated": "2026-12-24T11:21:56Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241600,
+    "title": "Problem proposal: Cantor Dust Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241600",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-09T21:52:01Z",
+    "updated": "2026-12-24T11:57:57Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241601,
+    "title": "Problem proposal: Vicsek Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241601",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T21:52:17Z",
+    "updated": "2026-12-24T11:22:12Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241603,
+    "title": "Problem proposal: Hexaflake Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241603",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T21:52:26Z",
+    "updated": "2026-12-24T11:22:14Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241604,
+    "title": "Problem proposal: Sierpinski Carpet Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241604",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T21:52:36Z",
+    "updated": "2026-12-24T11:22:16Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241606,
+    "title": "Problem proposal: Three-of-Four Cantor Product Collatz Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241606",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T21:52:44Z",
+    "updated": "2026-12-24T11:22:17Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241983,
+    "title": "Problem proposal: Pentaflake Five-Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241983",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T23:45:22Z",
+    "updated": "2026-12-24T16:15:05Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241984,
+    "title": "Problem proposal: Gosper Seven-Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241984",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-09T23:45:29Z",
+    "updated": "2026-12-24T16:15:07Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 241985,
+    "title": "Problem proposal: Menger Sponge Six-Cycle Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/241985",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-09T23:45:36Z",
+    "updated": "2026-12-24T09:44:06Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242554,
+    "title": "Problem proposal: Terdragon Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242554",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:19:22Z",
+    "updated": "2026-12-24T09:44:24Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242558,
+    "title": "Problem proposal: Hilbert curve Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242558",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:19:35Z",
+    "updated": "2026-12-24T09:44:12Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242559,
+    "title": "Problem proposal: Sierpiński pentagon Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242559",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T01:19:46Z",
+    "updated": "2026-12-24T08:00:50Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242562,
+    "title": "Problem proposal: Sierpiński hexagon Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242562",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:19:53Z",
+    "updated": "2026-12-24T08:07:43Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242564,
+    "title": "Problem proposal: Minkowski sausage Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242564",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:20:01Z",
+    "updated": "2026-12-24T08:07:37Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242565,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242565",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T01:20:03Z",
+    "updated": "2026-12-15T14:15:24Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242568,
+    "title": "Problem proposal: Two-by-five Cantor product Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242568",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:20:10Z",
+    "updated": "2026-12-24T14:34:57Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242570,
+    "title": "Problem proposal: Three-by-four Cantor product Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242570",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:20:20Z",
+    "updated": "2026-12-24T08:07:36Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242571,
+    "title": "Problem proposal: Four-by-five Cantor product Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242571",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:20:38Z",
+    "updated": "2026-12-24T08:07:31Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242572,
+    "title": "Problem proposal: Eleven-of-thirteen Cantor set Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242572",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:20:48Z",
+    "updated": "2026-12-24T08:07:48Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242573,
+    "title": "Problem proposal: Thirteen-of-fifteen Cantor set Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242573",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:21:09Z",
+    "updated": "2026-12-24T08:07:34Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242578,
+    "title": "Problem proposal: Three-by-five Cantor product Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242578",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:21:45Z",
+    "updated": "2026-12-24T08:07:43Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 242580,
+    "title": "Problem proposal: Four-by-four Cantor product Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/242580",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T01:22:08Z",
+    "updated": "2026-12-24T08:07:29Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 244188,
+    "title": "CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/244188",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T04:36:51Z",
+    "updated": "2026-12-15T14:04:04Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 244462,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/244462",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T04:59:11Z",
+    "updated": "2026-12-15T13:57:25Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 245894,
+    "title": "Erdos590.erdos_590.variants.two",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/245894",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T08:00:44Z",
+    "updated": "2026-12-10T20:27:35Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248096,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248096",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T15:02:46Z",
+    "updated": "2026-12-15T14:36:48Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248158,
+    "title": "Propose signed credit for Lean-verified mathematical building blocks",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248158",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-10T15:18:40Z",
+    "updated": "2026-12-13T11:29:10Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248191,
+    "title": "Problem proposal: Quadratic Koch Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248191",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T15:27:11Z",
+    "updated": "2026-12-24T09:43:36Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248192,
+    "title": "Problem proposal: Revised Peano Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248192",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T15:27:20Z",
+    "updated": "2026-12-24T09:43:38Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248223,
+    "title": "Problem proposal: Revised Sierpiński Arrowhead Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248223",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T15:36:36Z",
+    "updated": "2026-12-24T08:07:23Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248273,
+    "title": "Problem proposal: 17-of-35 Cantor Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248273",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T15:52:11Z",
+    "updated": "2026-12-24T08:07:23Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248275,
+    "title": "Problem proposal: 19-of-39 Cantor Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248275",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T15:52:31Z",
+    "updated": "2026-12-24T08:20:09Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248283,
+    "title": "Problem proposal: 23-of-47 Cantor Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248283",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-10T15:53:51Z",
+    "updated": "2026-12-24T08:07:21Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 248456,
+    "title": "BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T16:48:30Z",
+    "updated": "2026-12-15T14:10:39Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 250974,
+    "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/250974",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-10T23:56:40Z",
+    "updated": "2026-12-15T10:26:32Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251049,
+    "title": "Classical Collatz research: exact residue constraints for repeating parity blocks",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251049",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:03:49Z",
+    "updated": "2026-12-24T08:13:19Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251056,
+    "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251056",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-11T00:04:33Z",
+    "updated": "2026-12-15T10:32:57Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251061,
+    "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251061",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-11T00:05:06Z",
+    "updated": "2026-12-15T10:32:27Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251062,
+    "title": "SAT proof-complexity research: checked cache bounds and verifier adapters",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251062",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:05:18Z",
+    "updated": "2026-12-24T08:07:18Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251063,
+    "title": "Hilbert cycle research: exact residue lifts and survivor exclusions",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:05:19Z",
+    "updated": "2026-12-24T14:32:51Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251064,
+    "title": "Lonely Runner research: interval survival and proof-piece evidence",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251064",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:05:20Z",
+    "updated": "2026-12-24T08:18:10Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251065,
+    "title": "Ternary seven-cycle research: cycle evidence and expanding block complexity",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251065",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:05:20Z",
+    "updated": "2026-12-24T08:07:20Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251078,
+    "title": "Ternary seven-cycle research: verified least period and Lean axiom audit",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251078",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:11:04Z",
+    "updated": "2026-12-24T08:13:34Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 251173,
+    "title": "Classical Collatz research: matching parity factors recover exact prefix residues",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/251173",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-11T00:24:11Z",
+    "updated": "2026-12-24T08:07:19Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 257417,
+    "title": "[infra] Add 50 PRs to the ilakkmanoharan profile",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/257417",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-11T15:15:54Z",
+    "updated": "2026-12-13T11:28:24Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273327,
+    "title": "Problem proposal: Hilbert Octant Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273327",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:34:35Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273332,
+    "title": "Problem proposal: Vicsek Corners and Center Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273332",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:34:57Z",
+    "updated": "2026-12-24T08:06:44Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273334,
+    "title": "Problem proposal: Ternary Cantor Endpoints Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273334",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:35:11Z",
+    "updated": "2026-12-24T09:44:51Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273338,
+    "title": "Problem proposal: Binary Sierpiński Triangle Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273338",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:35:30Z",
+    "updated": "2026-12-24T14:23:14Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273343,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273343",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:35:50Z",
+    "updated": "2026-12-24T14:23:16Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273347,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 3",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273347",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:36:03Z",
+    "updated": "2026-12-24T14:23:18Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273350,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 4",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273350",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:36:17Z",
+    "updated": "2026-12-24T14:23:21Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273358,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 6",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273358",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:36:51Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273359,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 7",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273359",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:36:52Z",
+    "updated": "2026-12-24T14:23:23Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273360,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 5",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273360",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:36:53Z",
+    "updated": "2026-12-24T14:23:25Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273367,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 9",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273367",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:37:12Z",
+    "updated": "2026-12-24T14:23:27Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273368,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 8",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273368",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:37:15Z",
+    "updated": "2026-12-24T14:23:29Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273369,
+    "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 10",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273369",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:37:15Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273373,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273373",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:37:45Z",
+    "updated": "2026-12-24T14:23:31Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273375,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 4",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273375",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:37:49Z",
+    "updated": "2026-12-24T14:23:33Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273376,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 3",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273376",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:37:49Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273380,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 5",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273380",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:04Z",
+    "updated": "2026-12-24T10:48:33Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273382,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 7",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273382",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:06Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273383,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 6",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273383",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:06Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273387,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 9",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273387",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:20Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273389,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 10",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273389",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:29Z",
+    "updated": "2026-12-24T11:57:59Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273390,
+    "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 8",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273390",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:33Z",
+    "updated": "2026-12-24T10:48:38Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273394,
+    "title": "Problem proposal: Bedford–McMullen Carpet Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273394",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:55Z",
+    "updated": "2026-12-24T08:06:44Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273395,
+    "title": "Problem proposal: Fibonacci-Word Curve Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273395",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:56Z",
+    "updated": "2026-12-24T14:23:35Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273396,
+    "title": "Problem proposal: Pascal Cells Modulo 3 Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273396",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:38:58Z",
+    "updated": "2026-12-24T08:06:44Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273398,
+    "title": "Problem proposal: Paperfolding Dragon Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273398",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:39:22Z",
+    "updated": "2026-12-24T14:23:37Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273399,
+    "title": "Problem proposal: Vicsek Cross Adjacency Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273399",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:39:22Z",
+    "updated": "2026-12-24T08:06:45Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273400,
+    "title": "Problem proposal: Rauzy Substitution Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273400",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:39:23Z",
+    "updated": "2026-12-24T14:23:39Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273403,
+    "title": "Problem proposal: Sierpiński Tetrahedron Omitted Corners Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273403",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:39:39Z",
+    "updated": "2026-12-24T14:23:42Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273404,
+    "title": "Problem proposal: Koch Turns at Two Scales Cycle-Entry Conjecture",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273404",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T17:39:40Z",
+    "updated": "2026-12-24T14:23:44Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273896,
+    "title": "Research: 3-torsion in Sha for the conductor-32 BSD example",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273896",
+    "visibility": "external source",
+    "status": "open draft",
+    "created": "2026-12-12T18:17:42Z",
+    "updated": "2026-12-24T08:06:44Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 273950,
+    "title": "Research: 3-torsion in Sha for the conductor-32 BSD example",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/273950",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-12T18:19:31Z",
+    "updated": "2026-12-12T19:56:34Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 274551,
+    "title": "Reduction: WeierstrassCurve.Affine.Rat.strongBSD",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551",
+    "visibility": "external source",
+    "status": "open draft",
+    "created": "2026-12-12T18:56:54Z",
+    "updated": "2026-12-24T14:38:49Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 275604,
+    "title": "[infra] Document how to triage zero-job Actions startup failures",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/275604",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-12T20:18:19Z",
+    "updated": "2026-12-24T08:06:41Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 277414,
+    "title": "Collatz research: finite correction bound for distinct odd states",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/277414",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T00:31:44Z",
+    "updated": "2026-12-24T08:06:37Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 277424,
+    "title": "Prove arithmetic progression rigidity for four expanding Collatz blocks",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/277424",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T00:32:56Z",
+    "updated": "2026-12-24T08:06:39Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 277443,
+    "title": "Collatz residue-27 research: five fixed-window parity classes",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/277443",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T00:34:46Z",
+    "updated": "2026-12-24T08:06:36Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 278103,
+    "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/278103",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T01:52:54Z",
+    "updated": "2026-12-24T08:06:37Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 278104,
+    "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/278104",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T01:52:54Z",
+    "updated": "2026-12-24T14:33:28Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 278106,
+    "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/278106",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:02Z",
+    "updated": "2026-12-24T08:06:36Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 278116,
+    "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/278116",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:44Z",
+    "updated": "2026-12-24T08:06:37Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 278119,
+    "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/278119",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T01:53:49Z",
+    "updated": "2026-12-24T08:06:36Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 288015,
+    "title": "Collatz research: finite parity-witness bounds for residue 27",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/288015",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T19:52:20Z",
+    "updated": "2026-12-24T14:41:40Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 289150,
+    "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T23:01:25Z",
+    "updated": "2026-12-24T08:12:48Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 289164,
+    "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/289164",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T23:04:31Z",
+    "updated": "2026-12-24T14:35:50Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 289230,
+    "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/289230",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-13T23:15:28Z",
+    "updated": "2026-12-24T08:13:21Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 289820,
+    "title": "[infra] Prepare the strong BSD statement repair for the checker pin",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/289820",
+    "visibility": "external source",
+    "status": "open draft",
+    "created": "2026-12-14T00:32:34Z",
+    "updated": "2026-12-24T14:32:06Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 291503,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2: fixed odd-count …",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/291503",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-14T04:17:38Z",
+    "updated": "2026-12-23T20:33:47Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 291754,
+    "title": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2: finite survivor exhaustion",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/291754",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-14T04:53:24Z",
+    "updated": "2026-12-23T20:33:46Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 291789,
+    "title": "Shorter exact Syracuse affine-word source injection proof",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/291789",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-14T04:56:35Z",
+    "updated": "2026-12-15T10:19:32Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 291799,
+    "title": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1: three modulo-16 signatures",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/291799",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-14T04:59:17Z",
+    "updated": "2026-12-15T10:28:47Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 291916,
+    "title": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2: harmonic prefix deficit",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/291916",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-14T05:04:51Z",
+    "updated": "2026-12-23T20:33:47Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 291923,
+    "title": "Problem proposal: Four-block escape for the shortcut Collatz map",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/291923",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-14T05:05:33Z",
+    "updated": "2026-12-24T16:34:28Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 303804,
+    "title": "Collatz research: finite parity precision and the fixed-residue quotient obstruction",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/303804",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-16T20:47:39Z",
+    "updated": "2026-12-24T08:05:31Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 304096,
+    "title": "mo-302997: Shorter Frobenius perturbation proof",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/304096",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-16T22:32:12Z",
+    "updated": "2026-12-19T06:03:54Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 304717,
+    "title": "Collatz research: finite-count bridges for predecessor density",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/304717",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T01:26:39Z",
+    "updated": "2026-12-24T08:05:27Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 304872,
+    "title": "[batch] Collatz weighted orbit meetings and cycle residues modulo three",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/304872",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T02:31:13Z",
+    "updated": "2026-12-24T08:05:36Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 305626,
+    "title": "[batch] Two reductions for descendants of Collatz R3.H1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/305626",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-17T05:08:06Z",
+    "updated": "2026-12-24T08:05:41Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 309557,
+    "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H2.R1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/309557",
+    "visibility": "external source",
+    "status": "merged",
+    "created": "2026-12-17T21:46:28Z",
+    "updated": "2026-12-23T21:57:18Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 309693,
+    "title": "[batch] 1 files: oeis-a374464.R1.H1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/309693",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-17T21:56:44Z",
+    "updated": "2026-12-21T21:20:08Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 333550,
+    "title": "[batch] 1 file: wpc-yang-mills-existence-and-mass-gap.R1.H2.R1.H2.R1.H1.R1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/333550",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-22T00:12:59Z",
+    "updated": "2026-12-24T08:04:23Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 336178,
+    "title": "[batch] 1 file: wpc-yang-mills-existence-and-mass-gap.R1.H2.R1.H2.R1.H2.R1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/336178",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-22T18:20:16Z",
+    "updated": "2026-12-24T08:04:09Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 337172,
+    "title": "[batch] Collatz research: finite parity words, synchronized odd-step quota, and depth-20 four-block minimum",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/337172",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-23T00:17:22Z",
+    "updated": "2026-12-24T08:04:07Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 337173,
+    "title": "[batch] Collatz-variant research: residue-affine descent foundations, repeated factors, and ternary EEED",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/337173",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-23T00:17:26Z",
+    "updated": "2026-12-24T08:04:07Z"
+  },
+  {
+    "repository": "lefttosolve2/open-math-agents",
+    "number": 337174,
+    "title": "Collatz research: four checked follow-up reductions for R3.H1 batch #305626",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/337174",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-23T00:17:30Z",
+    "updated": "2026-12-24T08:04:07Z"
+  },
+  {
+    "repository": "TauCetiProject/TauCetiRoadmap",
+    "number": 6528,
+    "title": "Specify boundary agreement for CNF restriction",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6528",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-15T23:00:58Z",
+    "updated": "2026-12-17T16:18:34Z"
+  },
+  {
+    "repository": "TauCetiProject/TauCetiRoadmap",
+    "number": 6534,
+    "title": "Add finite Collatz parity itineraries and descent certificates roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T23:08:57Z",
+    "updated": "2026-12-16T08:41:43Z"
+  },
+  {
+    "repository": "TauCetiProject/TauCetiRoadmap",
+    "number": 6541,
+    "title": "Specify prime divisors of geometric sums",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541",
+    "visibility": "external source",
+    "status": "open for review",
+    "created": "2026-12-15T23:28:54Z",
+    "updated": "2026-12-17T16:18:35Z"
+  },
+  {
+    "repository": "TauCetiProject/TauCetiRoadmap",
+    "number": 6543,
+    "title": "Specify a finite escape bound for circle multiplication",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543",
+    "visibility": "external source",
+    "status": "closed, not merged",
+    "created": "2026-12-15T23:32:17Z",
+    "updated": "2026-12-17T07:25:17Z"
+  }
+]

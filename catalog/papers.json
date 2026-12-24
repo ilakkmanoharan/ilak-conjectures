@@ -1,0 +1,3617 @@
+[
+  {
+    "slug": "17-of-35-cantor-cycle-entry",
+    "title": "The 17-of-35 Cantor Cycle-Entry Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/17-of-35-cantor-cycle-entry",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/17-of-35-cantor-cycle-entry",
+    "archivedPath": "papers/17-of-35-cantor-cycle-entry/manuscript.md",
+    "sourceBlob": "dcada34361c66e86c3492072c39eaa1f4aa940c4",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/17-of-35-cantor-cycle-entry/17-of-35-cantor-cycle-entry.pdf"
+      },
+      {
+        "label": "Manuscript and reproducibility source",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/17-of-35-cantor-cycle-entry"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#cantor-cycle-entry-conjectures"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026m"
+      }
+    ]
+  },
+  {
+    "slug": "19-of-39-cantor-cycle-entry",
+    "title": "The 19-of-39 Cantor Cycle-Entry Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/19-of-39-cantor-cycle-entry",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/19-of-39-cantor-cycle-entry",
+    "archivedPath": "papers/19-of-39-cantor-cycle-entry/manuscript.md",
+    "sourceBlob": "d4b8da24ff5e9894deaa77f6bd852166319dd20c",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/19-of-39-cantor-cycle-entry/19-of-39-cantor-cycle-entry.pdf"
+      },
+      {
+        "label": "Manuscript and reproducibility source",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/19-of-39-cantor-cycle-entry"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#cantor-cycle-entry-conjectures"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026n"
+      }
+    ]
+  },
+  {
+    "slug": "23-of-47-cantor-cycle-entry",
+    "title": "The 23-of-47 Cantor Cycle-Entry Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/23-of-47-cantor-cycle-entry",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/23-of-47-cantor-cycle-entry",
+    "archivedPath": "papers/23-of-47-cantor-cycle-entry/manuscript.md",
+    "sourceBlob": "3f7b0c713c5bd6831843c99cd77cc8a0ff146f19",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/23-of-47-cantor-cycle-entry/23-of-47-cantor-cycle-entry.pdf"
+      },
+      {
+        "label": "Manuscript and reproducibility source",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/23-of-47-cantor-cycle-entry"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#cantor-cycle-entry-conjectures"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026o"
+      }
+    ]
+  },
+  {
+    "slug": "adaptive-scientific-discovery-benchmark-asdb",
+    "title": "Adaptive Scientific Discovery Benchmark (ASDB): A Two-Track Framework for Evaluating Interactive Agents",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-19",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/adaptive-scientific-discovery-benchmark-asdb",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/adaptive-scientific-discovery-benchmark-asdb",
+    "archivedPath": "papers/adaptive-scientific-discovery-benchmark-asdb/manuscript.md",
+    "sourceBlob": "7e42a93eedc43d2335c95563b6e0e86c7eca96ed",
+    "repositoryLinks": [
+      {
+        "label": "Understanding Action Semantics Inference Through State Transitions in ASRA",
+        "href": "https://sci-layer.vercel.app/articles/understanding-action-semantics-inference-through-state-transitions-in-asra"
+      },
+      {
+        "label": "Transition-Centric Adaptive Reasoning: ASRA Phase 1",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "Architectures for Adaptive Scientific Reasoning Under Uncertainty",
+        "href": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty"
+      },
+      {
+        "label": "Repeated-Run Learning Evaluation for ARC-AGI-3",
+        "href": "https://sci-layer.vercel.app/articles/asra-repeated-run-eval-arc-agi-3"
+      }
+    ]
+  },
+  {
+    "slug": "adic-geometry-collatz-survivor-trees",
+    "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/adic-geometry-collatz-survivor-trees",
+    "archivedPath": "papers/adic-geometry-collatz-survivor-trees/manuscript.md",
+    "sourceBlob": "a5193a3003ef9c78dc6ed0b4c0d0ee2cda1a1435",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.tex"
+      },
+      {
+        "label": "Left to Solve repeated-factor research fork PR #7",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7"
+      },
+      {
+        "label": "LemmaPilot repeated-factor research PR #29",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29"
+      },
+      {
+        "label": "Pinned Lean kernel check of the repeated-factor equivalence",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213277"
+      },
+      {
+        "label": "Related Left to Solve PR #251049",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251049"
+      },
+      {
+        "label": "Related Left to Solve PR #251056",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251056"
+      },
+      {
+        "label": "Related Left to Solve PR #251173",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      },
+      {
+        "label": "Related Left to Solve PR #291754",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees"
+      }
+    ]
+  },
+  {
+    "slug": "agent-context-as-a-data-layer",
+    "title": "Agent Context as a Data Layer: Beyond Chat History and RAG",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-23",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/agent-context-as-a-data-layer",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/agent-context-as-a-data-layer",
+    "archivedPath": "papers/agent-context-as-a-data-layer/manuscript.md",
+    "sourceBlob": "e7fe0ec3ae8e7ab1d1382fa85cd67963ebabaedd",
+    "repositoryLinks": [
+      {
+        "label": "Transition-centric memory and directed exploration (ASRA)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-memory-and-directed-exploration-asra"
+      },
+      {
+        "label": "ASRA Phase 1 — Transition-centric experience",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "Hire My Agents",
+        "href": "https://ilakk-manoharan.vercel.app/hire-my-agents"
+      }
+    ]
+  },
+  {
+    "slug": "analytic-collatz-reductions",
+    "title": "Analytic Collatz Reductions and Finite Descent Certificates",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-13",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/analytic-collatz-reductions",
+    "archivedPath": "papers/analytic-collatz-reductions/manuscript.md",
+    "sourceBlob": "7926c9ad61e226ce135cc0a6de3e76fce0972c24",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/analytic-collatz-reductions/analytic-collatz-reductions.pdf"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/analytic-collatz-reductions/analytic-collatz-reductions-source.zip"
+      },
+      {
+        "label": "Combined Lean formalisation",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/f0c650871425a0ee0be04633bada85b45895defa/content/articles/analytic-collatz-reductions/Formal/CollatzAnalyticReductions.lean"
+      },
+      {
+        "label": "Combined kernel axiom report",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/f0c650871425a0ee0be04633bada85b45895defa/content/articles/analytic-collatz-reductions/Formal/AXIOMS-CollatzAnalyticReductions.txt"
+      },
+      {
+        "label": "LemmaPilot proof record",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions#analytic-collatz-reductions"
+      },
+      {
+        "label": "Registered Collatz target",
+        "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+      },
+      {
+        "label": "Left to Solve PR #289150",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/289150"
+      },
+      {
+        "label": "LemmaPilot PR #26",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"
+      },
+      {
+        "label": "Pinned SurvivorExhaustion.lean and axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/Formal"
+      },
+      {
+        "label": "Left to Solve PR #289164",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/289164"
+      },
+      {
+        "label": "LemmaPilot PR #27",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27"
+      },
+      {
+        "label": "Pinned HarmonicCriterion.lean and axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/Formal"
+      },
+      {
+        "label": "Left to Solve PR #289230",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+      },
+      {
+        "label": "LemmaPilot PR #28",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28"
+      },
+      {
+        "label": "Pinned OddWindowArithmetic.lean and axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal"
+      },
+      {
+        "label": "Collatz Conjecture Challenge record",
+        "href": "https://ccchallenge.org/#Manoharan2026aa"
+      },
+      {
+        "label": "Zenodo version DOI",
+        "href": "https://doi.org/10.5281/zenodo.25169667"
+      }
+    ]
+  },
+  {
+    "slug": "arc-agi-3-kaggle-gateway-deployment-spec",
+    "title": "ARC-AGI-3 Kaggle Gateway Deployment Specification",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-28",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/arc-agi-3-kaggle-gateway-deployment-spec",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/arc-agi-3-kaggle-gateway-deployment-spec",
+    "archivedPath": "papers/arc-agi-3-kaggle-gateway-deployment-spec/manuscript.md",
+    "sourceBlob": "49e2cdabaed5d51f20d418cebc38086b9e71e626",
+    "repositoryLinks": [
+      {
+        "label": "Official ARC-AGI-3 Kaggle Starter",
+        "href": "https://github.com/arcprize/ARC-AGI-3-Kaggle-Starter"
+      },
+      {
+        "label": "ASRA shared gateway notebook builder",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/kaggle-notebooks/_shared"
+      },
+      {
+        "label": "ASRA Phase 1 Kaggle kernel",
+        "href": "https://www.kaggle.com/code/ilakkmanoharan/asra-phase-1-arc-prize-2026"
+      },
+      {
+        "label": "ASRA integrated architecture",
+        "href": "https://sci-layer.vercel.app/articles/asra-integrated-architecture"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "slug": "architectures-adaptive-scientific-reasoning-under-uncertainty",
+    "title": "Architectures for Adaptive Scientific Reasoning Under Uncertainty",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/architectures-adaptive-scientific-reasoning-under-uncertainty",
+    "archivedPath": "papers/architectures-adaptive-scientific-reasoning-under-uncertainty/manuscript.md",
+    "sourceBlob": "2058e6a36473a9193b0b766fcbf667c074b90685",
+    "repositoryLinks": []
+  },
+  {
+    "slug": "arithmetic-geometry-collatz-dynamics",
+    "title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/arithmetic-geometry-collatz-dynamics",
+    "archivedPath": "papers/arithmetic-geometry-collatz-dynamics/manuscript.md",
+    "sourceBlob": "28af368eeb38673cf2a3c04fe9dc63ad5382d29b",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213063"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics"
+      }
+    ]
+  },
+  {
+    "slug": "asra-arc-agi-3-evaluation-report-v0",
+    "title": "ASRA Evaluation Report — ARC-AGI-3 & Phase Benchmarks (v0)",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-28",
+    "version": 0,
+    "url": "https://sci-layer.vercel.app/articles/asra-arc-agi-3-evaluation-report-v0",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-arc-agi-3-evaluation-report-v0",
+    "archivedPath": "papers/asra-arc-agi-3-evaluation-report-v0/manuscript.md",
+    "sourceBlob": "34127bc061c7aa44abd5c3706d43883f656b41d9",
+    "repositoryLinks": [
+      {
+        "label": "ASRA repository",
+        "href": "https://github.com/ilakkmanoharan/asra"
+      },
+      {
+        "label": "Gateway deployment spec",
+        "href": "https://sci-layer.vercel.app/articles/arc-agi-3-kaggle-gateway-deployment-spec"
+      },
+      {
+        "label": "Repeated-run eval protocol",
+        "href": "https://sci-layer.vercel.app/articles/asra-repeated-run-eval-arc-agi-3"
+      },
+      {
+        "label": "Phase 2 Original ARC results",
+        "href": "https://sci-layer.vercel.app/articles/asra-phase-2-original-arc-evaluation-results"
+      },
+      {
+        "label": "ASRA integrated architecture",
+        "href": "https://sci-layer.vercel.app/articles/asra-integrated-architecture"
+      }
+    ]
+  },
+  {
+    "slug": "asra-for-decision-biology",
+    "title": "ASRA for Decision Biology",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-10",
+    "version": 2,
+    "url": "https://sci-layer.vercel.app/articles/asra-for-decision-biology",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-for-decision-biology",
+    "archivedPath": "papers/asra-for-decision-biology/manuscript-v2.md",
+    "sourceBlob": "e27a6a300db1e0659046545d1a2dc0e78f199a91",
+    "repositoryLinks": [
+      {
+        "label": "Decision Biology project publications",
+        "href": "https://decision-biology.vercel.app/research#publications"
+      }
+    ]
+  },
+  {
+    "slug": "asra-integrated-architecture",
+    "title": "ASRA Integrated Architecture — Nine-Layer Stack Reference",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-28",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/asra-integrated-architecture",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-integrated-architecture",
+    "archivedPath": "papers/asra-integrated-architecture/manuscript.md",
+    "sourceBlob": "992cb35ad622adce2db7c7215f45b7fc20df6a89",
+    "repositoryLinks": [
+      {
+        "label": "ASRA repository (integrated research library)",
+        "href": "https://github.com/ilakkmanoharan/asra"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "ASRA Phase 9 preprint (Integration & Final Submission)",
+        "href": "https://sci-layer.vercel.app/articles/final-submission-research-story-asra-phase-9"
+      },
+      {
+        "label": "Gateway notebook builder (Kaggle competition pattern)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/kaggle-notebooks/_shared"
+      },
+      {
+        "label": "Phase 3 technical specification",
+        "href": "https://sci-layer.vercel.app/articles/asra-phase-3-exploration-memory-navigation-spec"
+      },
+      {
+        "label": "Evaluation Report v0",
+        "href": "https://sci-layer.vercel.app/articles/asra-arc-agi-3-evaluation-report-v0"
+      },
+      {
+        "label": "Gateway deployment spec",
+        "href": "https://sci-layer.vercel.app/articles/arc-agi-3-kaggle-gateway-deployment-spec"
+      },
+      {
+        "label": "Architectures for Adaptive Scientific Reasoning (foundations)",
+        "href": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty"
+      }
+    ]
+  },
+  {
+    "slug": "asra-lora-adaptive-scientific-reasoning-lora-fine-tuning",
+    "title": "ASRA-LoRA: Adaptive Scientific Reasoning through LoRA Fine-Tuning",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-24",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/asra-lora-adaptive-scientific-reasoning-lora-fine-tuning",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-lora-adaptive-scientific-reasoning-lora-fine-tuning",
+    "archivedPath": "papers/asra-lora-adaptive-scientific-reasoning-lora-fine-tuning/manuscript.md",
+    "sourceBlob": "7d609d396d2c1f7527f9e630c8291275dc930a3f",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 1 — Transition-centric experience",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "Adaptive Scientific Discovery Benchmark (ASDB)",
+        "href": "https://sci-layer.vercel.app/articles/adaptive-scientific-discovery-benchmark-asdb"
+      },
+      {
+        "label": "Transition-Centric Memory and Directed Exploration",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-memory-and-directed-exploration-asra"
+      }
+    ]
+  },
+  {
+    "slug": "asra-phase-2-original-arc-evaluation-results",
+    "title": "ASRA Phase 2 — Original ARC Full-Dataset Evaluation Results",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-28",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/asra-phase-2-original-arc-evaluation-results",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-phase-2-original-arc-evaluation-results",
+    "archivedPath": "papers/asra-phase-2-original-arc-evaluation-results/manuscript.md",
+    "sourceBlob": "431b24475c75accf7378a8cbe438b00b797e2eb6",
+    "repositoryLinks": [
+      {
+        "label": "Phase 2 evaluation data (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/data/analysis/phase2"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Object-Centric Reasoning)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "ASRA Evaluation Report v0",
+        "href": "https://sci-layer.vercel.app/articles/asra-arc-agi-3-evaluation-report-v0"
+      },
+      {
+        "label": "Perception implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/perception"
+      }
+    ]
+  },
+  {
+    "slug": "asra-phase-3-exploration-memory-navigation-spec",
+    "title": "ASRA Phase 3 — Exploration, Memory, and Navigation (Technical Specification)",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-07-01",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/asra-phase-3-exploration-memory-navigation-spec",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-phase-3-exploration-memory-navigation-spec",
+    "archivedPath": "papers/asra-phase-3-exploration-memory-navigation-spec/manuscript.md",
+    "sourceBlob": "28e27382e6b3e71bc90d2fd71f56fb5328e63c7b",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 3 — ARC Prize 2026 (companion notebook, ASRA repo)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase3/asra-phase-3-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 3 exploration implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/exploration"
+      },
+      {
+        "label": "Phase 3 conceptual preprint (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA Phase 2 preprint",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      }
+    ]
+  },
+  {
+    "slug": "asra-repeated-run-eval-arc-agi-3",
+    "title": "Repeated-Run Learning Evaluation for ARC-AGI-3 — Protocol and ASRA Mapping",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-28",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/asra-repeated-run-eval-arc-agi-3",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-repeated-run-eval-arc-agi-3",
+    "archivedPath": "papers/asra-repeated-run-eval-arc-agi-3/manuscript.md",
+    "sourceBlob": "514ac1fa36c9e98a3d2d6bd0e49c824c4f9d9029",
+    "repositoryLinks": [
+      {
+        "label": "ASRA transition schema",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/asra-arc/src/asra/memory/transition_schema.py"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "ASRA Phase 3 preprint (Exploration & Memory)",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA integrated architecture",
+        "href": "https://sci-layer.vercel.app/articles/asra-integrated-architecture"
+      },
+      {
+        "label": "ARC-AGI-3 Kaggle gateway deployment spec",
+        "href": "https://sci-layer.vercel.app/articles/arc-agi-3-kaggle-gateway-deployment-spec"
+      }
+    ]
+  },
+  {
+    "slug": "asra-vs-buchanan-mathematical-theory-of-memory",
+    "title": "ASRA vs Buchanan–Ma: A Mathematical Theory of Memory",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-08",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/asra-vs-buchanan-mathematical-theory-of-memory",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/asra-vs-buchanan-mathematical-theory-of-memory",
+    "archivedPath": "papers/asra-vs-buchanan-mathematical-theory-of-memory/manuscript.md",
+    "sourceBlob": "21fc54109fb698a0c56c1c98491cc0c8e8cbd95b",
+    "repositoryLinks": [
+      {
+        "label": "Buchanan et al. — arXiv:2606.06624 (source PDF)",
+        "href": "https://arxiv.org/pdf/2606.06624"
+      },
+      {
+        "label": "ASRA concept review (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "ASRA Phase 4 preprint (Causal Semantics)",
+        "href": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4"
+      },
+      {
+        "label": "ASRA Phase 5 preprint (Goal Inference)",
+        "href": "https://sci-layer.vercel.app/articles/goal-inference-hypothesis-ranking-asra-phase-5"
+      },
+      {
+        "label": "ASRA Phase 8 preprint (Decision Biology Bridge)",
+        "href": "https://sci-layer.vercel.app/articles/decision-biology-bridge-asra-phase-8"
+      },
+      {
+        "label": "ASRA research bundles (content/asra)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/asra"
+      }
+    ]
+  },
+  {
+    "slug": "atlas-gs-end-to-end-implementation",
+    "title": "Atlas-GS: An End-to-End Implementation of Gaussian World Modeling for Embodied Robotics",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/atlas-gs-end-to-end-implementation",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/atlas-gs-end-to-end-implementation",
+    "archivedPath": "papers/atlas-gs-end-to-end-implementation/manuscript.md",
+    "sourceBlob": "cbc58fd213de5afafbc1268a9a26d1b0412038f9",
+    "repositoryLinks": [
+      {
+        "label": "NFM · Atlas-GS implementation",
+        "href": "https://github.com/ilakkmanoharan/Nature-Foundation-Models/tree/main/NFM-Robotics/Atlas/Atlas-GS"
+      }
+    ]
+  },
+  {
+    "slug": "backward-collatz-fractal-descent",
+    "title": "The Backward Collatz Fractal and the Problem of Descent",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-07",
+    "version": 4,
+    "url": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent",
+    "archivedPath": "papers/backward-collatz-fractal-descent/manuscript-v4.md",
+    "sourceBlob": "9304925cb66c98f45a4194a05052b47fa3ad432b",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+      },
+      {
+        "label": "Lean and computational artifacts",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent"
+      },
+      {
+        "label": "Interactive tree and orbit simulation",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#backward-fractal"
+      },
+      {
+        "label": "LeftToSolve problem brief",
+        "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026j"
+      },
+      {
+        "label": "BackwardCollatz.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/BackwardCollatz.lean"
+      },
+      {
+        "label": "ResidueDescent.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/ResidueDescent.lean"
+      }
+    ]
+  },
+  {
+    "slug": "beal-local-residue-certificates",
+    "title": "Local Residue Certificates for Mixed Beal Signatures",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates",
+    "archivedPath": "papers/beal-local-residue-certificates/manuscript.md",
+    "sourceBlob": "06fa016f9d00447dce2d032667c4c381f46526de",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/beal-local-residue-certificates/beal-local-residue-certificates.pdf"
+      },
+      {
+        "label": "Lean evidence and manuscript",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates"
+      },
+      {
+        "label": "Beal research graph",
+        "href": "https://sci-layer.vercel.app/papers/beal-research-graph.json"
+      },
+      {
+        "label": "Zenodo archival DOI",
+        "href": "https://doi.org/10.5281/zenodo.25076482"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates"
+      }
+    ]
+  },
+  {
+    "slug": "beal-mod16-fourth-power-reduction",
+    "title": "A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal’s Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-mod16-fourth-power-reduction",
+    "archivedPath": "papers/beal-mod16-fourth-power-reduction/manuscript.md",
+    "sourceBlob": "e5d7cdc95d79faba836d19e917629bc9c360d07e",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/beal-mod16-fourth-power-reduction/beal-mod16-fourth-power-reduction.pdf"
+      },
+      {
+        "label": "Left to Solve PR #291799",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+      },
+      {
+        "label": "Earlier Beal residue certificates",
+        "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206091"
+      }
+    ]
+  },
+  {
+    "slug": "beal-normalization-and-branch-interfaces",
+    "title": "Primitive Normalization and Branch Interfaces for the Beal Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-normalization-and-branch-interfaces",
+    "archivedPath": "papers/beal-normalization-and-branch-interfaces/manuscript.md",
+    "sourceBlob": "b27acd41209a7e7a97b6d7dc55beaa79e05590ca",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/beal-normalization-and-branch-interfaces/beal-normalization-and-branch-interfaces.pdf"
+      },
+      {
+        "label": "Lean evidence and manuscript",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-normalization-and-branch-interfaces"
+      },
+      {
+        "label": "Beal research graph",
+        "href": "https://sci-layer.vercel.app/papers/beal-research-graph.json"
+      },
+      {
+        "label": "Zenodo archival DOI",
+        "href": "https://doi.org/10.5281/zenodo.25076495"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces"
+      }
+    ]
+  },
+  {
+    "slug": "causal-action-semantics-asra-phase-4",
+    "title": "Causal Action Semantics: ASRA Phase 4 — From Observed Effects to Intervention Reasoning",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-07-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/causal-action-semantics-asra-phase-4",
+    "archivedPath": "papers/causal-action-semantics-asra-phase-4/manuscript.md",
+    "sourceBlob": "a5dc830e6ab012c5537336792f14bff32821b9f1",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 4 — ARC Prize 2026 (companion notebook, ASRA repo)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase4/asra-phase-4-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 4 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-4-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 4 causality implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/causality"
+      },
+      {
+        "label": "ASRA Phase 3 preprint (Navigation & Memory)",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Observation Engine)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "slug": "certified-clause-learning-neural-sat",
+    "title": "Certified Clause Learning and Neural Ranking in SAT Search",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-05",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/certified-clause-learning-neural-sat",
+    "archivedPath": "papers/certified-clause-learning-neural-sat/manuscript.md",
+    "sourceBlob": "84f33a7189fc02754ece22c6e6c43924896dba47",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf"
+      },
+      {
+        "label": "Manuscript (Word)",
+        "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.docx"
+      },
+      {
+        "label": "Companion Lean source and experiments",
+        "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/d7c8f11/research/parallel-sat"
+      },
+      {
+        "label": "First paper in the series",
+        "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+      },
+      {
+        "label": "Second paper in the series",
+        "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+      },
+      {
+        "label": "SatResolutionCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatResolutionCache.lean"
+      },
+      {
+        "label": "SatRenamingCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatRenamingCache.lean"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-curvature-and-ternary-seven-cycle",
+    "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-curvature-and-ternary-seven-cycle",
+    "archivedPath": "papers/collatz-curvature-and-ternary-seven-cycle/manuscript.md",
+    "sourceBlob": "d2e8c38f051f251bafd75ff39df557e96adf0525",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf"
+      },
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25014267"
+      },
+      {
+        "label": "Curvature and control-map simulation",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/measure_curve.py"
+      },
+      {
+        "label": "Ternary orbit and cycle enumeration",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/ternary_experiment.py"
+      },
+      {
+        "label": "Binary experiment results",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/binary-results.json"
+      },
+      {
+        "label": "Ternary experiment results",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-curvature-and-ternary-seven-cycle/ternary-results.json"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026g"
+      },
+      {
+        "label": "TernarySevenCycle.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-descent-valuation-word-cutoffs",
+    "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-descent-valuation-word-cutoffs",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-descent-valuation-word-cutoffs",
+    "archivedPath": "papers/collatz-descent-valuation-word-cutoffs/manuscript.md",
+    "sourceBlob": "f2ccc16e3af34e6c9255d316f848e161af984fb4",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs.pdf"
+      },
+      {
+        "label": "Left to Solve PR · Affine survivor cutoff",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278103"
+      },
+      {
+        "label": "Pinned Lean evidence · Affine survivor cutoff",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278103/commits/01e6f8d9a02e30d702a71c0bf9127be83173c4e4"
+      },
+      {
+        "label": "LemmaPilot PR · Affine survivor cutoff",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21"
+      },
+      {
+        "label": "Left to Solve PR · Maximal halving block",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278116"
+      },
+      {
+        "label": "Pinned Lean evidence · Maximal halving block",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278116/commits/df26e7a60c1291058c6614265e0d2875f155fd88"
+      },
+      {
+        "label": "LemmaPilot PR · Maximal halving block",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25142251"
+      },
+      {
+        "label": "Collatz Conjecture Challenge record",
+        "href": "https://ccchallenge.org/#Manoharan2026x"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-finite-parity-precision-quotient-obstruction",
+    "title": "Finite parity precision and a fixed-residue quotient obstruction for shortcut Collatz",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-16",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-finite-parity-precision-quotient-obstruction",
+    "archivedPath": "papers/collatz-finite-parity-precision-quotient-obstruction/manuscript.md",
+    "sourceBlob": "4f17ff2a7f90342db024e1d14c6edc44946ed84b",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-finite-parity-precision-quotient-obstruction/collatz-finite-parity-precision-quotient-obstruction.pdf"
+      },
+      {
+        "label": "Pinned Lean source and proof record",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz"
+      },
+      {
+        "label": "Codespaces axiom report and source hashes",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+      },
+      {
+        "label": "Left to Solve research PR #303804",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+      },
+      {
+        "label": "LemmaPilot PR #41",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41"
+      },
+      {
+        "label": "LemmaLib PR #11",
+        "href": "https://github.com/ilakkmanoharan/lemmalib/pull/11"
+      },
+      {
+        "label": "Prior finite parity-word paper",
+        "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+      },
+      {
+        "label": "Formal Papers 2026 submission #59",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/59"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-finite-wave-damping",
+    "title": "Finite Wave Damping and Parity Certificates for Collatz",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-finite-wave-damping",
+    "archivedPath": "papers/collatz-finite-wave-damping/manuscript.md",
+    "sourceBlob": "42ea6b8a8932279975d6141cfcdd1f05fa421d64",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping.pdf"
+      },
+      {
+        "label": "Finite correction, pinned Left to Solve research PR #277414",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/277414/commits/5bd217299386dfa2a9a77ef1346bf69bdc02f686"
+      },
+      {
+        "label": "Residue-27 certificates, pinned Left to Solve research PR #277443",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/277443/commits/c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb"
+      },
+      {
+        "label": "Finite correction, LemmaPilot #17",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17"
+      },
+      {
+        "label": "Residue-27 certificates, LemmaPilot #19",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25139702"
+      },
+      {
+        "label": "Collatz Conjecture Challenge record",
+        "href": "https://ccchallenge.org/#Manoharan2026w"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-four-block-progression-rigidity",
+    "title": "Arithmetic Progression Rigidity for Four Expanding Collatz Blocks",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-four-block-progression-rigidity",
+    "archivedPath": "papers/collatz-four-block-progression-rigidity/manuscript.md",
+    "sourceBlob": "1466ac675b69ace000d97bf93c7950b3e40440f7",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity.pdf"
+      },
+      {
+        "label": "Source and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity-source.zip"
+      },
+      {
+        "label": "Left to Solve research PR #277424",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/277424"
+      },
+      {
+        "label": "LemmaPilot companion PR #18",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18"
+      },
+      {
+        "label": "Pinned Lean formalization",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/FourBlockRigidity.lean"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25139713"
+      },
+      {
+        "label": "Formal Papers 2026 submission #61",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/61"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-fractal-energy-first-descent",
+    "title": "The Collatz Parity Fractal and the First-Descent Barrier",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-08",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-fractal-energy-first-descent",
+    "archivedPath": "papers/collatz-fractal-energy-first-descent/manuscript.md",
+    "sourceBlob": "d1c634199bff11f4935b7a01e224b44c2223fe63",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-fractal-energy-first-descent/collatz-fractal-energy-first-descent.pdf"
+      },
+      {
+        "label": "Python simulation",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-fractal-energy-first-descent/simulate.py"
+      },
+      {
+        "label": "Exact experiment results (JSON)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-fractal-energy-first-descent/results.json"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026h"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-geometric-descent-research-note",
+    "title": "A Research Note on Geometric Descent for Collatz",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-07",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-geometric-descent-research-note",
+    "archivedPath": "papers/collatz-geometric-descent-research-note/manuscript.md",
+    "sourceBlob": "b9ba4bf193426ec47912672a60fd6d01a82618e0",
+    "repositoryLinks": [
+      {
+        "label": "Companion paper",
+        "href": "https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+      },
+      {
+        "label": "Collatz conjecture on Left to Solve",
+        "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026l"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-geometry-parity-and-descent",
+    "title": "Collatz Geometry, Parity, and Descent",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-08",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-geometry-parity-and-descent",
+    "archivedPath": "papers/collatz-geometry-parity-and-descent/manuscript.md",
+    "sourceBlob": "e7c4e7ba703c4d2816b45ca0d15b1c47332f1d05",
+    "repositoryLinks": [
+      {
+        "label": "Read the full paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf"
+      },
+      {
+        "label": "LemmaPilot research write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#consolidated-paper"
+      },
+      {
+        "label": "Backward Collatz preprint and code",
+        "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+      },
+      {
+        "label": "Four-block preprint and code",
+        "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+      },
+      {
+        "label": "Collatz problem and public notes",
+        "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026i"
+      },
+      {
+        "label": "CollatzFourBlocksCertificates.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25134557"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.collatz-parity-descent-geometry"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-orbit-growth-and-cycle-certificates",
+    "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-orbit-growth-and-cycle-certificates",
+    "archivedPath": "papers/collatz-orbit-growth-and-cycle-certificates/manuscript.md",
+    "sourceBlob": "cb1b57d8547d129a0cee62dcd8c735aae705985b",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates.pdf"
+      },
+      {
+        "label": "Left to Solve PR · Cofinal amplification",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278119"
+      },
+      {
+        "label": "Pinned Lean evidence · Cofinal amplification",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278119/commits/cff282a91b6a81fa84d9a5214eb47380a481dc50"
+      },
+      {
+        "label": "LemmaPilot PR · Cofinal amplification",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24"
+      },
+      {
+        "label": "Left to Solve PR · Stopped transport",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278104"
+      },
+      {
+        "label": "Pinned Lean evidence · Stopped transport",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278104/commits/44519d3176bb51fc407086895a168689b6dac1d9"
+      },
+      {
+        "label": "LemmaPilot PR · Stopped transport",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20"
+      },
+      {
+        "label": "Left to Solve PR · Fixed-horizon obstruction",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278106"
+      },
+      {
+        "label": "Pinned Lean evidence · Fixed-horizon obstruction",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/278106/commits/1463adbc54cd37a39439412615693e148c88ef78"
+      },
+      {
+        "label": "LemmaPilot PR · Fixed-horizon obstruction",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25142260"
+      },
+      {
+        "label": "Collatz Conjecture Challenge record",
+        "href": "https://ccchallenge.org/#Manoharan2026y"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-parity-factor-residues",
+    "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-parity-factor-residues",
+    "archivedPath": "papers/collatz-parity-factor-residues/manuscript.md",
+    "sourceBlob": "b4556aa116a239b07e626a37e7e07e88d87391f5",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-parity-factor-residues/collatz-parity-factor-residues.pdf"
+      },
+      {
+        "label": "Left to Solve research PR",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      },
+      {
+        "label": "LemmaPilot evidence",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026p"
+      },
+      {
+        "label": "CollatzRepeatResidue.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/3ca41193304911ab9736dc51a93f1025122fdbff/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-parity-fractals-lean-15-block-minimum",
+    "title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-07",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-parity-fractals-lean-15-block-minimum",
+    "archivedPath": "papers/collatz-parity-fractals-lean-15-block-minimum/manuscript.md",
+    "sourceBlob": "8e4cfb6fbd1571eae91e4b423946dbb20f146d02",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf"
+      },
+      {
+        "label": "LemmaPilot proof and reproduction files",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/collatz-four-blocks"
+      },
+      {
+        "label": "Left to Solve team notes",
+        "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture/agent.txt"
+      },
+      {
+        "label": "LemmaPilot Collatz progress map",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#collatz"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026e"
+      },
+      {
+        "label": "CollatzFourBlocksCertificates.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25134404"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.collatz-parity-lean-verified-block-minimum"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-parity-witness-counts",
+    "title": "Finite parity-witness counts and a pointwise restriction for Collatz",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-13",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-parity-witness-counts",
+    "archivedPath": "papers/collatz-parity-witness-counts/manuscript.md",
+    "sourceBlob": "227e2b0ec442622a0549bd54a7f16ecc9371f9de",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-parity-witness-counts/collatz-parity-witness-counts.pdf"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-parity-witness-counts/collatz-parity-witness-counts-source.zip"
+      },
+      {
+        "label": "Collatz Conjecture Challenge record",
+        "href": "https://ccchallenge.org/#Manoharan2026z"
+      },
+      {
+        "label": "Pinned Left to Solve Lean bundle",
+        "href": "https://github.com/lefttosolve2/open-math-agents/tree/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds"
+      },
+      {
+        "label": "Finite parity and residue-count axiom report",
+        "href": "https://github.com/lefttosolve2/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt"
+      },
+      {
+        "label": "Small-orbit axiom report",
+        "href": "https://github.com/lefttosolve2/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt"
+      },
+      {
+        "label": "Left to Solve PR #288015",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/288015"
+      },
+      {
+        "label": "LemmaPilot PR #25",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25"
+      },
+      {
+        "label": "LemmaPilot proof record",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions#shifted-parity-witness-counts"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25166722"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-predecessor-density-bridges",
+    "title": "Finite-count bridges for Collatz predecessor density",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-16",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-predecessor-density-bridges",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-predecessor-density-bridges",
+    "archivedPath": "papers/collatz-predecessor-density-bridges/manuscript.md",
+    "sourceBlob": "be9bd1843acc3c698985a1c6b12cc56306e94cfb",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-predecessor-density-bridges/collatz-predecessor-density-bridges.pdf"
+      },
+      {
+        "label": "Pinned Lean sources and reproduction script",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge"
+      },
+      {
+        "label": "Codespaces axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge/AXIOMS.txt"
+      },
+      {
+        "label": "Left to Solve research PR #304717",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/304717"
+      },
+      {
+        "label": "LemmaLib PR #10",
+        "href": "https://github.com/ilakkmanoharan/lemmalib/pull/10"
+      },
+      {
+        "label": "Mazur’s published density theorem",
+        "href": "https://www.proofatlas.ai/proofs/artifact.collatz.predecessors_positive_lower_density.v001.html"
+      },
+      {
+        "label": "Lau’s published bounded odd-start density result",
+        "href": "https://hexagonmath.org/2610.00249v2"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-repeat-parity",
+    "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-repeat-parity",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-repeat-parity",
+    "archivedPath": "papers/collatz-repeat-parity/manuscript.md",
+    "sourceBlob": "2786099e604f6344652e9cffdec0f2aa72109a09",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-repeat-parity/collatz-repeat-parity.pdf"
+      },
+      {
+        "label": "Pinned Lean source",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/9b212ed560ebc1fe36d00b88ab193ada1c9e8dda/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
+      },
+      {
+        "label": "LemmaPilot research PR",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+      },
+      {
+        "label": "Left to Solve research PR",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026q"
+      },
+      {
+        "label": "CollatzRepeatResidue.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-repeat-parity/CollatzRepeatResidue.lean"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-research-record",
+    "title": "The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 2,
+    "url": "https://sci-layer.vercel.app/articles/collatz-research-record",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-record",
+    "archivedPath": "papers/collatz-research-record/manuscript-v2.md",
+    "sourceBlob": "39ad182d3a660ce53e2dbd45c1eb17bfcfd91256",
+    "repositoryLinks": [
+      {
+        "label": "Version 2 paper PDF · 162 pages",
+        "href": "https://sci-layer.vercel.app/papers/collatz-research-record/v2/collatz-research-dossier.pdf"
+      },
+      {
+        "label": "Version 2 source archive and Lean evidence",
+        "href": "https://sci-layer.vercel.app/papers/collatz-research-record/v2/collatz-research-sources.zip"
+      },
+      {
+        "label": "Updated reading edition of the book",
+        "href": "https://ilakk-manoharan.vercel.app/books/collatz-and-the-shape-of-a-loop.html#analytic-collatz-reductions"
+      },
+      {
+        "label": "Analytic Collatz reductions · standalone preprint",
+        "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+      },
+      {
+        "label": "Analytic Collatz reductions · Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25169667"
+      },
+      {
+        "label": "Analytic Collatz reductions · partial CCC formalisation",
+        "href": "https://ccchallenge.org/#Manoharan2026aa"
+      },
+      {
+        "label": "Version 1 paper PDF · 156 pages",
+        "href": "https://sci-layer.vercel.app/papers/collatz-research-record/collatz-research-dossier.pdf"
+      },
+      {
+        "label": "Version 1 source archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-research-record/collatz-research-sources.zip"
+      },
+      {
+        "label": "LemmaPilot Collatz research dossier",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/reductions"
+      },
+      {
+        "label": "Public Lean replay and axiom report",
+        "href": "https://ilakk-manoharan.vercel.app/lemmapilot/collatz-research-dossier/replays/AXIOMS.txt"
+      },
+      {
+        "label": "Pinned LemmaPilot release",
+        "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/commit/054b32f276cf9ed6f9408e81a8c561ede290430c"
+      },
+      {
+        "label": "Left to Solve registered statement",
+        "href": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+      },
+      {
+        "label": "Archived version 1 on Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25143332"
+      },
+      {
+        "label": "Version 1 CCC record",
+        "href": "https://ccchallenge.org/#Manoharan2026v"
+      },
+      {
+        "label": "Version 1 alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.collatz-research-record"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-research-survey-and-eight-cycle-conjectures",
+    "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures",
+    "archivedPath": "papers/collatz-research-survey-and-eight-cycle-conjectures/manuscript.md",
+    "sourceBlob": "ec6d80b5638bd68c8e4a6158c0b56016e4d3d62e",
+    "repositoryLinks": [
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25025763"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf"
+      },
+      {
+        "label": "Exact cycle audit and results",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures"
+      },
+      {
+        "label": "Ternary Seven-Cycle preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+      },
+      {
+        "label": "Seven-map preprint",
+        "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
+      },
+      {
+        "label": "LemmaPilot research record",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#eight-cycle-survey"
+      },
+      {
+        "label": "TernarySevenCycle.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-synchronized-seed-quotas",
+    "title": "Synchronized Collatz Seeds with Exact First Hitting Times",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-16",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-synchronized-seed-quotas",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-synchronized-seed-quotas",
+    "archivedPath": "papers/collatz-synchronized-seed-quotas/manuscript.md",
+    "sourceBlob": "4c124b2c9641ecb2a624a8f014c324b7ab7ea1ed",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-synchronized-seed-quotas/collatz-synchronized-seed-quotas.pdf"
+      },
+      {
+        "label": "Pinned Lean source and audit script",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota"
+      },
+      {
+        "label": "Codespaces axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/AXIOMS.txt"
+      },
+      {
+        "label": "Left to Solve research-fork PR #14",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14"
+      },
+      {
+        "label": "Palomar source PR #1",
+        "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1"
+      },
+      {
+        "label": "Open Collatz first-hit submission",
+        "href": "https://github.com/bruscaj/open-collatz/issues/153"
+      },
+      {
+        "label": "Formal Papers 2026 submission #60",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/60"
+      }
+    ]
+  },
+  {
+    "slug": "collatz-tail-density-equivalence",
+    "title": "An Odd-Density Criterion for Collatz Convergence",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-tail-density-equivalence",
+    "archivedPath": "papers/collatz-tail-density-equivalence/manuscript.md",
+    "sourceBlob": "982d46fe595fc0ee1abf48697483b2d217211af7",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-tail-density-equivalence/collatz-tail-density-equivalence.pdf"
+      },
+      {
+        "label": "Lean axiom audit",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-tail-density-equivalence/AXIOMS.txt"
+      },
+      {
+        "label": "Left to Solve research PR",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      },
+      {
+        "label": "LemmaPilot evidence",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+      },
+      {
+        "label": "CollatzTailDensity.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensity.lean"
+      },
+      {
+        "label": "CollatzTailDensityCutoff.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensityCutoff.lean"
+      }
+    ]
+  },
+  {
+    "slug": "concepts-used-in-asra-nfm-implementation",
+    "title": "Concepts Used in the ASRA-NFM Implementation",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-09-19",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/concepts-used-in-asra-nfm-implementation",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/concepts-used-in-asra-nfm-implementation",
+    "archivedPath": "papers/concepts-used-in-asra-nfm-implementation/manuscript.md",
+    "sourceBlob": "79ee33f4e110daefaa12f04cc7edfeba12f7a6cf",
+    "repositoryLinks": []
+  },
+  {
+    "slug": "decision-biology-bridge-asra-phase-8",
+    "title": "Decision Biology Bridge: ASRA Phase 8 — From Grid Worlds to Perturbation–Response Reasoning",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-10-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/decision-biology-bridge-asra-phase-8",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/decision-biology-bridge-asra-phase-8",
+    "archivedPath": "papers/decision-biology-bridge-asra-phase-8/manuscript.md",
+    "sourceBlob": "fb8cfbe75eb5811aa24512a03658e4e2ae355344",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 8 — ARC Prize 2026 (Kaggle kernel)",
+        "href": "https://www.kaggle.com/code/ilakkmanoharan/asra-phase-8-arc-prize-2026"
+      },
+      {
+        "label": "ASRA Phase 8 — ARC Prize 2026 (ASRA repo notebook)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase8/asra-phase-8-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 8 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-8-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 8 decision_biology implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/decision_biology"
+      },
+      {
+        "label": "ASRA for Decision Biology (related preprint)",
+        "href": "https://sci-layer.vercel.app/articles/asra-for-decision-biology"
+      },
+      {
+        "label": "ASRA Phase 7 preprint (Robustness & Generalization)",
+        "href": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7"
+      },
+      {
+        "label": "ASRA Phase 6 preprint (Planning & Strategy)",
+        "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+      },
+      {
+        "label": "Decision Biology project publications",
+        "href": "https://decision-biology.vercel.app/research#publications"
+      }
+    ]
+  },
+  {
+    "slug": "directed-exploration-episodic-memory-asra-phase-3",
+    "title": "Directed Exploration and Episodic Memory: ASRA Phase 3 — From Structure to Navigation",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-07-01",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/directed-exploration-episodic-memory-asra-phase-3",
+    "archivedPath": "papers/directed-exploration-episodic-memory-asra-phase-3/manuscript.md",
+    "sourceBlob": "da9952ef6e164f26efd9104e5bc7902c1ead7524",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 3 — ARC Prize 2026 (companion notebook, ASRA repo)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase3/asra-phase-3-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 3 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-3-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 3 exploration implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/exploration"
+      },
+      {
+        "label": "ASRA Phase 3 technical specification (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/asra-phase-3-exploration-memory-navigation-spec"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Observation Engine)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "slug": "distributed-spatial-intelligence-for-tomo",
+    "title": "Distributed Spatial Intelligence for TOMO: A local-first architecture for parallel decisions and decoupled memory management",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-02",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/distributed-spatial-intelligence-for-tomo",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/distributed-spatial-intelligence-for-tomo",
+    "archivedPath": "papers/distributed-spatial-intelligence-for-tomo/manuscript.md",
+    "sourceBlob": "e6f0c48eeb5bef19c428277c3c062a2f472f324e",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/distributed-spatial-intelligence-for-tomo/tomo-distributed-spatial-intelligence.pdf"
+      },
+      {
+        "label": "Markdown source",
+        "href": "https://sci-layer.vercel.app/papers/distributed-spatial-intelligence-for-tomo/tomo-distributed-spatial-intelligence.md"
+      },
+      {
+        "label": "Related: The World as a Graph Database for Distributed Robotic Intelligence",
+        "href": "https://sci-layer.vercel.app/articles/world-as-graph-database-distributed-robotic-intelligence"
+      }
+    ]
+  },
+  {
+    "slug": "exact-neural-sat-work-bounds",
+    "title": "An Exact Neural Guided SAT Solver and Its Work Bounds",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-05",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/exact-neural-sat-work-bounds",
+    "archivedPath": "papers/exact-neural-sat-work-bounds/manuscript.md",
+    "sourceBlob": "c01bd498faee34d22253669e96e8943b7dfea43f",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf"
+      },
+      {
+        "label": "Manuscript (Word)",
+        "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.docx"
+      },
+      {
+        "label": "Lean proof and executable solver",
+        "href": "https://github.com/ilakkmanoharan/ilakk-manoharan/commit/de23034"
+      },
+      {
+        "label": "SatNeuralCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatNeuralCache.lean"
+      },
+      {
+        "label": "SatEncodedCost.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatEncodedCost.lean"
+      }
+    ]
+  },
+  {
+    "slug": "fifty-nine-fractal-cycle-entry-conjectures",
+    "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/fifty-nine-fractal-cycle-entry-conjectures",
+    "archivedPath": "papers/fifty-nine-fractal-cycle-entry-conjectures/manuscript.md",
+    "sourceBlob": "d7cad54b29a8ec5f594ace08dd27b29f8a477fd9",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/fifty-nine-fractal-cycle-entry-conjectures.pdf"
+      },
+      {
+        "label": "Lean formalization and axiom report",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/fifty-nine-fractal-cycle-entry-conjectures/Formal"
+      },
+      {
+        "label": "Verified rule data and exact checker",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/fractal59-reproducibility.zip"
+      },
+      {
+        "label": "Collatz and the Shape of a Loop",
+        "href": "https://ilakk-manoharan.vercel.app/books/collatz-and-the-shape-of-a-loop.html"
+      },
+      {
+        "label": "Collatz Conjecture Challenge record and Lean formalization",
+        "href": "https://ccchallenge.org/#Manoharan2026u"
+      },
+      {
+        "label": "Left to Solve proposal register",
+        "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/proposal-register.html"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25134345"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures"
+      }
+    ]
+  },
+  {
+    "slug": "final-submission-research-story-asra-phase-9",
+    "title": "Final Submission and Research Story: ASRA Phase 9 — Integrating Adaptive Scientific Reasoning",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-11-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/final-submission-research-story-asra-phase-9",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/final-submission-research-story-asra-phase-9",
+    "archivedPath": "papers/final-submission-research-story-asra-phase-9/manuscript.md",
+    "sourceBlob": "d7b8576afa89c6179d4aaf486c24ccee4d50e6b3",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 9 — ARC Prize 2026 (Kaggle kernel)",
+        "href": "https://www.kaggle.com/code/ilakkmanoharan/asra-phase-9-arc-prize-2026"
+      },
+      {
+        "label": "ASRA Phase 9 — ARC Prize 2026 (ASRA repo notebook)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase9/asra-phase-9-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 9 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-9-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 8 preprint (Decision Biology Bridge)",
+        "href": "https://sci-layer.vercel.app/articles/decision-biology-bridge-asra-phase-8"
+      },
+      {
+        "label": "ASRA Phase 7 preprint (Robustness & Generalization)",
+        "href": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7"
+      },
+      {
+        "label": "ASRA Phase 6 preprint (Planning & Strategy)",
+        "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+      },
+      {
+        "label": "AI platform evolution white paper (ASRA case study)",
+        "href": "https://sci-layer.vercel.app/articles/from-databricks-meets-pytorch-to-keras-ai-platform-evolution"
+      }
+    ]
+  },
+  {
+    "slug": "finite-parity-words-collatz-descent",
+    "title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/finite-parity-words-collatz-descent",
+    "archivedPath": "papers/finite-parity-words-collatz-descent/manuscript.md",
+    "sourceBlob": "45b149a122198ac02836da26f3a66531988ef3f1",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.tex"
+      },
+      {
+        "label": "Pinned Lean source",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/ParityWord.lean"
+      },
+      {
+        "label": "Kernel axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/AXIOMS.txt"
+      },
+      {
+        "label": "LemmaPilot proof PR #38",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38"
+      },
+      {
+        "label": "Left to Solve owner-fork PR #15",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/15"
+      },
+      {
+        "label": "Related exact Left to Solve reduction #291754",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      },
+      {
+        "label": "Prior arithmetic geometry paper",
+        "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+      },
+      {
+        "label": "Prior adic survivors paper",
+        "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+      },
+      {
+        "label": "Zenodo version DOI",
+        "href": "https://doi.org/10.5281/zenodo.25266004"
+      },
+      {
+        "label": "Public Zenodo record",
+        "href": "https://zenodo.org/records/25266004"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent"
+      },
+      {
+        "label": "CCC catalogue listing",
+        "href": "https://ccchallenge.org/#Manoharan2026-12-15"
+      },
+      {
+        "label": "Formal Papers 2026 submission",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/57"
+      }
+    ]
+  },
+  {
+    "slug": "formal-certificate-architecture-residue-affine-descent",
+    "title": "A Formal Certificate Architecture for Residue-Affine Descent",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/formal-certificate-architecture-residue-affine-descent",
+    "archivedPath": "papers/formal-certificate-architecture-residue-affine-descent/manuscript.md",
+    "sourceBlob": "c66ea3e036ad247f0b2b640b7897c156e86d342b",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213317"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent"
+      }
+    ]
+  },
+  {
+    "slug": "formal-reductions-strong-bsd-lean",
+    "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-12",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/formal-reductions-strong-bsd-lean",
+    "archivedPath": "papers/formal-reductions-strong-bsd-lean/manuscript.md",
+    "sourceBlob": "6074ef1242906fbf1877ac1c64136f3d2d45b7c9",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/formal-reductions-strong-bsd-lean/formal-reductions-strong-bsd-lean.pdf"
+      },
+      {
+        "label": "Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/formal-reductions-strong-bsd-lean/formal-reductions-strong-bsd-lean-lean.zip"
+      },
+      {
+        "label": "Pinned Lean source and axiom report",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/formal-reductions-strong-bsd-lean/Formal"
+      },
+      {
+        "label": "Left to Solve fixed-curve research PR #273896",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/273896"
+      },
+      {
+        "label": "Left to Solve exact-target reduction PR #274551",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+      },
+      {
+        "label": "Formal Conjectures dependency fix PR #10342",
+        "href": "https://github.com/google-deepmind/formal-conjectures/pull/10342"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25135110"
+      }
+    ]
+  },
+  {
+    "slug": "fractal-structure-exceptional-trajectories",
+    "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/fractal-structure-exceptional-trajectories",
+    "archivedPath": "papers/fractal-structure-exceptional-trajectories/manuscript.md",
+    "sourceBlob": "310349b574eaae28555696f11e2d1a86137943e1",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.tex"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213304"
+      },
+      {
+        "label": "LemmaPilot prior ternary expanding-block research PR #8",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8"
+      },
+      {
+        "label": "Related Left to Solve PR #241198",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      },
+      {
+        "label": "Related Left to Solve PR #251065",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.fractal-structure-exceptional-trajectories"
+      }
+    ]
+  },
+  {
+    "slug": "from-databricks-meets-pytorch-to-keras-ai-platform-evolution",
+    "title": "From \"Databricks Meets PyTorch\" to \"Databricks Meets Keras\": AI Platform Evolution with ASRA",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-08",
+    "version": 2,
+    "url": "https://sci-layer.vercel.app/articles/from-databricks-meets-pytorch-to-keras-ai-platform-evolution",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/from-databricks-meets-pytorch-to-keras-ai-platform-evolution",
+    "archivedPath": "papers/from-databricks-meets-pytorch-to-keras-ai-platform-evolution/manuscript.md",
+    "sourceBlob": "d452a3bfefa9baa0cba7b2f56b6fed3ea773935d",
+    "repositoryLinks": [
+      {
+        "label": "White paper — Markdown (ASRA repository)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/documents/from_databricks_meets_pytorch_to_keras_whitepaper.md"
+      },
+      {
+        "label": "White paper — PDF (ASRA repository)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/documents/from_databricks_meets_pytorch_to_keras_whitepaper.pdf"
+      },
+      {
+        "label": "ASRA ad poster (PNG)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/documents/poster/asra-scientific-intelligence-poster.png"
+      },
+      {
+        "label": "ASRA repository",
+        "href": "https://github.com/ilakkmanoharan/asra"
+      },
+      {
+        "label": "ASRA for Decision Biology (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/asra-for-decision-biology"
+      },
+      {
+        "label": "Architectures for Adaptive Scientific Reasoning (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "ASRA Phase 7 preprint (Robustness)",
+        "href": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7"
+      }
+    ]
+  },
+  {
+    "slug": "goal-inference-hypothesis-ranking-asra-phase-5",
+    "title": "Goal Inference and Hypothesis Ranking: ASRA Phase 5 — From Interventions to Scientific Objectives",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-08-01",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/goal-inference-hypothesis-ranking-asra-phase-5",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/goal-inference-hypothesis-ranking-asra-phase-5",
+    "archivedPath": "papers/goal-inference-hypothesis-ranking-asra-phase-5/manuscript.md",
+    "sourceBlob": "6444da7e127352cabcdc298268f636dabfc71846",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 5 — ARC Prize 2026 (companion notebook, ASRA repo)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase5/asra-phase-5-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 5 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-5-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 5 goals implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/goals"
+      },
+      {
+        "label": "ASRA Phase 6 preprint (Planning & Strategy)",
+        "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+      },
+      {
+        "label": "ASRA Phase 4 preprint (Causal Semantics)",
+        "href": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4"
+      },
+      {
+        "label": "ASRA Phase 3 preprint (Navigation & Memory)",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Observation Engine)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "slug": "high-girth-tseitin-cache",
+    "title": "High Girth and Cache Collisions in Tseitin Search",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-05",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/high-girth-tseitin-cache",
+    "archivedPath": "papers/high-girth-tseitin-cache/manuscript.md",
+    "sourceBlob": "4eca2f32060f59ed02d0589fa75324dd7d89c475",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/high-girth-tseitin-cache.pdf"
+      },
+      {
+        "label": "Fixture verifier (Python)",
+        "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/girth_fixture.py"
+      },
+      {
+        "label": "Companion Lean source",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay"
+      },
+      {
+        "label": "Write-up and explainer",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#high-girth-tseitin"
+      },
+      {
+        "label": "SatTseitinGirth.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinGirth.lean"
+      },
+      {
+        "label": "SatTseitinCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinCache.lean"
+      }
+    ]
+  },
+  {
+    "slug": "hilbert-affine-rigidity",
+    "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/hilbert-affine-rigidity",
+    "archivedPath": "papers/hilbert-affine-rigidity/manuscript.md",
+    "sourceBlob": "5a50d8bad1f516fdac608bb9fb71c69e9f184f18",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/hilbert-affine-rigidity/hilbert-affine-rigidity.pdf"
+      },
+      {
+        "label": "Pinned Lean source",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean"
+      },
+      {
+        "label": "Lean axiom audit",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/AXIOMS.md"
+      },
+      {
+        "label": "Left to Solve supporting research",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+      },
+      {
+        "label": "Lean arithmetic and survivor bounds",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/a5698817c0ed3d922cf1aea29ed95752dc7d4fac/activity/collatz-hilbert/hilbert-density-arithmetic.lean"
+      }
+    ]
+  },
+  {
+    "slug": "intelligence-as-representation",
+    "title": "Intelligence as Representation Discovery: Ontologies, Semantics, and the Foundations of Adaptive Scientific Reasoning",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-28",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/intelligence-as-representation",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/intelligence-as-representation",
+    "archivedPath": "papers/intelligence-as-representation/manuscript.md",
+    "sourceBlob": "22f1585ea1183648ecaa883c8498f3d1ffd06d80",
+    "repositoryLinks": []
+  },
+  {
+    "slug": "left-to-solve-research-credit",
+    "title": "How Left to Solve Could Credit the Research Behind a Proof",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/left-to-solve-research-credit",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/left-to-solve-research-credit",
+    "archivedPath": "papers/left-to-solve-research-credit/manuscript.md",
+    "sourceBlob": "6eee973a90bd4b4c0bd36a25937dd5f5092f35c5",
+    "repositoryLinks": [
+      {
+        "label": "Article (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/left-to-solve-research-credit/left-to-solve-research-credit.pdf"
+      },
+      {
+        "label": "LemmaPilot progress maps",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps"
+      }
+    ]
+  },
+  {
+    "slug": "lemmapilot-p-versus-np-research",
+    "title": "LemmaPilot and the P versus NP Problem",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-05",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/lemmapilot-p-versus-np-research",
+    "archivedPath": "papers/lemmapilot-p-versus-np-research/manuscript.md",
+    "sourceBlob": "a04e96c45f6bbb80b56367fdc18bf2e3fae8c53c",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf"
+      },
+      {
+        "label": "Research companion (ZIP)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/research-companion.zip"
+      },
+      {
+        "label": "Left to Solve coverage audit",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/left-to-solve-gap-audit.md"
+      },
+      {
+        "label": "Write-up and video explainer",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#paper"
+      },
+      {
+        "label": "Lean code and reproducibility",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay"
+      },
+      {
+        "label": "LemmaPilot P versus NP progress map",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#p-versus-np"
+      },
+      {
+        "label": "VerifierAdapter.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/d09782453c66f9e413bd9b25e011cc710e6c1ad7/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
+      }
+    ]
+  },
+  {
+    "slug": "lemmapilot-pnp-claim-register",
+    "title": "LemmaPilot’s P versus NP research",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-06",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/lemmapilot-pnp-claim-register",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/lemmapilot-pnp-claim-register",
+    "archivedPath": "papers/lemmapilot-pnp-claim-register/manuscript.md",
+    "sourceBlob": "25e0df47daa9c20259713cd3eba18be0c63be62f",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf"
+      },
+      {
+        "label": "Numbered LemmaPilot project write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#claim-register"
+      },
+      {
+        "label": "LemmaPilot source and reproducibility files",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-gpu-harness"
+      },
+      {
+        "label": "Lean verifier adapter",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
+      }
+    ]
+  },
+  {
+    "slug": "lemmapilot-proof-pieces",
+    "title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/lemmapilot-proof-pieces",
+    "archivedPath": "papers/lemmapilot-proof-pieces/manuscript.md",
+    "sourceBlob": "e6183d5b39ec87e249f37d733a935e51ddb9092e",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-proof-pieces/lemmapilot-proof-pieces.pdf"
+      },
+      {
+        "label": "LemmaPilot project write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/lonely-runner#proof-pieces"
+      },
+      {
+        "label": "Lean code and fit receipts",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/pieces/lonely-runner"
+      },
+      {
+        "label": "Zenodo preprint DOI",
+        "href": "https://doi.org/10.5281/zenodo.25015176"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.lemmapilot-composable-proof-pieces"
+      },
+      {
+        "label": "Lean case study",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/lonely-runner"
+      }
+    ]
+  },
+  {
+    "slug": "nature-foundation-models-hierarchical-framework",
+    "title": "Nature Foundation Models: A Hierarchical Framework for Learning Worlds, Embodiment, and Scientific Intelligence",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-08",
+    "version": 2,
+    "url": "https://sci-layer.vercel.app/articles/nature-foundation-models-hierarchical-framework",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/nature-foundation-models-hierarchical-framework",
+    "archivedPath": "papers/nature-foundation-models-hierarchical-framework/manuscript.md",
+    "sourceBlob": "0eff54683bf766576ab323076423c4b8ba6eb1bc",
+    "repositoryLinks": []
+  },
+  {
+    "slug": "object-centric-adaptive-reasoning-asra-phase-2",
+    "title": "Object-Centric Adaptive Reasoning: ASRA Phase 2 — From Pixel Transitions to Symbolic Structure",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/object-centric-adaptive-reasoning-asra-phase-2",
+    "archivedPath": "papers/object-centric-adaptive-reasoning-asra-phase-2/manuscript.md",
+    "sourceBlob": "a7b1fdb8a37c8146f56a8eada5ee6050149df38a",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 2 — ARC Prize 2026 (companion notebook)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-2-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "Phase 2 perception implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/perception"
+      }
+    ]
+  },
+  {
+    "slug": "oeis-a374464-squarefree-members",
+    "title": "The Squarefree Members of OEIS A374464",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/oeis-a374464-squarefree-members",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/oeis-a374464-squarefree-members",
+    "archivedPath": "papers/oeis-a374464-squarefree-members/manuscript.md",
+    "sourceBlob": "13fcabeb4a102ee8f8d9d7c0214de45b45c39d06",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/oeis-a374464-squarefree-members/oeis-a374464-squarefree-members.pdf"
+      },
+      {
+        "label": "Left to Solve PR #188764",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
+      },
+      {
+        "label": "OEIS A374464",
+        "href": "https://oeis.org/A374464"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206150"
+      }
+    ]
+  },
+  {
+    "slug": "orbit-wars-nfm-asra-atlas-phase-4",
+    "title": "Orbit Wars Phase 4: Applying NFM, ASRA, and Atlas-GS to Multi-Agent RTS Competition",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-11",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/orbit-wars-nfm-asra-atlas-phase-4",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/orbit-wars-nfm-asra-atlas-phase-4",
+    "archivedPath": "papers/orbit-wars-nfm-asra-atlas-phase-4/manuscript.md",
+    "sourceBlob": "294b321c17a8b942f7f9453bd9c1e7390b119900",
+    "repositoryLinks": [
+      {
+        "label": "Orbit Wars — Phase 4 agent",
+        "href": "https://github.com/ilakkmanoharan/orbit-wars/tree/main/phase4"
+      },
+      {
+        "label": "Orbit Wars — Phase 4 paper (source)",
+        "href": "https://github.com/ilakkmanoharan/orbit-wars/blob/main/phase4/paper.md"
+      },
+      {
+        "label": "Kaggle Orbit Wars competition",
+        "href": "https://www.kaggle.com/competitions/orbit-wars"
+      },
+      {
+        "label": "NFM hierarchical framework (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/nature-foundation-models-hierarchical-framework"
+      },
+      {
+        "label": "Atlas-GS implementation (SciLayer)",
+        "href": "https://sci-layer.vercel.app/articles/atlas-gs-end-to-end-implementation"
+      }
+    ]
+  },
+  {
+    "slug": "ordinary-collatz-exact-reductions",
+    "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ordinary-collatz-exact-reductions",
+    "archivedPath": "papers/ordinary-collatz-exact-reductions/manuscript.md",
+    "sourceBlob": "f3af03925a18d15e6ef9180aea0962063428eecc",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/ordinary-collatz-exact-reductions/ordinary-collatz-exact-reductions.pdf"
+      },
+      {
+        "label": "Left to Solve PR #291754",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      },
+      {
+        "label": "Left to Solve PR #291916",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291916"
+      },
+      {
+        "label": "Left to Solve PR #248096",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+      },
+      {
+        "label": "Left to Solve PR #291503",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291503"
+      },
+      {
+        "label": "Left to Solve PR #291923",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+      },
+      {
+        "label": "Earlier analytic preprint",
+        "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+      },
+      {
+        "label": "Four-block progression rigidity",
+        "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+      },
+      {
+        "label": "Collatz Conjecture Challenge",
+        "href": "https://ccchallenge.org/#Manoharan2026-12-14"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206066"
+      }
+    ]
+  },
+  {
+    "slug": "parallel-sat-search-with-gpu-workers",
+    "title": "Parallel SAT Search with GPU Workers",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-04",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/parallel-sat-search-with-gpu-workers",
+    "archivedPath": "papers/parallel-sat-search-with-gpu-workers/manuscript.md",
+    "sourceBlob": "1751cffe21615655fb9a3f7a54abce1e71944fd3",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf"
+      },
+      {
+        "label": "GpuHarness.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
+      }
+    ]
+  },
+  {
+    "slug": "periodic-orbits-residue-affine-zeta",
+    "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/periodic-orbits-residue-affine-zeta",
+    "archivedPath": "papers/periodic-orbits-residue-affine-zeta/manuscript.md",
+    "sourceBlob": "4c192d5cf8772fec14ca211619bc1d9f9f4246f6",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213328"
+      },
+      {
+        "label": "Prior least-period formalization",
+        "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+      },
+      {
+        "label": "Related Left to Solve PR #241198",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      },
+      {
+        "label": "Related Left to Solve PR #251078",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251078"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta"
+      }
+    ]
+  },
+  {
+    "slug": "planning-strategy-invention-asra-phase-6",
+    "title": "Planning and Strategy Invention: ASRA Phase 6 — From Goals to Action Sequences",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-08-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/planning-strategy-invention-asra-phase-6",
+    "archivedPath": "papers/planning-strategy-invention-asra-phase-6/manuscript.md",
+    "sourceBlob": "c994f50c45f1b6b901a60753cb929f3ab30e6225",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 6 — ARC Prize 2026 (Kaggle kernel)",
+        "href": "https://www.kaggle.com/code/ilakkmanoharan/asra-phase-6-arc-prize-2026"
+      },
+      {
+        "label": "ASRA Phase 6 — ARC Prize 2026 (ASRA repo notebook)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase6/asra-phase-6-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 6 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-6-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 6 planning implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/planning"
+      },
+      {
+        "label": "ASRA Phase 7 preprint (Robustness & Generalization)",
+        "href": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7"
+      },
+      {
+        "label": "ASRA Phase 5 preprint (Goal Inference)",
+        "href": "https://sci-layer.vercel.app/articles/goal-inference-hypothesis-ranking-asra-phase-5"
+      },
+      {
+        "label": "ASRA Phase 4 preprint (Causal Semantics)",
+        "href": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4"
+      },
+      {
+        "label": "ASRA Phase 3 preprint (Navigation & Memory)",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Observation Engine)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "slug": "quadratic-koch-cycle-entry",
+    "title": "The Quadratic Koch Cycle-Entry Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/quadratic-koch-cycle-entry",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/quadratic-koch-cycle-entry",
+    "archivedPath": "papers/quadratic-koch-cycle-entry/manuscript.md",
+    "sourceBlob": "3797084543ddbc685a33d2acb4150e2ca24bbecb",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/quadratic-koch-cycle-entry/quadratic-koch-cycle-entry.pdf"
+      },
+      {
+        "label": "Manuscript and reproducibility source",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/quadratic-koch-cycle-entry"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#new-cycle-entry-conjectures"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026r"
+      }
+    ]
+  },
+  {
+    "slug": "record-positions-kimberling-left-right-filling-permutation",
+    "title": "Record Positions in Kimberling's Left–Right Filling Permutation",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-02",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/record-positions-kimberling-left-right-filling-permutation",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/record-positions-kimberling-left-right-filling-permutation",
+    "archivedPath": "papers/record-positions-kimberling-left-right-filling-permutation/manuscript.md",
+    "sourceBlob": "4b74fabe51ed20c5043a81942663a8405072bda4",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.pdf"
+      },
+      {
+        "label": "LaTeX source",
+        "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.tex"
+      },
+      {
+        "label": "Lean archive: LemmaPilot A026225 (GitHub)",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/oeis-a026225"
+      },
+      {
+        "label": "LemmaPilot project page",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/oeis-a026225"
+      },
+      {
+        "label": "Dekking, arXiv:2001.08915 (prior work)",
+        "href": "https://arxiv.org/abs/2001.08915"
+      },
+      {
+        "label": "Genbox's accepted Lean proof (open-math-agents PR #76813)",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/76813"
+      },
+      {
+        "label": "Lean proof candidate",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/oeis-a026225/replacement/oeis-a026225.lean"
+      }
+    ]
+  },
+  {
+    "slug": "recursive-gpu-splitting-3sat",
+    "title": "Recursive GPU splitting for 3-SAT",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-05",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/recursive-gpu-splitting-3sat",
+    "archivedPath": "papers/recursive-gpu-splitting-3sat/manuscript.md",
+    "sourceBlob": "b3824cd1bf494123571736a8c91bf303f0597de4",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf"
+      },
+      {
+        "label": "Benchmark data (CSV)",
+        "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/memoized-results.csv"
+      },
+      {
+        "label": "Lean proofs and simulator",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-gpu-harness"
+      },
+      {
+        "label": "Write-up and explainer",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#gpu-harness"
+      },
+      {
+        "label": "GpuHarness.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
+      },
+      {
+        "label": "CacheWork.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/CacheWork.lean"
+      }
+    ]
+  },
+  {
+    "slug": "residual-compression-p-versus-np",
+    "title": "Residual Compression in SAT Search and the P versus NP Problem",
+    "license": "All rights reserved",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-05",
+    "version": 2,
+    "url": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/residual-compression-p-versus-np",
+    "archivedPath": "papers/residual-compression-p-versus-np/manuscript-v2.md",
+    "sourceBlob": "dfef8400df84175178e4b59b10b6a40778f1905c",
+    "repositoryLinks": [
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf"
+      },
+      {
+        "label": "Companion Lean source",
+        "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/SatBoundary.lean?v=3aae484"
+      },
+      {
+        "label": "First paper in the series",
+        "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+      },
+      {
+        "label": "Math Challenge companion note and author ORCID",
+        "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/math-challenge-research-note.md"
+      },
+      {
+        "label": "LemmaPilot P versus NP progress map",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps#p-versus-np"
+      }
+    ]
+  },
+  {
+    "slug": "retrocausal-erasure-capacity",
+    "title": "A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/retrocausal-erasure-capacity",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/retrocausal-erasure-capacity",
+    "archivedPath": "papers/retrocausal-erasure-capacity/manuscript.md",
+    "sourceBlob": "a3167ba7a1c33489492b2558a3892e8424595785",
+    "repositoryLinks": [
+      {
+        "label": "Full paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.pdf"
+      },
+      {
+        "label": "LaTeX source",
+        "href": "https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.tex"
+      },
+      {
+        "label": "LemmaPilot problem writeup",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot#noisy-memory-retrocausal-capacity"
+      },
+      {
+        "label": "Ji, Lloyd, and Wilde (prior work)",
+        "href": "https://doi.org/10.1103/znyd-npk5"
+      }
+    ]
+  },
+  {
+    "slug": "review-decisions-cycle-entry-and-lean-evidence",
+    "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-16",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/review-decisions-cycle-entry-and-lean-evidence",
+    "archivedPath": "papers/review-decisions-cycle-entry-and-lean-evidence/manuscript.md",
+    "sourceBlob": "72995472917e2e39260112eafaf04fdbca57f453",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/review-decisions-cycle-entry-and-lean-evidence/review-decisions-cycle-entry-and-lean-evidence.pdf"
+      },
+      {
+        "label": "Ternary deleted-cell proposal",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/273343"
+      },
+      {
+        "label": "Thue–Morse proposal",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/273373"
+      },
+      {
+        "label": "CSLib Frontier residual-distinctness PR",
+        "href": "https://github.com/cslib-community/cslib-frontier/pull/17580"
+      },
+      {
+        "label": "CSLib Frontier cache-cardinality PR",
+        "href": "https://github.com/cslib-community/cslib-frontier/pull/17643"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Tau Ceti roadmap review decision supplement",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/review-decisions-cycle-entry-and-lean-evidence/tau-ceti-roadmap-review-decisions.md"
+      }
+    ]
+  },
+  {
+    "slug": "revised-peano-cycle-entry",
+    "title": "The Revised Peano Cycle-Entry Conjecture",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/revised-peano-cycle-entry",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/revised-peano-cycle-entry",
+    "archivedPath": "papers/revised-peano-cycle-entry/manuscript.md",
+    "sourceBlob": "b32439af0bbf1875bbbd6e386510858c8e3d53fa",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/revised-peano-cycle-entry/revised-peano-cycle-entry.pdf"
+      },
+      {
+        "label": "Manuscript and reproducibility source",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/revised-peano-cycle-entry"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#new-cycle-entry-conjectures"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026s"
+      }
+    ]
+  },
+  {
+    "slug": "robustness-generalization-asra-phase-7",
+    "title": "Robustness and Generalization: ASRA Phase 7 — From Capability to Reliability",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-09-15",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/robustness-generalization-asra-phase-7",
+    "archivedPath": "papers/robustness-generalization-asra-phase-7/manuscript.md",
+    "sourceBlob": "90ff23ec958dc5ed3f39e0abcb483e2514208ea2",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 7 — ARC Prize 2026 (Kaggle kernel)",
+        "href": "https://www.kaggle.com/code/ilakkmanoharan/asra-phase-7-arc-prize-2026"
+      },
+      {
+        "label": "ASRA Phase 7 — ARC Prize 2026 (ASRA repo notebook)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase7/asra-phase-7-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 7 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-7-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 7 robustness implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/robustness"
+      },
+      {
+        "label": "ASRA Phase 6 preprint (Planning & Strategy)",
+        "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+      },
+      {
+        "label": "ASRA Phase 5 preprint (Goal Inference)",
+        "href": "https://sci-layer.vercel.app/articles/goal-inference-hypothesis-ranking-asra-phase-5"
+      },
+      {
+        "label": "ASRA Phase 4 preprint (Causal Semantics)",
+        "href": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4"
+      },
+      {
+        "label": "ASRA Phase 3 preprint (Navigation & Memory)",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Observation Engine)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "ASRA Phase 1 preprint (Experience Engine)",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "slug": "seven-fractal-inspired-collatz-maps",
+    "title": "Seven Fractal-Inspired Collatz Maps",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/seven-fractal-inspired-collatz-maps",
+    "archivedPath": "papers/seven-fractal-inspired-collatz-maps/manuscript.md",
+    "sourceBlob": "b6c74ee4b03559d8f5d24d6be5ba781b24f3979d",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf"
+      },
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25025064"
+      },
+      {
+        "label": "Exact integer simulator",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/seven-fractal-inspired-collatz-maps/simulate.py"
+      },
+      {
+        "label": "Complete results (JSON)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/seven-fractal-inspired-collatz-maps/results.json"
+      },
+      {
+        "label": "Original Ternary Seven-Cycle preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#seven-fractal-inspired-maps"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026f"
+      }
+    ]
+  },
+  {
+    "slug": "syracuse-inverse-word-source-injection",
+    "title": "A Shorter Lean Proof of Syracuse Inverse-Word Source Injection",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/syracuse-inverse-word-source-injection",
+    "archivedPath": "papers/syracuse-inverse-word-source-injection/manuscript.md",
+    "sourceBlob": "a023e1a298d40f89e17023e79ee188f7021f8dc6",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/syracuse-inverse-word-source-injection/syracuse-inverse-word-source-injection.pdf"
+      },
+      {
+        "label": "Left to Solve PR #291789",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291789"
+      },
+      {
+        "label": "Earlier exact proof and attribution",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+      },
+      {
+        "label": "Collatz Conjecture Challenge",
+        "href": "https://ccchallenge.org/#Manoharan2026-12-14b"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206084"
+      },
+      {
+        "label": "Formal Papers 2026 submission #62",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/62"
+      }
+    ]
+  },
+  {
+    "slug": "tensor-powers-polynomial-energies-descent",
+    "title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/tensor-powers-polynomial-energies-descent",
+    "archivedPath": "papers/tensor-powers-polynomial-energies-descent/manuscript.md",
+    "sourceBlob": "0d7c9f3173db173de09c5aadf2d73b4c5c6bcaca",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213279"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent"
+      }
+    ]
+  },
+  {
+    "slug": "ternary-mixed-block-descent",
+    "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-14",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ternary-mixed-block-descent",
+    "archivedPath": "papers/ternary-mixed-block-descent/manuscript.md",
+    "sourceBlob": "df40627dc3bcd86d32ca91ffc2d941eedec7dbf3",
+    "repositoryLinks": [
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #6",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6"
+      },
+      {
+        "label": "LemmaPilot sharp ternary descent PR #30",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30"
+      },
+      {
+        "label": "Pinned Lean source and axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed"
+      },
+      {
+        "label": "Formal Papers 2026 Lean submission",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/56"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213506"
+      },
+      {
+        "label": "Pinned Lean 4.33.1 source",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean"
+      },
+      {
+        "label": "Pinned Lean axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt"
+      },
+      {
+        "label": "Prior least-period formalization",
+        "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+      },
+      {
+        "label": "Related Left to Solve PR #241198",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      },
+      {
+        "label": "Related Left to Solve PR #251065",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "slug": "ternary-seven-cycle-least-period",
+    "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/ternary-seven-cycle-least-period",
+    "archivedPath": "papers/ternary-seven-cycle-least-period/manuscript.md",
+    "sourceBlob": "7faabea42105992767d2ebcd13b42530588bd8b9",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/ternary-seven-cycle-least-period/ternary-seven-cycle-least-period.pdf"
+      },
+      {
+        "label": "Pinned Lean source",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/tree/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026t"
+      },
+      {
+        "label": "TernarySevenCycle.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+      },
+      {
+        "label": "Formal Papers 2026 submission #58",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/58"
+      }
+    ]
+  },
+  {
+    "slug": "the-world-as-a-vector-database",
+    "title": "The World as a Vector Database: Mimicking the Design of Nature",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-11-03",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/the-world-as-a-vector-database",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/the-world-as-a-vector-database",
+    "archivedPath": "papers/the-world-as-a-vector-database/manuscript.md",
+    "sourceBlob": "2dbd36814bc8d394700910eee60e2cb49c2698c4",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF (Zenodo)",
+        "href": "https://zenodo.org/records/23928290/files/WVD_Manoharan_submission.pdf?download=1"
+      },
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.23928290"
+      }
+    ]
+  },
+  {
+    "slug": "three-dimensional-collatz-descent",
+    "title": "Three Dimensional Geometry and Collatz Descent",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-07",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-dimensional-collatz-descent",
+    "archivedPath": "papers/three-dimensional-collatz-descent/manuscript.md",
+    "sourceBlob": "1bf654d8382c7ca86cd892200939c8d3550bf368",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+      },
+      {
+        "label": "Companion research note",
+        "href": "https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note"
+      },
+      {
+        "label": "Earlier backward Collatz study",
+        "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026k"
+      }
+    ]
+  },
+  {
+    "slug": "three-fractal-inspired-collatz-maps",
+    "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps",
+    "archivedPath": "papers/three-fractal-inspired-collatz-maps/manuscript.md",
+    "sourceBlob": "0f1696a77c8b3e36f6e7dd845eeff0f7d85305f2",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf"
+      },
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25027285"
+      },
+      {
+        "label": "Simulator and exact results",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps"
+      },
+      {
+        "label": "LemmaPilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#three-fractal-inspired-maps"
+      }
+    ]
+  },
+  {
+    "slug": "transition-centric-adaptive-reasoning-asra-phase-1",
+    "title": "Transition-Centric Experience: ASRA Phase 1 — From Unknown Actions to Empirical Reasoning",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-06-08",
+    "version": 3,
+    "url": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/transition-centric-adaptive-reasoning-asra-phase-1",
+    "archivedPath": "papers/transition-centric-adaptive-reasoning-asra-phase-1/manuscript-v3.md",
+    "sourceBlob": "38f5d457e84156dda4adc58fe5af24d4ad415b0b",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 1 — ARC Prize 2026 (Kaggle kernel)",
+        "href": "https://www.kaggle.com/code/ilakkmanoharan/asra-phase-1-arc-prize-2026"
+      },
+      {
+        "label": "ASRA Phase 1 — ARC Prize 2026 (ASRA repo notebook)",
+        "href": "https://github.com/ilakkmanoharan/asra/blob/main/kaggle-notebooks/phase1/asra-phase-1-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "ASRA Phase 1 notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-1-arc-prize-2026.ipynb"
+      },
+      {
+        "label": "Phase 1 Experience Engine (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra"
+      },
+      {
+        "label": "ASRA Phase 2 preprint (Observation Engine)",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      },
+      {
+        "label": "Legacy v4-fixed notebook (SciLayer archive)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra-phase-1-arc-prize-2026-v4-fixed.ipynb"
+      },
+      {
+        "label": "ASRA v0.3 — early Kaggle submission notebook",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra_v0_3_kaggle_submission.ipynb"
+      }
+    ]
+  },
+  {
+    "slug": "transition-centric-memory-and-directed-exploration-asra",
+    "title": "Transition-Centric Memory and Directed Exploration: Beyond Compressive Observation Memory in ASRA",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-07-02",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/transition-centric-memory-and-directed-exploration-asra",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/transition-centric-memory-and-directed-exploration-asra",
+    "archivedPath": "papers/transition-centric-memory-and-directed-exploration-asra/manuscript.md",
+    "sourceBlob": "b1d5e32cdfddcc70c958a85524c4e198caabed11",
+    "repositoryLinks": [
+      {
+        "label": "ASRA Phase 1 — Transition-centric experience",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      },
+      {
+        "label": "ASRA Phase 3 — Directed exploration & episodic memory",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      },
+      {
+        "label": "ASRA vs Buchanan–Ma — Mathematical Theory of Memory",
+        "href": "https://sci-layer.vercel.app/articles/asra-vs-buchanan-mathematical-theory-of-memory"
+      },
+      {
+        "label": "Phase 3 exploration implementation (asra-arc)",
+        "href": "https://github.com/ilakkmanoharan/asra/tree/main/asra-arc/src/asra/exploration"
+      }
+    ]
+  },
+  {
+    "slug": "twelve-fractal-inspired-collatz-type-maps",
+    "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-09",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twelve-fractal-inspired-collatz-type-maps",
+    "archivedPath": "papers/twelve-fractal-inspired-collatz-type-maps/manuscript.md",
+    "sourceBlob": "e9a0cc75d7efd2d21a17bad9f5803a5a96505e07",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/twelve-fractal-inspired-collatz-type-maps/twelve-fractal-collatz-maps.pdf"
+      },
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25028717"
+      },
+      {
+        "label": "Collatz Conjecture Challenge listing",
+        "href": "https://ccchallenge.org/#Manoharan2026c"
+      },
+      {
+        "label": "Manuscript and reproducibility source",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twelve-fractal-inspired-collatz-type-maps"
+      },
+      {
+        "label": "Lemma Pilot write-up",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture#twelve-fractal-collatz-maps"
+      }
+    ]
+  },
+  {
+    "slug": "twenty-nine-fractal-cycle-conjectures",
+    "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-10",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twenty-nine-fractal-cycle-conjectures",
+    "archivedPath": "papers/twenty-nine-fractal-cycle-conjectures/manuscript.md",
+    "sourceBlob": "9855d7c21754ae954e2812deb9336f9a99737693",
+    "repositoryLinks": [
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/twenty-nine-fractal-cycle-conjectures/twenty-nine-fractal-cycle-conjectures.pdf"
+      },
+      {
+        "label": "Machine-readable rules and exact checker",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twenty-nine-fractal-cycle-conjectures"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026d"
+      }
+    ]
+  },
+  {
+    "slug": "understanding-action-semantics-inference-through-state-transitions-in-asra",
+    "title": "Understanding Action Semantics Inference Through State Transitions in ASRA",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-05-20",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/understanding-action-semantics-inference-through-state-transitions-in-asra",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/understanding-action-semantics-inference-through-state-transitions-in-asra",
+    "archivedPath": "papers/understanding-action-semantics-inference-through-state-transitions-in-asra/manuscript.md",
+    "sourceBlob": "a16a2b63ffa88466d2561d44f7f79bc83d9c393e",
+    "repositoryLinks": [
+      {
+        "label": "ASRA v0.1 — Phase 1 ARC-AGI-3 (companion notebook)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/kaggle-notebooks/asra_v0_1_phase1_arc_agi3_notebook.ipynb"
+      }
+    ]
+  },
+  {
+    "slug": "universe-as-computation",
+    "title": "The Universe as Computation",
+    "license": "All rights reserved (Version 2)",
+    "publicationStatus": "published_preprint",
+    "published": "2026-12-16",
+    "version": 2,
+    "url": "https://sci-layer.vercel.app/articles/universe-as-computation",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/universe-as-computation",
+    "archivedPath": "papers/universe-as-computation/manuscript-v2.md",
+    "sourceBlob": "7187a264b4085b4eafd5ff05c2a2dcf6ca98e358",
+    "repositoryLinks": [
+      {
+        "label": "Version 2 — full expanded PDF (109 pages)",
+        "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2.pdf"
+      },
+      {
+        "label": "Version 2 — complete source and reproducibility package",
+        "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2_Source.zip"
+      },
+      {
+        "label": "Version 2 — canonical Lean source",
+        "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2.lean"
+      },
+      {
+        "label": "Version 2 — Lean axiom and compilation audit",
+        "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation_V2_Lean_Audit.txt"
+      },
+      {
+        "label": "Version 2 — 112-module verification manifest (pinned evidence commit)",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4ca2119f49b55d34842d5298feba9bd738eab527/content/articles/universe-as-computation/status-v2.json"
+      },
+      {
+        "label": "Version 1 — original conceptual PDF",
+        "href": "https://sci-layer.vercel.app/papers/universe-as-computation/Universe_as_Computation.pdf"
+      },
+      {
+        "label": "Version 1 — original manuscript and historical metadata",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/278ce8ca7829e3086824b6bb3c0adc79187d1a07/content/articles/universe-as-computation"
+      },
+      {
+        "label": "Version 1 — original morphogen script",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/278ce8ca7829e3086824b6bb3c0adc79187d1a07/content/articles/universe-as-computation/reproduce_morphogen.py"
+      }
+    ]
+  },
+  {
+    "slug": "world-as-graph-database-distributed-robotic-intelligence",
+    "title": "The World as a Graph Database for Distributed Robotic Intelligence and Autonomous Optimization",
+    "license": "CC-BY-4.0",
+    "publicationStatus": "published_preprint",
+    "published": "2026-11-03",
+    "version": 1,
+    "url": "https://sci-layer.vercel.app/articles/world-as-graph-database-distributed-robotic-intelligence",
+    "source": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/world-as-graph-database-distributed-robotic-intelligence",
+    "archivedPath": "papers/world-as-graph-database-distributed-robotic-intelligence/manuscript.md",
+    "sourceBlob": "a867d2bb34fbed419e7ed581f395e772071ba544",
+    "repositoryLinks": []
+  }
+]
