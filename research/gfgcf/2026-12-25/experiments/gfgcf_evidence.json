@@ -1,0 +1,2108 @@
+{
+  "bound": 100000,
+  "systems": 60,
+  "periodic_rigidity_certificates": 60,
+  "infinite_deficit_certificates": 60,
+  "uniform_block_deficit_certificates": 60,
+  "noncontracting_residue_self_loops": 59,
+  "single_residue_scc": 60,
+  "noncontracting_residue_cycles": 60,
+  "target_cycles_inside_bound": 60,
+  "additional_bounded_cycles": 0,
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "modulus": 2,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 1,
+        "equal_residues": [
+          1
+        ],
+        "method": "no-equality-cycle",
+        "acyclic_residues": [
+          1
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 1,
+        "equal_residues": [
+          1
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": null,
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        0,
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "modulus": 3,
+      "period": 7,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 4,
+        "slope_denominator": 3
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "modulus": 3,
+      "period": 3,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 4,
+        "slope_denominator": 3
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "modulus": 4,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 7,
+        "slope_denominator": 4
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "modulus": 4,
+      "period": 9,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 5,
+        "slope_denominator": 4
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "modulus": 5,
+      "period": 13,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 7,
+        "slope_denominator": 5
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "modulus": 7,
+      "period": 5,
+      "rigidity": {
+        "prime": 7,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 7,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 11,
+        "slope_denominator": 7
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "modulus": 8,
+      "period": 5,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 11,
+        "slope_denominator": 8
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "modulus": 9,
+      "period": 10,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 17,
+        "slope_denominator": 9
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "modulus": 6,
+      "period": 5,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          4
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          4
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 7,
+        "slope_denominator": 6
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "modulus": 7,
+      "period": 7,
+      "rigidity": {
+        "prime": 7,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 7,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 10,
+        "slope_denominator": 7
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "modulus": 20,
+      "period": 6,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          15,
+          19
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          15,
+          19
+        ],
+        "block_length": 3
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 31,
+        "slope_denominator": 20
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "modulus": 3,
+      "period": 4,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          2
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          2
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          2
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 4,
+        "slope_denominator": 3
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "modulus": 4,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [
+          2,
+          3
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          2,
+          3
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [
+          2,
+          3
+        ],
+        "block_length": 3
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 5,
+        "slope_denominator": 4
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "modulus": 5,
+      "period": 3,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 9,
+        "slope_denominator": 5
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "modulus": 6,
+      "period": 11,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          5
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          5
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          5
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 3,
+        "slope_numerator": 11,
+        "slope_denominator": 6
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        3
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "modulus": 8,
+      "period": 8,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [
+          3
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          3
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [
+          3
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 7,
+        "slope_numerator": 15,
+        "slope_denominator": 8
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        7
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "modulus": 10,
+      "period": 3,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          2
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          2
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          2
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 13,
+        "slope_denominator": 10
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "modulus": 12,
+      "period": 8,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          3,
+          7
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          3
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          3,
+          7
+        ],
+        "block_length": 3
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 17,
+        "slope_denominator": 12
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "modulus": 20,
+      "period": 5,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          3,
+          12,
+          13,
+          16,
+          17
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          12
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          3,
+          12,
+          13,
+          16,
+          17
+        ],
+        "block_length": 6
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 23,
+        "slope_denominator": 20
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "modulus": 11,
+      "period": 5,
+      "rigidity": {
+        "prime": 11,
+        "valuation": 1,
+        "equal_residues": [
+          1,
+          10
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          1,
+          10
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 11,
+        "valuation": 1,
+        "equal_residues": [
+          1,
+          10
+        ],
+        "block_length": 3
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 3,
+        "slope_numerator": 12,
+        "slope_denominator": 11
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        3
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "modulus": 13,
+      "period": 10,
+      "rigidity": {
+        "prime": 13,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 13,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 6,
+        "slope_numerator": 16,
+        "slope_denominator": 13
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        6
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "modulus": 15,
+      "period": 5,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [
+          5,
+          9,
+          10,
+          11,
+          13
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [
+          2,
+          3,
+          8
+        ],
+        "block_length": 4
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 7,
+        "slope_numerator": 29,
+        "slope_denominator": 15
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        7
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "modulus": 16,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [
+          11
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          11
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [
+          11
+        ],
+        "block_length": 2
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 7,
+        "slope_numerator": 23,
+        "slope_denominator": 16
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        7
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "modulus": 5,
+      "period": 6,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 7,
+        "slope_denominator": 5
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "modulus": 9,
+      "period": 7,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 11,
+        "slope_denominator": 9
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "modulus": 3,
+      "period": 3,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 4,
+        "slope_denominator": 3
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "modulus": 17,
+      "period": 9,
+      "rigidity": {
+        "prime": 17,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 17,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 21,
+        "slope_denominator": 17
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "modulus": 19,
+      "period": 12,
+      "rigidity": {
+        "prime": 19,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 19,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 22,
+        "slope_denominator": 19
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "modulus": 23,
+      "period": 9,
+      "rigidity": {
+        "prime": 23,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 23,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 26,
+        "slope_denominator": 23
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "modulus": 8,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "block_length": 7
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 9,
+        "slope_denominator": 8
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "explicit-scc",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "modulus": 9,
+      "period": 6,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 0,
+        "slope_numerator": 10,
+        "slope_denominator": 9
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        0
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "modulus": 3,
+      "period": 2,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 0,
+        "slope_numerator": 4,
+        "slope_denominator": 3
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        0
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "modulus": 4,
+      "period": 4,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 3,
+        "slope_numerator": 5,
+        "slope_denominator": 4
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        3
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "modulus": 9,
+      "period": 2,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 10,
+        "slope_denominator": 9
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "modulus": 27,
+      "period": 3,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 3,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 3,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 28,
+        "slope_denominator": 27
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "modulus": 81,
+      "period": 6,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 4,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 4,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 82,
+        "slope_denominator": 81
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "modulus": 243,
+      "period": 15,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 5,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 5,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 244,
+        "slope_denominator": 243
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "modulus": 729,
+      "period": 42,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 6,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 6,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 730,
+        "slope_denominator": 729
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "modulus": 2187,
+      "period": 123,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 7,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 7,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 2188,
+        "slope_denominator": 2187
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "modulus": 6561,
+      "period": 366,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 8,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 8,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 6562,
+        "slope_denominator": 6561
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "modulus": 19683,
+      "period": 1095,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 9,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 9,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 19684,
+        "slope_denominator": 19683
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "modulus": 59049,
+      "period": 3282,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 10,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 10,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 4,
+        "slope_numerator": 59050,
+        "slope_denominator": 59049
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        4
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "modulus": 4,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 5,
+        "slope_denominator": 4
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "modulus": 8,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 9,
+        "slope_denominator": 8
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "modulus": 16,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 17,
+        "slope_denominator": 16
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "modulus": 32,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 5,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 5,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 33,
+        "slope_denominator": 32
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "modulus": 64,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 6,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 6,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 65,
+        "slope_denominator": 64
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "modulus": 128,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 7,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 7,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 129,
+        "slope_denominator": 128
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "modulus": 256,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 8,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 8,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 257,
+        "slope_denominator": 256
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "modulus": 512,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 9,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 9,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 513,
+        "slope_denominator": 512
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "modulus": 1024,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 10,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 10,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 1025,
+        "slope_denominator": 1024
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "modulus": 6,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 0,
+        "slope_numerator": 7,
+        "slope_denominator": 6
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        0
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "modulus": 9,
+      "period": 3,
+      "rigidity": {
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 3,
+        "valuation": 2,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 0,
+        "slope_numerator": 10,
+        "slope_denominator": 9
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        0
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "modulus": 13,
+      "period": 2,
+      "rigidity": {
+        "prime": 13,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 13,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 14,
+        "slope_denominator": 13
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "modulus": 16,
+      "period": 4,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 17,
+        "slope_denominator": 16
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "modulus": 5,
+      "period": 3,
+      "rigidity": {
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 5,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 9,
+        "slope_denominator": 5
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "modulus": 7,
+      "period": 4,
+      "rigidity": {
+        "prime": 7,
+        "valuation": 1,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 7,
+        "valuation": 1,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 1,
+        "slope_numerator": 8,
+        "slope_denominator": 7
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        1
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "modulus": 8,
+      "period": 2,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 3,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 3,
+        "slope_numerator": 9,
+        "slope_denominator": 8
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        3
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "modulus": 16,
+      "period": 3,
+      "rigidity": {
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [],
+        "method": "no-neutral-cycle",
+        "acyclic_residues": []
+      },
+      "deficit": {
+        "method": "acyclic-equality-graph",
+        "prime": 2,
+        "valuation": 4,
+        "equal_residues": [],
+        "block_length": 1
+      },
+      "residue_noncontracting_self_loop": {
+        "residue": 2,
+        "slope_numerator": 17,
+        "slope_denominator": 16
+      },
+      "residue_scc_count": 1,
+      "residue_scc_method": "complete-coprime",
+      "obstructing_residue_cycle": [
+        2
+      ],
+      "bounded_cycle_count": 1,
+      "target_contained": true,
+      "additional_bounded_cycles": []
+    }
+  ]
+}
