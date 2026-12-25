@@ -1,0 +1,13 @@
+test_all_shortcut_words (test_gfg10pr7s.TestR7.test_all_shortcut_words) ... ok
+test_catalogue (test_gfg10pr7s.TestR7.test_catalogue) ... ok
+test_growth_reverse_replay_and_rate (test_gfg10pr7s.TestR7.test_growth_reverse_replay_and_rate) ... ok
+test_independent_block_replay (test_gfg10pr7s.TestR7.test_independent_block_replay) ... ok
+test_negative_control (test_gfg10pr7s.TestR7.test_negative_control) ... ok
+test_prefix_packing_exhaustive_small (test_gfg10pr7s.TestR7.test_prefix_packing_exhaustive_small) ... ok
+test_repeated_block_divisibility (test_gfg10pr7s.TestR7.test_repeated_block_divisibility) ... ok
+test_sparse_zero_witness (test_gfg10pr7s.TestR7.test_sparse_zero_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.423s
+
+OK

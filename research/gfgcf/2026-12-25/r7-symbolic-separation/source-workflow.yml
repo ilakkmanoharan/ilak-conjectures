@@ -1,0 +1,60 @@
+name: GFGCF certificate verification
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal/gfgcf
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+      - name: Kernel check and axiom reports
+        working-directory: formal/gfgcf
+        run: |
+          set -eu
+          lake env lean GFGCF.lean > /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          lake env lean GFGCFCatalogue.lean >> /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          lake env lean GFG10P.lean >> /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          lake env lean GFG10PR.lean >> /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          lake env lean GFG10PR7.lean >> /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          lake env lean GFG10PR7S.lean >> /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          lake env lean GFG10PR7SCatalogue.lean >> /tmp/gfgcf-lean.log 2>&1 || { cat /tmp/gfgcf-lean.log; exit 1; }
+          cat /tmp/gfgcf-lean.log
+          if grep -E 'sorryAx|Lean\.ofReduceBool|declaration uses .sorry.' /tmp/gfgcf-lean.log; then exit 1; fi
+  reproducibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python regression and evidence checks
+        working-directory: experiments
+        run: |
+          set -eu
+          python3 -m unittest -v test_gfgcf.py test_gfg10.py test_gfg10p.py test_gfg10pr.py test_gfg10pr7.py test_gfg10pr7s.py
+          python3 gfgcf.py --bound 100000 > /tmp/gfgcf.json
+          cmp gfgcf_evidence.json /tmp/gfgcf.json
+          python3 gfg10_density.py > /tmp/gfg10_density.json
+          cmp gfg10_density_evidence.json /tmp/gfg10_density.json
+          python3 gfg10_descent.py > /tmp/gfg10_descent.json
+          cmp gfg10_descent_evidence.json /tmp/gfg10_descent.json
+          python3 generate_gfgcf_lean.py > /tmp/GFGCFCatalogue.lean
+          cmp ../formal/gfgcf/GFGCFCatalogue.lean /tmp/GFGCFCatalogue.lean
+          python3 gfg10p_seed_audit.py --workers 4 > /tmp/gfg10p_seed.json
+          cmp gfg10p_seed_evidence.json /tmp/gfg10p_seed.json
+          python3 gfg10p.py --N 1000001 --period-cap 50000 > /tmp/gfg10p.json
+          cmp gfg10p_evidence.json /tmp/gfg10p.json
+          python3 gfg10pr.py > /tmp/gfg10pr.json
+          cmp gfg10pr_evidence.json /tmp/gfg10pr.json
+          python3 gfg10pr7.py > /tmp/gfg10pr7.json
+          cmp gfg10pr7_evidence.json /tmp/gfg10pr7.json
+          python3 gfg10pr7s.py > /tmp/gfg10pr7s.json
+          cmp gfg10pr7s_evidence.json /tmp/gfg10pr7s.json
+          python3 generate_gfg10pr7s_lean.py > /tmp/GFG10PR7SCatalogue.lean
+          cmp ../formal/gfgcf/GFG10PR7SCatalogue.lean /tmp/GFG10PR7SCatalogue.lean

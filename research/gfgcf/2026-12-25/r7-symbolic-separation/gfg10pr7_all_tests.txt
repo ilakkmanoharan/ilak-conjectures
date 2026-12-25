@@ -1,0 +1,48 @@
+test_all_catalogue_certificate (test_gfgcf.GraphTests.test_all_catalogue_certificate) ... ok
+test_condensation (test_gfgcf.GraphTests.test_condensation) ... ok
+test_cycle_census_and_competing_cycle_control (test_gfgcf.GraphTests.test_cycle_census_and_competing_cycle_control) ... ok
+test_cylinders_and_affine_composition (test_gfgcf.GraphTests.test_cylinders_and_affine_composition) ... ok
+test_dense_guard (test_gfgcf.GraphTests.test_dense_guard) ... ok
+test_designated_periodic_candidates (test_gfgcf.GraphTests.test_designated_periodic_candidates) ... ok
+test_exact_quotient_edges (test_gfgcf.GraphTests.test_exact_quotient_edges) ... ok
+test_first_level_obstruction (test_gfgcf.GraphTests.test_first_level_obstruction) ... ok
+test_infinite_deficit_certificate (test_gfgcf.GraphTests.test_infinite_deficit_certificate) ... ok
+test_predecessor_exactness (test_gfgcf.GraphTests.test_predecessor_exactness) ... ok
+test_reverse_distance (test_gfgcf.GraphTests.test_reverse_distance) ... ok
+test_rigidity_rejects_expanding_integer_slope (test_gfgcf.GraphTests.test_rigidity_rejects_expanding_integer_slope) ... ok
+test_uniform_cylinder_separation (test_gfgcf.GraphTests.test_uniform_cylinder_separation) ... ok
+test_weights (test_gfgcf.GraphTests.test_weights) ... ok
+test_adversarial_abstraction_bounds (test_gfg10.TestGFG10.test_adversarial_abstraction_bounds) ... ok
+test_all_catalogue_density_certificates (test_gfg10.TestGFG10.test_all_catalogue_density_certificates) ... ok
+test_bounded_descent_independent (test_gfg10.TestGFG10.test_bounded_descent_independent) ... ok
+test_density_zero_does_not_prove_descent (test_gfg10.TestGFG10.test_density_zero_does_not_prove_descent) ... ok
+test_exact_short_word_distribution (test_gfg10.TestGFG10.test_exact_short_word_distribution) ... ok
+test_roots_exact_outward (test_gfg10.TestGFG10.test_roots_exact_outward) ... ok
+test_distinct_path_product (test_gfg10p.TestPointwise.test_distinct_path_product) ... ok
+test_dyadic_packing_upper (test_gfg10p.TestPointwise.test_dyadic_packing_upper) ... ok
+test_exact_mixing_certificates (test_gfg10p.TestPointwise.test_exact_mixing_certificates) ... ok
+test_histogram_vs_direct_compositions (test_gfg10p.TestPointwise.test_histogram_vs_direct_compositions) ... ok
+test_incremental_two_group_search_matches_histogram (test_gfg10p.TestPointwise.test_incremental_two_group_search_matches_histogram) ... ok
+test_ordinary_collatz_bound_independently (test_gfg10p.TestPointwise.test_ordinary_collatz_bound_independently) ... ok
+test_scaled_extrema (test_gfg10p.TestPointwise.test_scaled_extrema) ... ok
+test_seed_sweep_against_direct_and_witnesses (test_gfg10p.TestPointwise.test_seed_sweep_against_direct_and_witnesses) ... ok
+test_affine_suffix_envelope (test_gfg10pr.CriticalPressure.test_affine_suffix_envelope) ... ok
+test_certificate_replay_exact_fractions (test_gfg10pr.CriticalPressure.test_certificate_replay_exact_fractions)
+Independent non-rounded rational DP with exact root upper weights. ... ok
+test_negative_control_no_contraction_certificate (test_gfg10pr.CriticalPressure.test_negative_control_no_contraction_certificate) ... ok
+test_pressure_periodicity_and_identity (test_gfg10pr.CriticalPressure.test_pressure_periodicity_and_identity) ... ok
+test_rare_counts_brute_force (test_gfg10pr.CriticalPressure.test_rare_counts_brute_force) ... ok
+test_shortcut_clock_exact_mapping (test_gfg10pr.CriticalPressure.test_shortcut_clock_exact_mapping) ... ok
+test_all_shortcut_words (test_gfg10pr7.TestR7.test_all_shortcut_words) ... ok
+test_catalogue (test_gfg10pr7.TestR7.test_catalogue) ... ok
+test_growth_reverse_replay_and_rate (test_gfg10pr7.TestR7.test_growth_reverse_replay_and_rate) ... ok
+test_independent_block_replay (test_gfg10pr7.TestR7.test_independent_block_replay) ... ok
+test_negative_control (test_gfg10pr7.TestR7.test_negative_control) ... ok
+test_prefix_packing_exhaustive_small (test_gfg10pr7.TestR7.test_prefix_packing_exhaustive_small) ... ok
+test_repeated_block_divisibility (test_gfg10pr7.TestR7.test_repeated_block_divisibility) ... ok
+test_sparse_zero_witness (test_gfg10pr7.TestR7.test_sparse_zero_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 6.473s
+
+OK
