@@ -1,0 +1,14 @@
+test_anchored_remainder (test_weak_coupling.WeakCoupling.test_anchored_remainder) ... ok
+test_chart_budget (test_weak_coupling.WeakCoupling.test_chart_budget) ... ok
+test_entire_previous_subspace_budget (test_weak_coupling.WeakCoupling.test_entire_previous_subspace_budget) ... ok
+test_flat_su2_periodic_holonomy (test_weak_coupling.WeakCoupling.test_flat_su2_periodic_holonomy) ... ok
+test_mixed_difference_72_cases (test_weak_coupling.WeakCoupling.test_mixed_difference_72_cases) ... ok
+test_quadratic_pivot_128_steps (test_weak_coupling.WeakCoupling.test_quadratic_pivot_128_steps) ... ok
+test_relative_bad_variance_budget (test_weak_coupling.WeakCoupling.test_relative_bad_variance_budget) ... ok
+test_strictly_positive_mixture_obstruction (test_weak_coupling.WeakCoupling.test_strictly_positive_mixture_obstruction) ... ok
+test_weak_chart_two_point_24_cases (test_weak_coupling.WeakCoupling.test_weak_chart_two_point_24_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.075s
+
+OK
