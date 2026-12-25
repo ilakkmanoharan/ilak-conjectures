@@ -1,0 +1,1105 @@
+{
+  "certified_negative_budget_at_exit": 3331,
+  "correction_seed_count": 3332,
+  "exact_correction_checks": 19712,
+  "rank_scan": [
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 0,
+      "max_rank_exit": 287,
+      "name": "Classical Collatz (ordinary)",
+      "requested_bound": 1000000,
+      "transcript_sha256": "eab0de4eadba59ad8be87fbb7660ca2c2bc515f897f248738fea77021709cd81",
+      "verified_prefix": 1000000,
+      "witnesses": [
+        {
+          "endpoint": 597017,
+          "seed": 626331
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 1,
+      "max_rank_exit": 202,
+      "name": "Ternary seven-cycle",
+      "requested_bound": 100000,
+      "transcript_sha256": "671dbabeb23ed98fc79d4ff6df31787a1cdb0793bfe694c3a184d92f4ae07421",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 50885,
+          "seed": 56938
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 2,
+      "max_rank_exit": 16,
+      "name": "Sierpi\u0144ski triangle",
+      "requested_bound": 100000,
+      "transcript_sha256": "5118e5e01ccd19456eb42e74331a80bef16c3d714e6af5ec2f99912686e6dce5",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 23015,
+          "seed": 59041
+        },
+        {
+          "endpoint": 28133,
+          "seed": 72163
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 3,
+      "max_rank_exit": 40,
+      "name": "Koch curve",
+      "requested_bound": 100000,
+      "transcript_sha256": "c40833a3a1599fb4d5b962ed2cf895a2d9b178941b8df70cef85d5d1814e9a84",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 44128,
+          "seed": 48890
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 4,
+      "max_rank_exit": 26,
+      "name": "Cantor dust",
+      "requested_bound": 100000,
+      "transcript_sha256": "ab458d9b289c51be03508c510bef01ee89cc8c52db66cbebfd1325c88ee81c7b",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 37456,
+          "seed": 70722
+        },
+        {
+          "endpoint": 38500,
+          "seed": 72687
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 5,
+      "max_rank_exit": 85,
+      "name": "Vicsek fractal",
+      "requested_bound": 100000,
+      "transcript_sha256": "3a19d4afb7fa38c3be9e1a788a0a25d11ad53af007de3ece0072ff29b00c6357",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 13410,
+          "seed": 42147
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 6,
+      "max_rank_exit": 23,
+      "name": "Hexaflake",
+      "requested_bound": 100000,
+      "transcript_sha256": "efa8618866771474171d16f52672a4283ca57f3939f23a76f5f5f17a24275be4",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 21306,
+          "seed": 35659
+        },
+        {
+          "endpoint": 21306,
+          "seed": 49025
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 7,
+      "max_rank_exit": 14,
+      "name": "Sierpi\u0144ski carpet",
+      "requested_bound": 100000,
+      "transcript_sha256": "2d5f07fc0f502f5bc3d52eef71549f8c4c600216c22f182bc237b94057fe4f27",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 9231,
+          "seed": 34132
+        },
+        {
+          "endpoint": 9231,
+          "seed": 41717
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 8,
+      "max_rank_exit": 33,
+      "name": "Three-of-four Cantor product",
+      "requested_bound": 100000,
+      "transcript_sha256": "19c7d0178bd1c582c07c24b53ff5f480f7d7cd32e20fcef3cf904358c922eeff",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 8167,
+          "seed": 53196
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 9,
+      "max_rank_exit": 13,
+      "name": "Pentaflake",
+      "requested_bound": 100000,
+      "transcript_sha256": "4ea60babcf09e2a1f62ba3a9fab47aa495f30a880aca2171b8389eea4561b896",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 2134,
+          "seed": 12296
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 10,
+      "max_rank_exit": 19,
+      "name": "Gosper curve",
+      "requested_bound": 100000,
+      "transcript_sha256": "4af2e54e3b45b1436f23abfbf703645fd026e9dabbb3a83392157addf9c5fe9e",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 5446,
+          "seed": 20551
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 11,
+      "max_rank_exit": 20,
+      "name": "Menger sponge",
+      "requested_bound": 100000,
+      "transcript_sha256": "80180b11a1f39dee5feb29acf8987234eec15ef60d1b14c219f9e69156ff971d",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 10672,
+          "seed": 17894
+        },
+        {
+          "endpoint": 10672,
+          "seed": 21784
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 12,
+      "max_rank_exit": 16,
+      "name": "Terdragon",
+      "requested_bound": 100000,
+      "transcript_sha256": "c593fd2c6f1af9cb5f8b00a8bd799909f04f13dbb18d54869d8544b109ea0d90",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 3361,
+          "seed": 5089
+        },
+        {
+          "endpoint": 4317,
+          "seed": 6547
+        },
+        {
+          "endpoint": 26054,
+          "seed": 39595
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 13,
+      "max_rank_exit": 12,
+      "name": "Hilbert curve",
+      "requested_bound": 100000,
+      "transcript_sha256": "566eed4886289dd7cd4175614400bbcab50b8dfad0da9326b52a897e4490e6e7",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 24414,
+          "seed": 65529
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 14,
+      "max_rank_exit": 19,
+      "name": "Sierpi\u0144ski pentagon",
+      "requested_bound": 100000,
+      "transcript_sha256": "cfe16e643a14f9dd2c488b18914fafb0c6387bb2b1512bdc94c38db66623bec6",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 7698,
+          "seed": 19211
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 15,
+      "max_rank_exit": 13,
+      "name": "Sierpi\u0144ski hexagon",
+      "requested_bound": 100000,
+      "transcript_sha256": "82dcda16dab5bd783abb2cfffba07101ba24df67c274591a13bee0966c47fad5",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 16342,
+          "seed": 52281
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 16,
+      "max_rank_exit": 9,
+      "name": "Minkowski sausage",
+      "requested_bound": 100000,
+      "transcript_sha256": "be25bac8b6c080a4e3459c99896b10e424f31f27f52ea4523a4055afa6537e4f",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 60779,
+          "seed": 79591
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 17,
+      "max_rank_exit": 10,
+      "name": "Two-by-five Cantor product",
+      "requested_bound": 100000,
+      "transcript_sha256": "cfb5cdc4d248d32e049ff94557a6aad8988db8aa82189ea805b1dc0e1528da0e",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 15,
+          "seed": 51
+        },
+        {
+          "endpoint": 18060,
+          "seed": 24281
+        },
+        {
+          "endpoint": 6835,
+          "seed": 63721
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 18,
+      "max_rank_exit": 8,
+      "name": "Three-by-four Cantor product",
+      "requested_bound": 100000,
+      "transcript_sha256": "aaeb818dfe6a3a1d04579bad6f03463ca893a5c019dff2303f49274a0a558347",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 11126,
+          "seed": 95380
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 19,
+      "max_rank_exit": 10,
+      "name": "Four-by-five Cantor product",
+      "requested_bound": 100000,
+      "transcript_sha256": "708f13353c6a6536b38631e5ee170588fc32462f6e729740c0db08c549dbaae5",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 1,
+          "seed": 10
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 20,
+      "max_rank_exit": 7,
+      "name": "Eleven-of-thirteen Cantor set",
+      "requested_bound": 100000,
+      "transcript_sha256": "6af8ad67a5852fc0fbafc211a81b3e92920e7aaebe462846e8934254a381e29d",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 22618,
+          "seed": 23829
+        },
+        {
+          "endpoint": 3719,
+          "seed": 38470
+        },
+        {
+          "endpoint": 46171,
+          "seed": 53111
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 21,
+      "max_rank_exit": 6,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "requested_bound": 100000,
+      "transcript_sha256": "cd552584eb6e24b0a915f42cf171c3f0d5e37145acc524cff149ea940fe634e6",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 23856,
+          "seed": 36549
+        },
+        {
+          "endpoint": 9061,
+          "seed": 47534
+        },
+        {
+          "endpoint": 49633,
+          "seed": 76095
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 22,
+      "max_rank_exit": 12,
+      "name": "Three-by-five Cantor product",
+      "requested_bound": 100000,
+      "transcript_sha256": "1a08fb007123856b541e9580cb60eda798c79c7a5d96a77e894a563a73cbba0f",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 584,
+          "seed": 637
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 23,
+      "max_rank_exit": 8,
+      "name": "Four-by-four Cantor product",
+      "requested_bound": 100000,
+      "transcript_sha256": "55e72b1673c2b3f47cb0380624ca5e07eb8871e55d86982d994b56be856e7864",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 21,
+          "seed": 1
+        },
+        {
+          "endpoint": 44526,
+          "seed": 76167
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 24,
+      "max_rank_exit": 17,
+      "name": "Quadratic Koch",
+      "requested_bound": 100000,
+      "transcript_sha256": "aa9f119dd29a5938195056da23324e7241a71ef6abf51fb6493245d59bbc5cbb",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 33193,
+          "seed": 89361
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 25,
+      "max_rank_exit": 9,
+      "name": "Revised Peano",
+      "requested_bound": 100000,
+      "transcript_sha256": "f8be0e9f0e1eb51c93583d4fc5723f76925f4eaea42b3ec8bf6677cf91ba43d7",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 28799,
+          "seed": 39322
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 26,
+      "max_rank_exit": 14,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "requested_bound": 100000,
+      "transcript_sha256": "5b3c1f6e526861e8da58d7458ac63ff88ed92807c2c90380d560edcb3bda5691",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 19406,
+          "seed": 22090
+        },
+        {
+          "endpoint": 28769,
+          "seed": 32782
+        },
+        {
+          "endpoint": 33676,
+          "seed": 38371
+        },
+        {
+          "endpoint": 34526,
+          "seed": 39343
+        },
+        {
+          "endpoint": 51783,
+          "seed": 59026
+        },
+        {
+          "endpoint": 59458,
+          "seed": 67774
+        },
+        {
+          "endpoint": 86307,
+          "seed": 98392
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 27,
+      "max_rank_exit": 9,
+      "name": "17-of-35 Cantor",
+      "requested_bound": 100000,
+      "transcript_sha256": "04b5c6ef82c72130e3e181e84e9931587016c1edea02aeeb44092bbc90b548db",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 35374,
+          "seed": 38013
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 28,
+      "max_rank_exit": 8,
+      "name": "19-of-39 Cantor",
+      "requested_bound": 100000,
+      "transcript_sha256": "9902ebb62d9303995be9f3c9ff967b2b7b20958263532725d5ac727345ae9f24",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 21,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 29,
+      "max_rank_exit": 8,
+      "name": "23-of-47 Cantor",
+      "requested_bound": 100000,
+      "transcript_sha256": "f3814595d350f75c8a206e7b49c9d4984a6730d3ef4dbbfd7d91d32fb78c2b59",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 40289,
+          "seed": 93105
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 30,
+      "max_rank_exit": 7,
+      "name": "Hilbert octant",
+      "requested_bound": 100000,
+      "transcript_sha256": "428ee09c9b1bdb12c64aa93b192cc18d6e665e54b9bcd3325492ea8a74bdd3be",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 7380,
+          "seed": 32753
+        },
+        {
+          "endpoint": 14761,
+          "seed": 65521
+        },
+        {
+          "endpoint": 22142,
+          "seed": 98289
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 31,
+      "max_rank_exit": 19,
+      "name": "Vicsek corners and center",
+      "requested_bound": 100000,
+      "transcript_sha256": "22cc8275b2e47febd3ef41b6392e07f265485d4564aedea31e56352ef1440a90",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 33995,
+          "seed": 45911
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 32,
+      "max_rank_exit": 129,
+      "name": "Ternary Cantor endpoints",
+      "requested_bound": 100000,
+      "transcript_sha256": "2f99e2d0902f39a3aeb1d2c5623da6bb5bb32f8d7ff6f432cc17cf9ef4c7a4a6",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 37035,
+          "seed": 50942
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 33,
+      "max_rank_exit": 10,
+      "name": "Binary Sierpinski triangle",
+      "requested_bound": 100000,
+      "transcript_sha256": "0b243542a14ed290c8a2a2ddfcfe290c85810fd12c049f53313d901e9d65ea31",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 6106,
+          "seed": 16383
+        },
+        {
+          "endpoint": 24414,
+          "seed": 65535
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 34,
+      "max_rank_exit": 6,
+      "name": "Deleted cells d=2",
+      "requested_bound": 100000,
+      "transcript_sha256": "9cb0c9878809668ddef4d3140159d929740bec48286141bdf2ca8a1531fc3f61",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 11114,
+          "seed": 59044
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 35,
+      "max_rank_exit": 10,
+      "name": "Deleted cells d=3",
+      "requested_bound": 100000,
+      "transcript_sha256": "a6419f12ccf81e465314457ad6b27a126ff889886d4bc0c0d01cc6d037a64b91",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 303,
+          "seed": 5659
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 36,
+      "max_rank_exit": 18,
+      "name": "Deleted cells d=4",
+      "requested_bound": 100000,
+      "transcript_sha256": "da138ef7eec7f91b4e98abf4f64ecfe1f2700205af971d1d8d39737bddcf1bf3",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 400,
+          "seed": 23722
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 37,
+      "max_rank_exit": 41,
+      "name": "Deleted cells d=5",
+      "requested_bound": 100000,
+      "transcript_sha256": "07f2b61137790780302339984ae981c8fc170567f127c37150e9f0af0cdd0734",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 122,
+          "seed": 325
+        },
+        {
+          "endpoint": 127,
+          "seed": 1219
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 38,
+      "max_rank_exit": 122,
+      "name": "Deleted cells d=6",
+      "requested_bound": 100000,
+      "transcript_sha256": "6b534ce27f24e2b014f30b947b3bc36b58458ba289c4f686d862008850455031",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 365,
+          "seed": 973
+        },
+        {
+          "endpoint": 370,
+          "seed": 3649
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 39,
+      "max_rank_exit": 365,
+      "name": "Deleted cells d=7",
+      "requested_bound": 100000,
+      "transcript_sha256": "242263b05edb59469c54d2c9b28eab1f93f253bfeb78d54ff24d89d7285ad688",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 1094,
+          "seed": 2917
+        },
+        {
+          "endpoint": 1099,
+          "seed": 10939
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 40,
+      "max_rank_exit": 1094,
+      "name": "Deleted cells d=8",
+      "requested_bound": 100000,
+      "transcript_sha256": "a9385188e805a4b7c5c614074958e695b130ecbdde8a7cebca7f2e9cd7b208f9",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 3281,
+          "seed": 8749
+        },
+        {
+          "endpoint": 3286,
+          "seed": 32809
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 41,
+      "max_rank_exit": 3281,
+      "name": "Deleted cells d=9",
+      "requested_bound": 100000,
+      "transcript_sha256": "f4f1b863277d7c2c95837e29904ad63d553185a23548c9859126e7bfabdc475b",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 9842,
+          "seed": 26245
+        },
+        {
+          "endpoint": 9847,
+          "seed": 98419
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 42,
+      "max_rank_exit": 9842,
+      "name": "Deleted cells d=10",
+      "requested_bound": 100000,
+      "transcript_sha256": "e6cef61b9b4ec4784c65f983021e67cc374c6377cea6e6ade1379c31adf77ab3",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 29525,
+          "seed": 78733
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 43,
+      "max_rank_exit": 25,
+      "name": "Thue-Morse d=2",
+      "requested_bound": 100000,
+      "transcript_sha256": "311236a1c4d46e5bdbc7e63d519dbda8581870a57b238f925f7dc37e52f17c60",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 36343,
+          "seed": 85809
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 44,
+      "max_rank_exit": 20,
+      "name": "Thue-Morse d=3",
+      "requested_bound": 100000,
+      "transcript_sha256": "01eb6cd47fda7d589e5485c8ae5cfe7e85e7ba3b5eb468c6e4f935697e9d7b4b",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 11557,
+          "seed": 88764
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 45,
+      "max_rank_exit": 16,
+      "name": "Thue-Morse d=4",
+      "requested_bound": 100000,
+      "transcript_sha256": "292cec47a7bd579c8197c45fd9d6edce3e0f25c0ff22ab15da6a1ad3b87e987e",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 620,
+          "seed": 3988
+        },
+        {
+          "endpoint": 5443,
+          "seed": 35070
+        },
+        {
+          "endpoint": 13082,
+          "seed": 84296
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 46,
+      "max_rank_exit": 17,
+      "name": "Thue-Morse d=5",
+      "requested_bound": 100000,
+      "transcript_sha256": "b9b6f0031fcd1bb8ebd396339fb90b0d871608a49e0d48ef53acd270adb1e4ad",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 4044,
+          "seed": 79086
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 47,
+      "max_rank_exit": 18,
+      "name": "Thue-Morse d=6",
+      "requested_bound": 100000,
+      "transcript_sha256": "67a71856269926a07b6f87b8c321c92e1153d6237e34e2a1ce9bcdad974a5e31",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 477,
+          "seed": 23404
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 48,
+      "max_rank_exit": 21,
+      "name": "Thue-Morse d=7",
+      "requested_bound": 100000,
+      "transcript_sha256": "5fc27924459510a91f77fb8f297c99c1db4537f4b4c268b37f4b3d417ceb23f2",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 418,
+          "seed": 45721
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 49,
+      "max_rank_exit": 20,
+      "name": "Thue-Morse d=8",
+      "requested_bound": 100000,
+      "transcript_sha256": "2735b4b24ec9ae7dc7eb57525a82e70db9ce9443c10b5b19d11292165b4e4000",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 400,
+          "seed": 94973
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 50,
+      "max_rank_exit": 21,
+      "name": "Thue-Morse d=9",
+      "requested_bound": 100000,
+      "transcript_sha256": "8f1093c9e68298fd996469839035c002cba9e684e6cb8e52bd7701987e7116c9",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 16,
+          "seed": 7409
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 51,
+      "max_rank_exit": 36,
+      "name": "Thue-Morse d=10",
+      "requested_bound": 100000,
+      "transcript_sha256": "0630f18998fd2a88f8494b6234d4d70d82fd609c136ed0446924da857f13cbaa",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 67,
+          "seed": 65488
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 52,
+      "max_rank_exit": 37,
+      "name": "Bedford-McMullen carpet",
+      "requested_bound": 100000,
+      "transcript_sha256": "6ff513f3df1d6f3650426913a9dcae08dc5f6e8c4a4eff12ce7a6ce7241a1796",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 71714,
+          "seed": 82006
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 53,
+      "max_rank_exit": 38,
+      "name": "Pascal cells modulo 3",
+      "requested_bound": 100000,
+      "transcript_sha256": "9a3c9c72bb202c59d0913b8de523eff55dbd0bab78f936efed3fa89cd335c622",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 14535,
+          "seed": 29662
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 54,
+      "max_rank_exit": 13,
+      "name": "Fibonacci-word curve",
+      "requested_bound": 100000,
+      "transcript_sha256": "1aceebaf780c06fd445f5c6d877d7aedfd8493b21d36a84f2702a5ee7c710f70",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 6215,
+          "seed": 33195
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 55,
+      "max_rank_exit": 19,
+      "name": "Paperfolding dragon",
+      "requested_bound": 100000,
+      "transcript_sha256": "b357ac46845f7e3099ff85d4b93fb2ae9a3a0a6c15da52d87e29164f150e565d",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 16683,
+          "seed": 89588
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 56,
+      "max_rank_exit": 52,
+      "name": "Vicsek cross adjacency",
+      "requested_bound": 100000,
+      "transcript_sha256": "2c9a880d68e05e97daf7f864cdb0286c7538e4fa3d1e14329ae8ac5e4848875f",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 6422,
+          "seed": 7812
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 57,
+      "max_rank_exit": 19,
+      "name": "Rauzy substitution",
+      "requested_bound": 100000,
+      "transcript_sha256": "efea6fd141e1e5b9e8f3387848937cfd6aae563d69e757cd5a52009d88a7700f",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 4857,
+          "seed": 19300
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 58,
+      "max_rank_exit": 25,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "requested_bound": 100000,
+      "transcript_sha256": "aeacd0e6913514fe6d690b5c6bd44d7e0c64f98293cb5b28c8bec6f8bcef0f0f",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 30495,
+          "seed": 64967
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 59,
+      "max_rank_exit": 11,
+      "name": "Koch turns at two scales",
+      "requested_bound": 100000,
+      "transcript_sha256": "3c0d13ba65349cbfa2c2cf38dc1e701f76e74d35633d98cc2483e3c9e1c065eb",
+      "verified_prefix": 100000,
+      "witnesses": [
+        {
+          "endpoint": 40394,
+          "seed": 48178
+        }
+      ]
+    },
+    {
+      "cap": 10000,
+      "first_failure": null,
+      "id": 60,
+      "max_rank_exit": 176,
+      "name": "Classical Collatz (shortcut)",
+      "requested_bound": 1000000,
+      "transcript_sha256": "01b7bfd6ba1fe2d48d98046e9d1c0a88c54597c794249ff7f8a457736cda4195",
+      "verified_prefix": 1000000,
+      "witnesses": [
+        {
+          "endpoint": 597017,
+          "seed": 626331
+        }
+      ]
+    }
+  ],
+  "scope": "finite per-map prefixes; no universal convergence claim",
+  "total_verified_seeds": 7900000
+}

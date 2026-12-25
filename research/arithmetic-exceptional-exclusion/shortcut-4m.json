@@ -1,0 +1,20 @@
+{
+  "id": 60,
+  "name": "Classical Collatz (shortcut)",
+  "requested_bound": 4000000,
+  "verified_prefix": 4000000,
+  "cap": 10000,
+  "max_rank_exit": 224,
+  "witnesses": [
+    {
+      "seed": 1126015,
+      "endpoint": 785096
+    },
+    {
+      "seed": 2252031,
+      "endpoint": 1570192
+    }
+  ],
+  "first_failure": null,
+  "transcript_sha256": "cb4e069b96af0b62deae94c141627a8c7913453c7754e43dcb692f7c41ca99dd"
+}
