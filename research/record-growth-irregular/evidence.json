@@ -1,0 +1,80 @@
+{
+  "block_count_checks": {
+    "enumerated_words": 131064,
+    "parameter_cases": 56
+  },
+  "hamming_checks": {
+    "ball_cases": 119,
+    "window_cases": 90114,
+    "windows": 548862
+  },
+  "numerical_examples": {
+    "alpha": 0.6309297535714574,
+    "critical_gamma": 1.0526808586079714,
+    "edit_density_examples": [
+      {
+        "gamma": 1.0526808586079714,
+        "minimum_liminf_edit_density": 0.3690702464285426
+      },
+      {
+        "gamma": 1.1,
+        "minimum_liminf_edit_density": 0.3243892665241318
+      },
+      {
+        "gamma": 1.2,
+        "minimum_liminf_edit_density": 0.2644132930311426
+      },
+      {
+        "gamma": 1.5,
+        "minimum_liminf_edit_density": 0.1739523314093952
+      },
+      {
+        "gamma": 2,
+        "minimum_liminf_edit_density": 0.11002786443835955
+      },
+      {
+        "gamma": 3,
+        "minimum_liminf_edit_density": 0.06149047007872416
+      }
+    ],
+    "strip_examples": [
+      {
+        "B": 0.5,
+        "entropy_upper": 0.9336392263413484,
+        "growth_exponent_lower": 1.071077533790755,
+        "odd_count_log_coefficient_lower": 0.974936786015077,
+        "q": 6
+      },
+      {
+        "B": 1,
+        "entropy_upper": 0.947374924390642,
+        "growth_exponent_lower": 1.0555483096021427,
+        "odd_count_log_coefficient_lower": 0.96080147699952,
+        "q": 9
+      },
+      {
+        "B": 2,
+        "entropy_upper": 0.9497920852644016,
+        "growth_exponent_lower": 1.0528620058163798,
+        "odd_count_log_coefficient_lower": 0.9583562979190824,
+        "q": 14
+      },
+      {
+        "B": 3,
+        "entropy_upper": 0.9499435014755258,
+        "growth_exponent_lower": 1.0526941849138634,
+        "odd_count_log_coefficient_lower": 0.958203540750564,
+        "q": 19
+      },
+      {
+        "B": 4,
+        "entropy_upper": 0.9499549507371062,
+        "growth_exponent_lower": 1.0526814973952838,
+        "odd_count_log_coefficient_lower": 0.9581919920734641,
+        "q": 25
+      }
+    ],
+    "theta": 0.9499555271883305
+  },
+  "scope": "exact finite combinatorial replay; numerical examples are illustrative"
+}
