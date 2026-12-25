@@ -36,3 +36,15 @@ Status: ordinary proofs, exact finite certificate verification, finite observati
 - [x] R-Lean: seven generic additive telescoping / budget / count bridge lemmas passed proof job 51738938590; real analysis not kernel-formalized.
 - [x] R6: first-N orbit sparsity, summable reciprocals and convergent affine correction for every injective orbit (ordinary proof; exact rational exponents).
 - [ ] R7: exclude all realizable supercritical survivors satisfying P_k -> infinity and superlinear maxima; unrestricted mixed-cycle exclusion separately OPEN.
+
+## GFG-10P-R7 follow-up (2026-12-25 CT)
+- [x] R7-A exact square-admissibility and denominator/pressure theorem.
+- [x] R7-B finite repeated displacement and linear/square-root/logarithmic fixed-template defect lower bounds.
+- [x] R7-C improved recurrent orbit compression, all 60 exact exponents and quantitative normalized correction tail.
+- [x] Exact 154,019-motif audit, 149,987 rational rate checks, 120,484 additional repetition-modulus checks (longer motifs sampled).
+- [ ] R7-D/E general irregular supercritical arithmetic survivor exclusion; unrestricted cycles OPEN.
+- [ ] R7-F full analytical/CRT Lean formalization, independent reconstruction and research review.
+
+The R7 results are partial; see GFG10PR7.md and CI receipts.
+
+- [x] R7 supporting seven Lean declarations: proof job 159965262005 in CI run 51745243082 passed at fc3bf57ee5f2448c0ec13a49c5fc0ecd8ee70518; standard axioms only. Initial run failed at cap-sum proof and was corrected.
