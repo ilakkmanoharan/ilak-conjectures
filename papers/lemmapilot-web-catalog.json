@@ -1,0 +1,2029 @@
+{
+  "catalog_url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/papers",
+  "source_repository": "https://github.com/ilakkmanoharan/ilakk-manoharan",
+  "source_commit": "92873168d64daae81c9cc3046b4be9c73b1a1166",
+  "source_path": "src/app/projects/lemmapilot/papers.json",
+  "paper_count": 90,
+  "papers": [
+    {
+      "title": "Finite-count bridges for Collatz predecessor density",
+      "summary": "We translate published lower-density results for ordinary Collatz predecessors into exact registered all-cutoff, dyadic, and odd-index finite-count hypotheses. With the fixed-target density input, the remaining nearly universal common-target hypothesis is equivalent to the original conjecture. Lean 4.33.1 checks the bridges and the equivalence with the density inputs stated as hypotheses. Universal convergence remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-predecessor-density-bridges"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-predecessor-density-bridges/collatz-predecessor-density-bridges.pdf"
+        },
+        {
+          "label": "Pinned Lean sources and reproduction script",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge"
+        },
+        {
+          "label": "Codespaces axiom report",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge/AXIOMS.txt"
+        },
+        {
+          "label": "Left to Solve research PR #304717",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/304717"
+        },
+        {
+          "label": "LemmaLib PR #10",
+          "href": "https://github.com/ilakkmanoharan/lemmalib/pull/10"
+        },
+        {
+          "label": "Mazur’s published density theorem",
+          "href": "https://www.proofatlas.ai/proofs/artifact.collatz.predecessors_positive_lower_density.v001.html"
+        },
+        {
+          "label": "Lau’s published bounded odd-start density result",
+          "href": "https://hexagonmath.org/2610.00249v2"
+        }
+      ]
+    },
+    {
+      "title": "Finite parity precision and a fixed-residue quotient obstruction for shortcut Collatz",
+      "summary": "For shortcut Collatz, starts congruent modulo 2^k share their first k parities and remain congruent modulo 2^(k-j) after j steps, for every j at most k. For each k at least 1, two positive starts with equal residues modulo 2^k give distinct next residues, ruling out a deterministic one-step map on that fixed partition. We separately give a conditional strict-descent implication for target entry and its Collatz specialization. Lean 4.33.1 checks the five declarations. Universal shortcut Collatz descent remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-finite-parity-precision-quotient-obstruction/collatz-finite-parity-precision-quotient-obstruction.pdf"
+        },
+        {
+          "label": "Pinned Lean source and proof record",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz"
+        },
+        {
+          "label": "Codespaces axiom report and source hashes",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+        },
+        {
+          "label": "Left to Solve research PR #303804",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+        },
+        {
+          "label": "LemmaLib PR #11",
+          "href": "https://github.com/ilakkmanoharan/lemmalib/pull/11"
+        },
+        {
+          "label": "Prior finite parity-word paper",
+          "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+        }
+      ]
+    },
+    {
+      "title": "Synchronized Collatz Seeds with Exact First Hitting Times",
+      "summary": "A ternary inverse code with six shortcut steps per symbol gives 3^d distinct Collatz seeds at depth d. A code of weight j first reaches 1 in 6d+j+5 ordinary steps. Each 1200k-step shortcut prefix has at most 600k odd inputs. Lean 4.33.1 checks the clocks, odd-input quotas, first-hit formula, same-depth injectivity, and size bounds. The exact stopping-time distribution within each depth follows by counting code words. The results apply to the generated family.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-synchronized-seed-quotas"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-synchronized-seed-quotas/collatz-synchronized-seed-quotas.pdf"
+        },
+        {
+          "label": "Pinned Lean source and audit script",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota"
+        },
+        {
+          "label": "Codespaces axiom report",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/AXIOMS.txt"
+        },
+        {
+          "label": "Left to Solve research-fork PR #14",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14"
+        },
+        {
+          "label": "Palomar source PR #1",
+          "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1"
+        },
+        {
+          "label": "Open Collatz first-hit submission",
+          "href": "https://github.com/bruscaj/open-collatz/issues/153"
+        }
+      ]
+    },
+    {
+      "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
+      "summary": "A technical note evaluating the two cycle-entry family proposals, preserved finite evidence, and corrections to Lean selector-residual and selector-cache interfaces.",
+      "links": [
+        {
+          "label": "SciLayer technical note",
+          "href": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/review-decisions-cycle-entry-and-lean-evidence/review-decisions-cycle-entry-and-lean-evidence.pdf"
+        },
+        {
+          "label": "Ternary Deleted-Cell proposal #273343",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/273343"
+        },
+        {
+          "label": "Thue–Morse proposal #273373",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/273373"
+        }
+      ]
+    },
+    {
+      "title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+      "summary": "Finite parity words for shortcut Collatz admit a bijection with residues modulo powers of two and exact affine endpoint and composition formulas. This note proves the signed descent test, the integer cutoff for contracting branches, and the finite survivor test by intersecting all contracting-prefix bounds. GitHub Codespaces checked 28 Lean declarations. Universal survivor exhaustion remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.tex"
+        },
+        {
+          "label": "Pinned Lean source",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/ParityWord.lean"
+        },
+        {
+          "label": "Kernel axiom report",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/AXIOMS.txt"
+        },
+        {
+          "label": "LemmaPilot proof PR #38",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38"
+        },
+        {
+          "label": "Left to Solve owner-fork PR #15",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/15"
+        },
+        {
+          "label": "Related exact Left to Solve reduction #291754",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+        },
+        {
+          "label": "Prior arithmetic geometry paper",
+          "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+        },
+        {
+          "label": "Prior adic survivors paper",
+          "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+        },
+        {
+          "label": "Zenodo version DOI",
+          "href": "https://doi.org/10.5281/zenodo.25266004"
+        },
+        {
+          "label": "Public Zenodo record",
+          "href": "https://zenodo.org/records/25266004"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent"
+        },
+        {
+          "label": "CCC catalogue listing",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-15"
+        },
+        {
+          "label": "Formal Papers 2026 submission",
+          "href": "https://github.com/google-deepmind/formal-papers-2026/pull/57"
+        }
+      ]
+    },
+    {
+      "title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
+      "summary": "Affine matrices give exact slope and offset formulas for residue itineraries, and an arithmetic test decides whole-set descent. Eventual descent implies target entry under the stated positive-orbit hypotheses. The unresolved universal claims remain open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.tex"
+        },
+        {
+          "label": "Left to Solve research fork PR #8",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+        },
+        {
+          "label": "LemmaPilot descent foundations PR #32",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+        },
+        {
+          "label": "Pinned Lean source and axiom report for the foundations",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213063"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics"
+        }
+      ]
+    },
+    {
+      "title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+      "summary": "Tensor powers give an exact action on polynomial features. Arbitrarily long expanding shortcut Collatz prefixes exclude one-step energy nonincrease for energies of uniform positive polynomial order. A variable-length criterion remains conditional on coverage and well-foundedness.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.tex"
+        },
+        {
+          "label": "Left to Solve research fork PR #8",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+        },
+        {
+          "label": "LemmaPilot descent foundations PR #32",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+        },
+        {
+          "label": "Pinned Lean source and axiom report for the foundations",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213279"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent"
+        }
+      ]
+    },
+    {
+      "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+      "summary": "Congruences recover exact seed classes for repeated residue factors. Least-representative stabilization characterizes a fixed positive survivor, and recentering at an orbit minimum reduces universal cycle entry to survivor exclusion. The general exclusion remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.tex"
+        },
+        {
+          "label": "Left to Solve repeated-factor research fork PR #7",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7"
+        },
+        {
+          "label": "LemmaPilot repeated-factor research PR #29",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29"
+        },
+        {
+          "label": "Pinned Lean kernel check of the repeated-factor equivalence",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal"
+        },
+        {
+          "label": "Left to Solve research fork PR #8",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+        },
+        {
+          "label": "LemmaPilot descent foundations PR #32",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+        },
+        {
+          "label": "Pinned Lean source and axiom report for the foundations",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213277"
+        },
+        {
+          "label": "Related Left to Solve PR #251049",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251049"
+        },
+        {
+          "label": "Related Left to Solve PR #251056",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251056"
+        },
+        {
+          "label": "Related Left to Solve PR #251173",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+        },
+        {
+          "label": "Related Left to Solve PR #291754",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees"
+        }
+      ]
+    },
+    {
+      "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+      "summary": "Eight residue classes modulo 81 realize three expanding branches followed by a contraction. Lean checks that every positive seed admitting this pattern descends except 4, which maps to 5 on the known cycle. Thus 5 is the sharp uniform threshold for this itinerary family. Universal cycle entry remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.tex"
+        },
+        {
+          "label": "Left to Solve research fork PR #6",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6"
+        },
+        {
+          "label": "LemmaPilot sharp ternary descent PR #30",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30"
+        },
+        {
+          "label": "Pinned Lean source and axiom report",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed"
+        },
+        {
+          "label": "Formal Papers 2026 Lean submission",
+          "href": "https://github.com/google-deepmind/formal-papers-2026/pull/56"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213506"
+        },
+        {
+          "label": "Pinned Lean 4.33.1 source",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean"
+        },
+        {
+          "label": "Pinned Lean axiom report",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt"
+        },
+        {
+          "label": "Prior least-period formalization",
+          "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+        },
+        {
+          "label": "Related Left to Solve PR #241198",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+        },
+        {
+          "label": "Related Left to Solve PR #251065",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        }
+      ]
+    },
+    {
+      "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+      "summary": "Weighted itinerary covers bound exceptional adic sets for residue-affine maps. The all-expanding ternary set has exact adic dimension log 2 divided by log 3. The presence of ordinary positive seeds in the candidate exceptional sets remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.tex"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213304"
+        },
+        {
+          "label": "LemmaPilot prior ternary expanding-block research PR #8",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8"
+        },
+        {
+          "label": "Related Left to Solve PR #241198",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+        },
+        {
+          "label": "Related Left to Solve PR #251065",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.fractal-structure-exceptional-trajectories"
+        }
+      ]
+    },
+    {
+      "title": "A Formal Certificate Architecture for Residue-Affine Descent",
+      "summary": "A proposed Lean certificate architecture combines exact affine descent on congruence regions with a finite coverage proof. The worked example proves descent for the entire positive class 46 modulo 81. The general checker is a design with paper soundness arguments.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.tex"
+        },
+        {
+          "label": "Left to Solve research fork PR #8",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+        },
+        {
+          "label": "LemmaPilot descent foundations PR #32",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+        },
+        {
+          "label": "Pinned Lean source and axiom report for the foundations",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213317"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent"
+        }
+      ]
+    },
+    {
+      "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+      "summary": "The full congruence test for periodic words handles affine identity returns and gives fixed-point counts when those returns are absent. A dynamical zeta function records the finite counts. An exact calculation illustrates the ternary seven-cycle, while unbounded competing-cycle exclusion remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.pdf"
+        },
+        {
+          "label": "Complete LaTeX manuscript",
+          "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.tex"
+        },
+        {
+          "label": "Left to Solve research fork PR #8",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+        },
+        {
+          "label": "Identity-return progression research PR #11",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11"
+        },
+        {
+          "label": "LemmaPilot descent foundations PR #32",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+        },
+        {
+          "label": "Pinned Lean source and axiom report for the foundations",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25213328"
+        },
+        {
+          "label": "Prior least-period formalization",
+          "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+        },
+        {
+          "label": "Related Left to Solve PR #241198",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+        },
+        {
+          "label": "Related Left to Solve PR #251078",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251078"
+        },
+        {
+          "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Source research conversation",
+          "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+        },
+        {
+          "label": "alphaXiv AI Track",
+          "href": "https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta"
+        }
+      ]
+    },
+    {
+      "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+      "summary": "Three exact registered reductions for ordinary Collatz orbits use finite survivor exhaustion, harmonic prefix bounds, and a refinement of five cofactor residue classes. The paper also states the four-block escape question and identifies which hypotheses remain open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/ordinary-collatz-exact-reductions/ordinary-collatz-exact-reductions.pdf"
+        },
+        {
+          "label": "Left to Solve PR #291754",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+        },
+        {
+          "label": "Left to Solve PR #291916",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291916"
+        },
+        {
+          "label": "Left to Solve PR #248096",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+        },
+        {
+          "label": "Left to Solve PR #291503",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291503"
+        },
+        {
+          "label": "Left to Solve PR #291923",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+        },
+        {
+          "label": "Earlier analytic preprint",
+          "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+        },
+        {
+          "label": "Four-block progression rigidity",
+          "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+        },
+        {
+          "label": "Collatz Conjecture Challenge",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-14"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25206066"
+        }
+      ]
+    },
+    {
+      "title": "A Shorter Lean Proof of Syracuse Inverse-Word Source Injection",
+      "summary": "An affine recurrence turns admissible odd-to-odd Syracuse words into distinct integer predecessors with unchanged rational weight. The exact Lean proof is 31.4 percent shorter under Left to Solve's measure. The required existence of sufficiently large families remains a separate registered problem.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/syracuse-inverse-word-source-injection/syracuse-inverse-word-source-injection.pdf"
+        },
+        {
+          "label": "Left to Solve PR #291789",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291789"
+        },
+        {
+          "label": "Earlier exact proof and attribution",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+        },
+        {
+          "label": "Collatz Conjecture Challenge",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-14b"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25206084"
+        }
+      ]
+    },
+    {
+      "title": "A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal’s Conjecture",
+      "summary": "A Lean-checked reduction of the primitive sum-to-fourth-power Beal branch specifies residues modulo 16 for three parity cases, including the cubic exception. The three resulting exclusions are explicit hypotheses.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/beal-mod16-fourth-power-reduction/beal-mod16-fourth-power-reduction.pdf"
+        },
+        {
+          "label": "Left to Solve PR #291799",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+        },
+        {
+          "label": "Earlier Beal residue certificates",
+          "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25206091"
+        }
+      ]
+    },
+    {
+      "title": "The Squarefree Members of OEIS A374464",
+      "summary": "The squarefree members of OEIS A374464 are exactly 1, 2, 3 and 6. A conditional finiteness reduction records the remaining prime-divisor bound and the role of Bang-Zsigmondy.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/oeis-a374464-squarefree-members"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/oeis-a374464-squarefree-members/oeis-a374464-squarefree-members.pdf"
+        },
+        {
+          "label": "Left to Solve PR #188764",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
+        },
+        {
+          "label": "OEIS A374464",
+          "href": "https://oeis.org/A374464"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25206150"
+        }
+      ]
+    },
+    {
+      "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+      "summary": "Exact odd-to-odd affine and halving-block formulas give explicit cutoff tests for surviving starts. The paper compares the accelerated budget with the registered ordinary-time test and identifies the hypotheses still open. Lean 4.33.1 checked eight declarations in Codespaces.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-descent-valuation-word-cutoffs"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs.pdf"
+        },
+        {
+          "label": "Manuscript and Lean reproducibility archive",
+          "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs-source.zip"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25142251"
+        }
+      ]
+    },
+    {
+      "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+      "summary": "The paper derives quantitative growth constraints for unbounded orbits, characterizes positive cycle words, and compares reverse coverage, stopped transport, and rank descent as criteria for orbit entry. Lean 4.33.1 checked 16 declarations in Codespaces.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates.pdf"
+        },
+        {
+          "label": "Manuscript and Lean reproducibility archive",
+          "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates-source.zip"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25142260"
+        }
+      ]
+    },
+    {
+      "title": "Arithmetic Progression Rigidity for Four Expanding Collatz Blocks",
+      "summary": "Proves gap divisibility for equally spaced survivors of four aligned Collatz blocks and counts the modular progressions at every depth. The existence of an individual infinite survivor remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity.pdf"
+        },
+        {
+          "label": "Source and Lean evidence",
+          "href": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity-source.zip"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25139713"
+        },
+        {
+          "label": "Left to Solve PR #277424",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/277424"
+        },
+        {
+          "label": "LemmaPilot PR #18",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18"
+        }
+      ]
+    },
+    {
+      "title": "Finite Wave Damping and Parity Certificates for Collatz",
+      "summary": "Bounds the additive correction in a finite Collatz segment and verifies residue-27 parity certificates in Lean 4.33.1. Universal convergence remains open.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping.pdf"
+        },
+        {
+          "label": "Source and Lean evidence",
+          "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping-source.zip"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25139702"
+        },
+        {
+          "label": "Left to Solve PR #277414",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/277414"
+        },
+        {
+          "label": "Left to Solve PR #277443",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/277443"
+        },
+        {
+          "label": "LemmaPilot PR #17",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17"
+        },
+        {
+          "label": "LemmaPilot PR #19",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19"
+        }
+      ]
+    },
+    {
+      "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+      "summary": "A formal four-hypothesis reduction of strong BSD over the rationals, conditional conductor-32 Sha[3] work, and a pinned Lean reproducibility archive.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean"
+        },
+        {
+          "label": "PDF",
+          "href": "https://sci-layer.vercel.app/papers/formal-reductions-strong-bsd-lean/formal-reductions-strong-bsd-lean.pdf"
+        },
+        {
+          "label": "Lean reproducibility archive",
+          "href": "https://sci-layer.vercel.app/papers/formal-reductions-strong-bsd-lean/formal-reductions-strong-bsd-lean-lean.zip"
+        },
+        {
+          "label": "Pinned Lean source and axiom report",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/formal-reductions-strong-bsd-lean/Formal"
+        },
+        {
+          "label": "Left to Solve fixed-curve research PR #273896",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/273896"
+        },
+        {
+          "label": "Left to Solve exact-target reduction PR #274551",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+        },
+        {
+          "label": "Formal Conjectures dependency fix PR #10342",
+          "href": "https://github.com/google-deepmind/formal-conjectures/pull/10342"
+        },
+        {
+          "label": "Zenodo version 1 DOI",
+          "href": "https://doi.org/10.5281/zenodo.25135110"
+        }
+      ]
+    },
+    {
+      "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+      "summary": "Defines 59 residue-affine maps, checks their designated cycles in Lean, and reports bounded orbit audits. All 59 universal cycle-entry conjectures remain open.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/fifty-nine-fractal-cycle-entry-conjectures.pdf"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026u"
+        },
+        {
+          "label": "Lean formalization and axiom report",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/tree/ce7bda42ac3a58215bc873d59582a1e3433f8ed6/content/articles/fifty-nine-fractal-cycle-entry-conjectures/Formal"
+        },
+        {
+          "label": "Zenodo",
+          "href": "https://doi.org/10.5281/zenodo.25134345"
+        },
+        {
+          "label": "alphaXiv",
+          "href": "https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures"
+        },
+        {
+          "label": "Hilbert octant strict basin research PR #13",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13"
+        },
+        {
+          "label": "Hilbert octant Mathlib Archive PR #47398",
+          "href": "https://github.com/leanprover-community/mathlib4/pull/47398"
+        }
+      ]
+    },
+    {
+      "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+      "summary": "A Hilbert Collatz-type preprint on fixed-seven affine rigidity, arithmetic-progression obstructions, and survivor bounds supported by Lean checks. Universal cycle entry remains open.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/hilbert-affine-rigidity/hilbert-affine-rigidity.pdf"
+        },
+        {
+          "label": "Left to Solve supporting evidence",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+        },
+        {
+          "label": "Lean arithmetic and survivor bounds",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/a5698817c0ed3d922cf1aea29ed95752dc7d4fac/activity/collatz-hilbert/hilbert-density-arithmetic.lean"
+        }
+      ]
+    },
+    {
+      "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+      "summary": "A matching pair of parity factors recovers the exact Collatz prefix residue. The preprint gives the proof, the scope of the Lean verification, and the remaining divergent-orbit question.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/collatz-repeat-parity/collatz-repeat-parity.pdf"
+        },
+        {
+          "label": "LemmaPilot research PR",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+        },
+        {
+          "label": "Left to Solve research PR",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026q"
+        },
+        {
+          "label": "CollatzRepeatResidue.lean",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-repeat-parity/CollatzRepeatResidue.lean"
+        }
+      ]
+    },
+    {
+      "title": "The Backward Collatz Fractal and the Problem of Descent",
+      "summary": "Develops a growing-precision sieve for strict descent in the backward Collatz tree. Lean verifies that 2^(2m) − 1 stays the least surviving representative of its residue class at every depth from 2m through 3m for m ≥ 1.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026j"
+        },
+        {
+          "label": "BackwardCollatz.lean",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/BackwardCollatz.lean"
+        },
+        {
+          "label": "ResidueDescent.lean",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/ResidueDescent.lean"
+        },
+        {
+          "label": "Lean-checked residue plateau research PR #12",
+          "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12"
+        },
+        {
+          "label": "Mathlib Archive PR #47399",
+          "href": "https://github.com/leanprover-community/mathlib4/pull/47399"
+        }
+      ]
+    },
+    {
+      "title": "Certified Clause Learning and Neural Ranking in SAT Search",
+      "summary": "We investigate an exact Boolean satisfiability (SAT) search that combines adaptive variable ordering, residual caching, clause learning, and neural ranking.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf"
+        },
+        {
+          "label": "Manuscript (Word)",
+          "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.docx"
+        },
+        {
+          "label": "SatResolutionCache.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatResolutionCache.lean"
+        },
+        {
+          "label": "SatRenamingCache.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatRenamingCache.lean"
+        }
+      ]
+    },
+    {
+      "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+      "summary": "Can the geometry of a fractal explain why an integer map repeatedly returns to one loop?",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf"
+        },
+        {
+          "label": "Zenodo archive and DOI",
+          "href": "https://doi.org/10.5281/zenodo.25014267"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026g"
+        },
+        {
+          "label": "TernarySevenCycle.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+        }
+      ]
+    },
+    {
+      "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+      "summary": "A survey of Collatz research and eight fractal-inspired integer maps, with exact checks of their proposed cycles.",
+      "links": [
+        {
+          "label": "Zenodo archive and DOI",
+          "href": "https://doi.org/10.5281/zenodo.25025763"
+        },
+        {
+          "label": "Collatz Conjecture Challenge listing",
+          "href": "https://ccchallenge.org/#Manoharan2026"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf"
+        },
+        {
+          "label": "Collatz research page",
+          "href": "/projects/lemmapilot/collatz-conjecture#eight-cycle-survey"
+        },
+        {
+          "label": "TernarySevenCycle.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+        }
+      ]
+    },
+    {
+      "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+      "summary": "Twelve residue-affine maps, exact cycle-entry checks, and twelve open convergence conjectures.",
+      "links": [
+        {
+          "label": "SciLayer preprint",
+          "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps"
+        },
+        {
+          "label": "Zenodo preprint and reproducibility archive",
+          "href": "https://doi.org/10.5281/zenodo.25028717"
+        },
+        {
+          "label": "Collatz Conjecture Challenge listing",
+          "href": "https://ccchallenge.org/#Manoharan2026c"
+        },
+        {
+          "label": "Collatz research page",
+          "href": "/projects/lemmapilot/collatz-conjecture#twelve-fractal-collatz-maps"
+        }
+      ]
+    },
+    {
+      "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+      "summary": "Three integer maps inspired by the pentaflake, Gosper curve, and Menger sponge, with exact cycle checks and open convergence conjectures.",
+      "links": [
+        {
+          "label": "Zenodo archive and DOI",
+          "href": "https://doi.org/10.5281/zenodo.25027285"
+        },
+        {
+          "label": "Collatz Conjecture Challenge listing",
+          "href": "https://ccchallenge.org/#Manoharan2026b"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf"
+        },
+        {
+          "label": "Collatz research page",
+          "href": "/projects/lemmapilot/collatz-conjecture#three-fractal-inspired-maps"
+        }
+      ]
+    },
+    {
+      "title": "Seven Fractal-Inspired Collatz Maps",
+      "summary": "Seven fractal-inspired integer maps, their designated cycles, and conjectures about convergence.",
+      "links": [
+        {
+          "label": "Zenodo archive and DOI",
+          "href": "https://doi.org/10.5281/zenodo.25025064"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf"
+        },
+        {
+          "label": "Collatz research page",
+          "href": "/projects/lemmapilot/collatz-conjecture#seven-fractal-inspired-maps"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026f"
+        }
+      ]
+    },
+    {
+      "title": "The Collatz Parity Fractal and the First-Descent Barrier",
+      "summary": "The even–odd itineraries of the shortcut Collatz map form an exact binary tree with a scale factor of one-half in the 2-adic metric.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/collatz-fractal-energy-first-descent/collatz-fractal-energy-first-descent.pdf"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026h"
+        }
+      ]
+    },
+    {
+      "title": "Collatz Geometry, Parity, and Descent",
+      "summary": "This 31-page research preprint brings together the backward Collatz tree, a geometric rank criterion, growing-precision descent certificates, the exact Lean-verified minimum for fifteen aligned parity blocks, and partial results on the separate four-point parity-count target.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
+        },
+        {
+          "label": "Read the full paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026i"
+        },
+        {
+          "label": "CollatzFourBlocksCertificates.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
+        },
+        {
+          "label": "Zenodo",
+          "href": "https://doi.org/10.5281/zenodo.25134557"
+        },
+        {
+          "label": "alphaXiv",
+          "href": "https://www.alphaxiv.org/abs/2612.collatz-parity-descent-geometry"
+        }
+      ]
+    },
+    {
+      "title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+      "summary": "The binary parity tree of the shortcut Collatz map gives a Cantor-like model for its finite itineraries.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026e"
+        },
+        {
+          "label": "CollatzFourBlocksCertificates.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
+        },
+        {
+          "label": "Zenodo",
+          "href": "https://doi.org/10.5281/zenodo.25134404"
+        },
+        {
+          "label": "alphaXiv",
+          "href": "https://www.alphaxiv.org/abs/2612.collatz-parity-lean-verified-block-minimum"
+        }
+      ]
+    },
+    {
+      "title": "An Exact Neural Guided SAT Solver and Its Work Bounds",
+      "summary": "We implement a DIMACS solver with adaptive neural ranking, unit propagation, and exact trie caching.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf"
+        },
+        {
+          "label": "Manuscript (Word)",
+          "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.docx"
+        },
+        {
+          "label": "SatNeuralCache.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatNeuralCache.lean"
+        },
+        {
+          "label": "SatEncodedCost.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatEncodedCost.lean"
+        }
+      ]
+    },
+    {
+      "title": "High Girth and Cache Collisions in Tseitin Search",
+      "summary": "We study residual caching in exact SAT search on Tseitin formulas, with unit propagation, component decomposition, and sign-preserving renaming.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/high-girth-tseitin-cache.pdf"
+        },
+        {
+          "label": "Fixture verifier (Python)",
+          "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/girth_fixture.py"
+        },
+        {
+          "label": "SatTseitinGirth.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinGirth.lean"
+        },
+        {
+          "label": "SatTseitinCache.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinCache.lean"
+        }
+      ]
+    },
+    {
+      "title": "LemmaPilot and the P versus NP Problem",
+      "summary": "A research synthesis tracing parallel SAT search, residual caching, certified learning, decomposition bounds, resolution, RUP, DRAT, and Tseitin cache collisions.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf"
+        },
+        {
+          "label": "VerifierAdapter.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/d09782453c66f9e413bd9b25e011cc710e6c1ad7/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
+        }
+      ]
+    },
+    {
+      "title": "LemmaPilot’s P versus NP research",
+      "summary": "A numbered synthesis of 23 LemmaPilot claims on P versus NP, separating Lean-checked theorems, conditional bounds, executable experiments, and open problems.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/lemmapilot-pnp-claim-register"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf"
+        },
+        {
+          "label": "Lean verifier adapter",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
+        }
+      ]
+    },
+    {
+      "title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+      "summary": "LemmaPilot treats mathematical concepts, proofs, measurements, and lemmas as typed pieces.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/lemmapilot-proof-pieces/lemmapilot-proof-pieces.pdf"
+        },
+        {
+          "label": "Zenodo preprint DOI",
+          "href": "https://doi.org/10.5281/zenodo.25015176"
+        },
+        {
+          "label": "alphaXiv",
+          "href": "https://www.alphaxiv.org/abs/2612.lemmapilot-composable-proof-pieces"
+        },
+        {
+          "label": "Lean case study",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/lonely-runner"
+        }
+      ]
+    },
+    {
+      "title": "Parallel SAT Search with GPU Workers",
+      "summary": "We study an exact Boolean satisfiability solver that splits work among GPU workers, subdivides tasks when they reach a time limit, and uses a neural network to guide scheduling and branching.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf"
+        },
+        {
+          "label": "GpuHarness.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
+        }
+      ]
+    },
+    {
+      "title": "Record Positions in Kimberling's Left–Right Filling Permutation",
+      "summary": "We prove that the record positions of Kimberling's left–right filling permutation consist of position 1 and the positive integers whose least significant nonzero ternary digit is 2.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/record-positions-kimberling-left-right-filling-permutation"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.tex"
+        },
+        {
+          "label": "Dekking, arXiv:2001.08915 (prior work)",
+          "href": "https://arxiv.org/abs/2001.08915"
+        },
+        {
+          "label": "Lean proof candidate",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/oeis-a026225/replacement/oeis-a026225.lean"
+        }
+      ]
+    },
+    {
+      "title": "Recursive GPU splitting for 3-SAT",
+      "summary": "We simulate recursive parallel task splitting for 3-SAT and compare fixed and occurrence-based branching with exact residual memoization on pigeonhole and random 3-CNFs.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf"
+        },
+        {
+          "label": "GpuHarness.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
+        },
+        {
+          "label": "CacheWork.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/CacheWork.lean"
+        }
+      ]
+    },
+    {
+      "title": "Residual Compression in SAT Search and the P versus NP Problem",
+      "summary": "The first paper in this series studied an exact SAT solver that distributes branching across GPU workers and uses learned guidance to schedule search.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf"
+        },
+        {
+          "label": "Companion Lean source",
+          "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/SatBoundary.lean?v=3aae484"
+        }
+      ]
+    },
+    {
+      "title": "A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise",
+      "summary": "In a normalized postselected closed-timelike-curve model, we prove a sharp positivity threshold for two flagged erasure links with equal budgets.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/retrocausal-erasure-capacity"
+        },
+        {
+          "label": "Full paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.pdf"
+        },
+        {
+          "label": "LaTeX source",
+          "href": "https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.tex"
+        }
+      ]
+    },
+    {
+      "title": "Three Dimensional Geometry and Collatz Descent",
+      "summary": "Can the repeated structure of the backward Collatz graph explain why every positive starting value should reach the same loop?",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent"
+        },
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+        },
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026k"
+        }
+      ]
+    },
+    {
+      "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+      "summary": "A catalogue of 29 fractal-inspired cycle-entry conjectures for residue-affine integer maps.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026d"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures"
+        }
+      ]
+    },
+    {
+      "title": "A Research Note on Geometric Descent for Collatz",
+      "summary": "A geometric rank criterion for descent and the open problem of constructing such a rank.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026l"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note"
+        }
+      ]
+    },
+    {
+      "title": "The 17-of-35 Cantor Cycle-Entry Conjecture",
+      "summary": "Cycle entry for the residue-affine map inspired by the 17-of-35 Cantor construction.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026m"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/17-of-35-cantor-cycle-entry"
+        },
+        {
+          "label": "Left to Solve conjecture",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/248273"
+        }
+      ]
+    },
+    {
+      "title": "The 19-of-39 Cantor Cycle-Entry Conjecture",
+      "summary": "Cycle entry for the residue-affine map inspired by the 19-of-39 Cantor construction.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026n"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/19-of-39-cantor-cycle-entry"
+        },
+        {
+          "label": "Left to Solve conjecture",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/248275"
+        }
+      ]
+    },
+    {
+      "title": "The 23-of-47 Cantor Cycle-Entry Conjecture",
+      "summary": "Cycle entry for the residue-affine map inspired by the 23-of-47 Cantor construction.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026o"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/23-of-47-cantor-cycle-entry"
+        },
+        {
+          "label": "Left to Solve conjecture",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/248283"
+        }
+      ]
+    },
+    {
+      "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+      "summary": "Repeated shortcut parity factors determine a prefix residue through an exact congruence.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026p"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues"
+        },
+        {
+          "label": "CollatzRepeatResidue.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/3ca41193304911ab9736dc51a93f1025122fdbff/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
+        },
+        {
+          "label": "Lean aperiodic residue exclusion",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/af7347ee6014ac3b0d70a689b5e2b590995e0b93/activity/collatz-aperiodic-residue/CollatzAperiodicResidue.lean"
+        }
+      ]
+    },
+    {
+      "title": "The Quadratic Koch Cycle-Entry Conjecture",
+      "summary": "A cycle-entry conjecture for a residue-affine map inspired by the quadratic Koch curve.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026r"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/quadratic-koch-cycle-entry"
+        },
+        {
+          "label": "Left to Solve conjecture",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/248191"
+        }
+      ]
+    },
+    {
+      "title": "The Revised Peano Cycle-Entry Conjecture",
+      "summary": "A cycle-entry conjecture for the revised Peano-inspired integer map.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026s"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/revised-peano-cycle-entry"
+        },
+        {
+          "label": "Left to Solve conjecture",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/248192"
+        }
+      ]
+    },
+    {
+      "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+      "summary": "Lean checks that the ternary orbit starting at 4 first returns after seven steps.",
+      "links": [
+        {
+          "label": "CCC bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026t"
+        },
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+        },
+        {
+          "label": "TernarySevenCycle.lean",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+        }
+      ]
+    },
+    {
+      "title": "Collatz Tail Density and Convergence",
+      "summary": "A Lean-checked equivalence between convergence and a fixed slack below the odd-step density threshold.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence"
+        },
+        {
+          "label": "CollatzTailDensity.lean",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensity.lean"
+        },
+        {
+          "label": "CollatzTailDensityCutoff.lean",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensityCutoff.lean"
+        }
+      ]
+    },
+    {
+      "title": "Primitive Normalization and Branch Interfaces for the Beal Conjecture",
+      "summary": "This Lean 4 formalization reduces the exact Beal statement to the exclusion of pairwise coprime power sums with exponents four or odd primes. It provides checked interfaces for three signature families and for importing signed exclusions, square-right exclusions, and the theorem on consecutive perfect powers.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces"
+        },
+        {
+          "label": "Paper (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/beal-normalization-and-branch-interfaces/beal-normalization-and-branch-interfaces.pdf"
+        },
+        {
+          "label": "Zenodo DOI",
+          "href": "https://doi.org/10.5281/zenodo.25076495"
+        },
+        {
+          "label": "alphaXiv",
+          "href": "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces"
+        },
+        {
+          "label": "Lean evidence and manuscript",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-normalization-and-branch-interfaces"
+        }
+      ]
+    },
+    {
+      "title": "Local Residue Certificates for Mixed Beal Signatures",
+      "summary": "Lean certificates for local residue filters and explicit surviving primitive residue classes.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+        },
+        {
+          "label": "Zenodo",
+          "href": "https://doi.org/10.5281/zenodo.25076482"
+        },
+        {
+          "label": "alphaXiv",
+          "href": "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates"
+        },
+        {
+          "label": "Lean evidence and manuscript",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates"
+        }
+      ]
+    },
+    {
+      "title": "How Left to Solve Could Credit the Research Behind a Proof",
+      "summary": "A proposal for every Left to Solve profile to show progress by problem and credit research notes alongside Lean-checked proofs. Linked examples for P versus NP and the Collatz conjecture illustrate how to show documented reuse, proof credit, and the hypotheses that remain open.",
+      "links": [
+        {
+          "label": "SciLayer",
+          "href": "https://sci-layer.vercel.app/articles/left-to-solve-research-credit"
+        },
+        {
+          "label": "Article (PDF)",
+          "href": "https://sci-layer.vercel.app/papers/left-to-solve-research-credit/left-to-solve-research-credit.pdf"
+        },
+        {
+          "label": "LemmaPilot progress maps",
+          "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps"
+        }
+      ]
+    },
+    {
+      "title": "Adaptive Scientific Discovery Benchmark (ASDB): A Two-Track Framework for Evaluating Interactive Agents",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/adaptive-scientific-discovery-benchmark-asdb"
+        }
+      ]
+    },
+    {
+      "title": "Agent Context as a Data Layer: Beyond Chat History and RAG",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/agent-context-as-a-data-layer"
+        }
+      ]
+    },
+    {
+      "title": "ARC-AGI-3 Kaggle Gateway Deployment Specification",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/arc-agi-3-kaggle-gateway-deployment-spec"
+        }
+      ]
+    },
+    {
+      "title": "Architectures for Adaptive Scientific Reasoning Under Uncertainty",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty"
+        }
+      ]
+    },
+    {
+      "title": "ASRA Evaluation Report — ARC-AGI-3 & Phase Benchmarks (v0)",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-arc-agi-3-evaluation-report-v0"
+        }
+      ]
+    },
+    {
+      "title": "ASRA for Decision Biology",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-for-decision-biology"
+        }
+      ]
+    },
+    {
+      "title": "ASRA Integrated Architecture — Nine-Layer Stack Reference",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-integrated-architecture"
+        }
+      ]
+    },
+    {
+      "title": "ASRA-LoRA: Adaptive Scientific Reasoning through LoRA Fine-Tuning",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-lora-adaptive-scientific-reasoning-lora-fine-tuning"
+        }
+      ]
+    },
+    {
+      "title": "ASRA Phase 2 — Original ARC Full-Dataset Evaluation Results",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-phase-2-original-arc-evaluation-results"
+        }
+      ]
+    },
+    {
+      "title": "ASRA Phase 3 — Exploration, Memory, and Navigation (Technical Specification)",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-phase-3-exploration-memory-navigation-spec"
+        }
+      ]
+    },
+    {
+      "title": "Repeated-Run Learning Evaluation for ARC-AGI-3 — Protocol and ASRA Mapping",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-repeated-run-eval-arc-agi-3"
+        }
+      ]
+    },
+    {
+      "title": "ASRA vs Buchanan–Ma: A Mathematical Theory of Memory",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/asra-vs-buchanan-mathematical-theory-of-memory"
+        }
+      ]
+    },
+    {
+      "title": "Atlas-GS: An End-to-End Implementation of Gaussian World Modeling for Embodied Robotics",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/atlas-gs-end-to-end-implementation"
+        }
+      ]
+    },
+    {
+      "title": "Causal Action Semantics: ASRA Phase 4 — From Observed Effects to Intervention Reasoning",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4"
+        }
+      ]
+    },
+    {
+      "title": "Concepts Used in the ASRA-NFM Implementation",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/concepts-used-in-asra-nfm-implementation"
+        }
+      ]
+    },
+    {
+      "title": "Decision Biology Bridge: ASRA Phase 8 — From Grid Worlds to Perturbation–Response Reasoning",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/decision-biology-bridge-asra-phase-8"
+        }
+      ]
+    },
+    {
+      "title": "Directed Exploration and Episodic Memory: ASRA Phase 3 — From Structure to Navigation",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+        }
+      ]
+    },
+    {
+      "title": "Distributed Spatial Intelligence for TOMO: A local-first architecture for parallel decisions and decoupled memory management",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/distributed-spatial-intelligence-for-tomo"
+        }
+      ]
+    },
+    {
+      "title": "Final Submission and Research Story: ASRA Phase 9 — Integrating Adaptive Scientific Reasoning",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/final-submission-research-story-asra-phase-9"
+        }
+      ]
+    },
+    {
+      "title": "From \"Databricks Meets PyTorch\" to \"Databricks Meets Keras\": AI Platform Evolution with ASRA",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/from-databricks-meets-pytorch-to-keras-ai-platform-evolution"
+        }
+      ]
+    },
+    {
+      "title": "Goal Inference and Hypothesis Ranking: ASRA Phase 5 — From Interventions to Scientific Objectives",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/goal-inference-hypothesis-ranking-asra-phase-5"
+        }
+      ]
+    },
+    {
+      "title": "Intelligence as Representation Discovery: Ontologies, Semantics, and the Foundations of Adaptive Scientific Reasoning",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/intelligence-as-representation"
+        }
+      ]
+    },
+    {
+      "title": "Nature Foundation Models: A Hierarchical Framework for Learning Worlds, Embodiment, and Scientific Intelligence",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/nature-foundation-models-hierarchical-framework"
+        }
+      ]
+    },
+    {
+      "title": "Object-Centric Adaptive Reasoning: ASRA Phase 2 — From Pixel Transitions to Symbolic Structure",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+        }
+      ]
+    },
+    {
+      "title": "Orbit Wars Phase 4: Applying NFM, ASRA, and Atlas-GS to Multi-Agent RTS Competition",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/orbit-wars-nfm-asra-atlas-phase-4"
+        }
+      ]
+    },
+    {
+      "title": "Planning and Strategy Invention: ASRA Phase 6 — From Goals to Action Sequences",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+        }
+      ]
+    },
+    {
+      "title": "Robustness and Generalization: ASRA Phase 7 — From Capability to Reliability",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7"
+        }
+      ]
+    },
+    {
+      "title": "The World as a Vector Database: Mimicking the Design of Nature",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/the-world-as-a-vector-database"
+        }
+      ]
+    },
+    {
+      "title": "Transition-Centric Experience: ASRA Phase 1 — From Unknown Actions to Empirical Reasoning",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+        }
+      ]
+    },
+    {
+      "title": "Transition-Centric Memory and Directed Exploration: Beyond Compressive Observation Memory in ASRA",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/transition-centric-memory-and-directed-exploration-asra"
+        }
+      ]
+    },
+    {
+      "title": "Understanding Action Semantics Inference Through State Transitions in ASRA",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/understanding-action-semantics-inference-through-state-transitions-in-asra"
+        }
+      ]
+    },
+    {
+      "title": "The World as a Graph Database for Distributed Robotic Intelligence and Autonomous Optimization",
+      "summary": "",
+      "links": [
+        {
+          "label": "SciLayer article",
+          "href": "https://sci-layer.vercel.app/articles/world-as-graph-database-distributed-robotic-intelligence"
+        }
+      ]
+    }
+  ]
+}
