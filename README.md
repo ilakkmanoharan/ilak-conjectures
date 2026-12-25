@@ -29,3 +29,7 @@ A public research record for conjectures, exact reductions, conditional hypothes
 Proof status is declaration-specific: **Lean checked**, **paper proof**, **conditional reduction**, **finite experimental evidence**, **conjecture** and **physical hypothesis**. Independent review remains distinct from a successful kernel check. All universal Collatz and fractal-cycle-entry conjectures remain open. The catalogue gives a shared arithmetic framework, not proof that the universe is elliptical.
 
 Original source files preserve rights notices and attribution. Individual paper licenses are in their metadata; no new blanket license applies. Private PR descriptions, reviewer discussions and third-party source code are not bulk republished. Source PR links preserve attribution and live states. The public archive is a dated snapshot, not a Jira synchronization.
+
+### Verified Yang–Mills reduction proofs (2026-12-25)
+
+[Public exact Lean proof source and checker evidence](research/yang-mills-h2-verified-2026-12-25/README.md) — YM-32 and YM-33 (two conditional H2 implications), plus six audited supporting files. Not a claim of Yang–Mills existence or mass gap.
