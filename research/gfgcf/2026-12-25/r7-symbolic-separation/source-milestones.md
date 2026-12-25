@@ -52,6 +52,6 @@ The R7 results are partial; see GFG10PR7.md and CI receipts.
 - [x] S3/S4: repetition and complexity restrictions, including Sturmian and letterwise-coded Thue-Morse exclusion for the designated nine rules.
 - [x] S5/S6: polynomial-complexity orbit growth and entropy/finite-pressure restrictions, plus explicit high-pressure parity-word incompatibility (ordinary proofs).
 - [x] Eight new independent Python tests, exact reproducible 61 finite certificates and 2,196 CRT/affine checks. The prior local baseline plus these tests total 42 tests.
-- [ ] Kernel check of five generic arithmetic lemmas and 61 finite inequalities on this revision; CI pending.
+- [x] CI run 51745567531 passed both jobs on commit 11276daae5f70f0fbf2f26079a78a94ee4e99123: five generic arithmetic lemmas (only propext/Quot.sound), 61 axiom-free finite inequalities, 48 combined regression tests and byte-for-byte evidence replay.
 - [ ] S7: exclude remaining high-complexity arithmetically realizable supercritical aperiodic survivors; unrestricted mixed-cycle exclusion separately OPEN.
 See GFG10PR7S.md. This supplements, not replaces, the existing R7 revision.
