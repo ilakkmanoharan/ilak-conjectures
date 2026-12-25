@@ -1,0 +1,707 @@
+{
+  "snapshot": "2026-12-25",
+  "sourceCommit": "6c30a0c72185e124fcfc1903bc4fa95df508c2e0",
+  "papers": [
+    {
+      "slug": "gfgcf-arithmetic-near-neutrality-record-packing",
+      "title": "Arithmetic Pressure Separation, Coefficient-to-Descent Transfer, and Pointwise Record Packing",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-arithmetic-near-neutrality-record-packing",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-arithmetic-near-neutrality-record-packing",
+      "archivedPath": "papers/gfgcf-arithmetic-near-neutrality-record-packing/manuscript.md",
+      "sourceBlob": "970f996c5f794fe26b617d50dd66b21d5a491e57",
+      "metadataBlob": "d29478ba6fb8ae38d18f36112da281c11b6c7079",
+      "repositoryLinks": [
+        {
+          "label": "Research PR",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+        },
+        {
+          "label": "Pinned D5E-R research code",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/0da296d50e441d6bd79dce9501baae46ba4ba803"
+        },
+        {
+          "label": "Prior D5E preprint",
+          "href": "https://doi.org/10.5281/zenodo.25637508"
+        },
+        {
+          "label": "Verified CI: five Lean declarations, 77 tests, ten-billion replay",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51828036652"
+        },
+        {
+          "label": "Zenodo CC BY 4.0 preprint",
+          "href": "https://doi.org/10.5281/zenodo.25637969"
+        },
+        {
+          "label": "CCChallenge literature record",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-25e"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-arithmetic-separation-symbolic-complexity",
+      "title": "Arithmetic Separation and Symbolic Complexity in Supercritical Residue-Affine Dynamics",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-arithmetic-separation-symbolic-complexity",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-arithmetic-separation-symbolic-complexity",
+      "archivedPath": "papers/gfgcf-arithmetic-separation-symbolic-complexity/manuscript.md",
+      "sourceBlob": "531badf7c7cb1fe99a18487721ebee5367deedd0",
+      "metadataBlob": "bbf40e4b85793b5fea9fe34ec78ceac3d840e396",
+      "repositoryLinks": [
+        {
+          "label": "Pinned public reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/f3c98b84552368f3960169be1918971382dd1f39/research/gfgcf/2026-12-25/r7-symbolic-separation"
+        },
+        {
+          "label": "Draft research PR",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+        },
+        {
+          "label": "Related R7 preprint",
+          "href": "https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-critical-pressure-and-orbit-sparsity",
+      "title": "Critical Pressure Exclusion, Superlinear Escape, and Orbit Sparsity in Residue-Affine Dynamics",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-critical-pressure-and-orbit-sparsity",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-critical-pressure-and-orbit-sparsity",
+      "archivedPath": "papers/gfgcf-critical-pressure-and-orbit-sparsity/manuscript.md",
+      "sourceBlob": "b8156255a042c60b0893e6b979b81ad01cb57d69",
+      "metadataBlob": "73f1fe8178ada50fbcc1e303d0c61ad306617c08",
+      "repositoryLinks": [
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/gfgcf-critical-pressure-and-orbit-sparsity/paper.pdf"
+        },
+        {
+          "label": "Pinned complete reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+        },
+        {
+          "label": "Research draft PR and verification provenance",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-depth-normalized-pressure-packing",
+      "title": "Depth-Normalized Adaptive Pressure Packing and Local Residence Time",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-depth-normalized-pressure-packing",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-depth-normalized-pressure-packing",
+      "archivedPath": "papers/gfgcf-depth-normalized-pressure-packing/manuscript.md",
+      "sourceBlob": "8fb6e1da6177ae2a22cd317d81533af7c8e0788d",
+      "metadataBlob": "1c1db90d2f37c7d877ea840c6926e3ef7ea52925",
+      "repositoryLinks": [
+        {
+          "label": "Research PR",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+        },
+        {
+          "label": "Pinned D5 research code",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/1831ff7cc2eeb9180493967e360bb0b27ea55f53"
+        },
+        {
+          "label": "R7-D preprint",
+          "href": "https://doi.org/10.5281/zenodo.25630113"
+        },
+        {
+          "label": "Zenodo preprint DOI",
+          "href": "https://doi.org/10.5281/zenodo.25631400"
+        },
+        {
+          "label": "Verified Lean and reproducibility CI (66 tests)",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51792554171"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-exponential-slope-matching-barrier",
+      "title": "Exponential Slope Separation and the Matching-Factor Barrier",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-exponential-slope-matching-barrier",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-exponential-slope-matching-barrier",
+      "archivedPath": "papers/gfgcf-exponential-slope-matching-barrier/manuscript.md",
+      "sourceBlob": "b9030c6c26e9c4745f5b1763db411934a6705322",
+      "metadataBlob": "0c4fdfa8c52f66c99248ebfb55f4cda3d60bae56",
+      "repositoryLinks": [
+        {
+          "label": "Pinned reproducibility packet",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/6731777b4f84b1390134f6f7d2502773f56d8b3c/research/gfgcf/2026-12-25/r7-s7lm-matching-barrier"
+        },
+        {
+          "label": "Source PR #43",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/43"
+        },
+        {
+          "label": "Verified dedicated CI",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51824350636"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-fractional-moments-survivor-counts",
+      "title": "Arithmetic-Compatible Fractional Moments and Finite Survivor Counts",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-fractional-moments-survivor-counts",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-fractional-moments-survivor-counts",
+      "archivedPath": "papers/gfgcf-fractional-moments-survivor-counts/manuscript.md",
+      "sourceBlob": "c4201fbd3fb938219dc479a0ab6e601769c49a3d",
+      "metadataBlob": "5c1416fda732117da63e1998f2c6b9c0b46ebcf0",
+      "repositoryLinks": [
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/gfgcf-fractional-moments-survivor-counts/paper.pdf"
+        },
+        {
+          "label": "Pinned complete reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+        },
+        {
+          "label": "Research draft PR and verification provenance",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-functional-graph-arithmetic-framework",
+      "title": "Generalized Functional Graph Convergence: Graph Reductions and Arithmetic Itinerary Rigidity",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-functional-graph-arithmetic-framework",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-functional-graph-arithmetic-framework",
+      "archivedPath": "papers/gfgcf-functional-graph-arithmetic-framework/manuscript.md",
+      "sourceBlob": "f8a9bf2c16984a8e0b6999e435060cbe5553c581",
+      "metadataBlob": "c3f199eb0536df2f0bac57d656dc1af3a3a7b39c",
+      "repositoryLinks": [
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/gfgcf-functional-graph-arithmetic-framework/paper.pdf"
+        },
+        {
+          "label": "Pinned complete reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+        },
+        {
+          "label": "Research draft PR and verification provenance",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-joint-congruence-nonmatching-packing",
+      "title": "Joint Congruence Certificates, Nonmatching Packing and One-Sided Cycle Confinement",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-joint-congruence-nonmatching-packing",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-joint-congruence-nonmatching-packing",
+      "archivedPath": "papers/gfgcf-joint-congruence-nonmatching-packing/manuscript.md",
+      "sourceBlob": "e89caceadaf417d602f88446712aa02f7691d445",
+      "metadataBlob": "7dc4ca01c62b682658a969da9062563a7005b7c4",
+      "repositoryLinks": [
+        {
+          "label": "Pinned reproducibility packet",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/e9f6992052fc3cefb5f1babf14bf15f33940805d/research/gfgcf-s7lma-20261225"
+        },
+        {
+          "label": "Source PR #44",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/44"
+        },
+        {
+          "label": "Successful Lean CI and regression tests",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51827148746"
+        },
+        {
+          "label": "Actual axiom audit",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/blob/9398d30db10d1e53e2aea5dc1ea5ddc19eba1372/research/gfgcf-s7lma-20261225/Lean_Verification.md"
+        },
+        {
+          "label": "CCChallenge bibliography entry",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-25d"
+        },
+        {
+          "label": "Published Zenodo edition (CC BY 4.0)",
+          "href": "https://doi.org/10.5281/zenodo.25637870"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-joint-horizon-pressure-height",
+      "title": "Joint-Horizon Collision Roots, Logarithmic Orbit Quotas and Four-Expansion Cycle Exclusion",
+      "license": "not specified in source metadata",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-joint-horizon-pressure-height",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-joint-horizon-pressure-height",
+      "archivedPath": "papers/gfgcf-joint-horizon-pressure-height/manuscript.md",
+      "sourceBlob": "2e4ecd63bcf0f291b621579cf629ed354a2eda24",
+      "metadataBlob": "9bfbd734f07d4cc4383c47f1561c65d63a222ed0",
+      "repositoryLinks": [
+        {
+          "label": "Source PR #46",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/46"
+        },
+        {
+          "label": "Exact evidence and Lean source",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/42e0a104ae25252c9380b251cf8737ff9800435b/research/gfgcf-s7lmahi-20261225"
+        },
+        {
+          "label": "Successful Lean CI and exact replay",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51844011946"
+        },
+        {
+          "label": "Prior A-H paper DOI",
+          "href": "https://doi.org/10.5281/zenodo.25638564"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-lift-staircase-symbolic-entropy",
+      "title": "Arithmetic Lifting, Symbolic Entropy, and the Positive-Seed Obstruction in Collatz-Type Dynamics",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-lift-staircase-symbolic-entropy",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-lift-staircase-symbolic-entropy",
+      "archivedPath": "papers/gfgcf-lift-staircase-symbolic-entropy/manuscript.md",
+      "sourceBlob": "be0cd1ac2c6ee3e7bab1b428dbd36ac5cdf3de66",
+      "metadataBlob": "756bd3476a77da4d8491ac41393719ff9d16278a",
+      "repositoryLinks": [
+        {
+          "label": "Pinned reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/0cacb5e9dbaba8bb0f0855c581837f80c4119e13/research/gfgcf/2026-12-25/r7-s7-lift-staircase"
+        },
+        {
+          "label": "Prior R7-S working preprint",
+          "href": "https://sci-layer.vercel.app/articles/gfgcf-arithmetic-separation-symbolic-complexity"
+        },
+        {
+          "label": "Formal conjectures personal fork draft",
+          "href": "https://github.com/ilakkmanoharan/formal-conjectures/pull/2"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-mixed-radix-pointwise-obstructions",
+      "title": "Mixed-Radix Lifting and Pointwise Obstruction Certificates for Collatz-Type Dynamics",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-mixed-radix-pointwise-obstructions",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-mixed-radix-pointwise-obstructions",
+      "archivedPath": "papers/gfgcf-mixed-radix-pointwise-obstructions/manuscript.md",
+      "sourceBlob": "4fc05396143da0faa840ecacc82affed8e4e8877",
+      "metadataBlob": "fadd634c486d1705f95e4799e2d9c2d384e121ae",
+      "repositoryLinks": [
+        {
+          "label": "Pinned reproducibility packet",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/45e45d59d4a7cbf4c53bc3d6ed4d98b00bbd84cb/research/gfgcf/2026-12-25/r7-s7l-mixed-radix"
+        },
+        {
+          "label": "Source PR #42",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/42"
+        },
+        {
+          "label": "Verified CI",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51794738815"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-multiscale-overlap-adaptive-pressure",
+      "title": "Arithmetic-Compatible Multiscale Overlap: Centered Cylinders and Adaptive Pressure–Modulus Stopping",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-multiscale-overlap-adaptive-pressure",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-multiscale-overlap-adaptive-pressure",
+      "archivedPath": "papers/gfgcf-multiscale-overlap-adaptive-pressure/manuscript.md",
+      "sourceBlob": "c94bbcf7134a85a84f15d9a986c734e10c9cef25",
+      "metadataBlob": "c8e6a4067352fdd910509773ccbfb5a4ce707d0b",
+      "repositoryLinks": [
+        {
+          "label": "Canonical research PR",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+        },
+        {
+          "label": "Pinned reproducibility code",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/c4f2f91220507c10e825c6a469ed7020cc965bb0"
+        },
+        {
+          "label": "Previous R7 preprint",
+          "href": "https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-pointwise-cycle-exclusions",
+      "title": "Pointwise Pressure Bounds and Exact Competing-Cycle Exclusions in Residue-Affine Maps",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-pointwise-cycle-exclusions",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-pointwise-cycle-exclusions",
+      "archivedPath": "papers/gfgcf-pointwise-cycle-exclusions/manuscript.md",
+      "sourceBlob": "37191be9bc40650c36474a75fb9821bd05977c71",
+      "metadataBlob": "859cb2d1230962b1ea6f8a5760fce53950be934a",
+      "repositoryLinks": [
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/gfgcf-pointwise-cycle-exclusions/paper.pdf"
+        },
+        {
+          "label": "Pinned complete reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e5d6a29e0636e717550bd8b9ee49fd2f997c012c/research/gfgcf/2026-12-25"
+        },
+        {
+          "label": "Research draft PR and verification provenance",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-prime-adic-height-records",
+      "title": "Prime-Adic Height Separation, Tilted Future Records, and Six-Expansion Cycle Exclusion",
+      "license": "not specified in source metadata",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-prime-adic-height-records",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-prime-adic-height-records",
+      "archivedPath": "papers/gfgcf-prime-adic-height-records/manuscript.md",
+      "sourceBlob": "46371bb425b0d9db5c9dde070ad47de3340751ef",
+      "metadataBlob": "4dc483c965b648ed947f556005f45a3360e895f7",
+      "repositoryLinks": [
+        {
+          "label": "Source draft PR #47",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/47"
+        },
+        {
+          "label": "Exact evidence and supporting Lean source",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/f35d5fd89879ed4e7e1315a32684426d6f913193/research/gfgcf-s7lmahij-20261225"
+        },
+        {
+          "label": "Dedicated CI run",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51846734565"
+        },
+        {
+          "label": "Prior H-I paper",
+          "href": "https://sci-layer.vercel.app/articles/gfgcf-joint-horizon-pressure-height"
+        },
+        {
+          "label": "CCChallenge bibliography entry",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-25i"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-record-excursion-height-lattice-strip",
+      "title": "Arithmetic Record Excursions and Exact Near-Neutral Cycle Lattice Strips",
+      "license": "CC BY 4.0",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-record-excursion-height-lattice-strip",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-record-excursion-height-lattice-strip",
+      "archivedPath": "papers/gfgcf-record-excursion-height-lattice-strip/manuscript.md",
+      "sourceBlob": "87a0bd580e12fb0423a61de865a3ef5455f31f52",
+      "metadataBlob": "d295ba05cfc4f5b51d0b8d8bf6f3ffc8008100f6",
+      "repositoryLinks": [
+        {
+          "label": "Research PR",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+        },
+        {
+          "label": "Pinned R-F/G source",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/a58fa5310c6615306cce9f4f2171037f1f589559"
+        },
+        {
+          "label": "Verified canonical CI (85 tests; 8 Lean helpers; 10B replay)",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51832738399"
+        },
+        {
+          "label": "Zenodo CC BY 4.0 preprint",
+          "href": "https://doi.org/10.5281/zenodo.25638745"
+        },
+        {
+          "label": "CCChallenge bibliographic record; partial formalization only",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-25g"
+        },
+        {
+          "label": "Prior R-A through R-E preprint",
+          "href": "https://doi.org/10.5281/zenodo.25637969"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-supercritical-pressure-repetition-and-sparsity",
+      "title": "Arithmetic-Compatible Supercritical Pressure in Residue-Affine Dynamics: Repeating Cylinders, Template Defects, and Orbit Compression",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-supercritical-pressure-repetition-and-sparsity",
+      "archivedPath": "papers/gfgcf-supercritical-pressure-repetition-and-sparsity/manuscript.md",
+      "sourceBlob": "d84416a5d831b3c9f718afe5dd72ab177d1ca10c",
+      "metadataBlob": "37c6d2bc9ab3fd1ddaa6f5c5119b7e76e6aebb9a",
+      "repositoryLinks": [
+        {
+          "label": "Pinned public reproducibility archive",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/e08a02ed821dd0e50ecb2c19152dec6db1b3b2a4/research/gfgcf/2026-12-25"
+        },
+        {
+          "label": "Draft research PR",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11"
+        },
+        {
+          "label": "Prior critical-pressure preprint",
+          "href": "https://sci-layer.vercel.app/articles/gfgcf-critical-pressure-and-orbit-sparsity"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-synchronized-image-capacity",
+      "title": "Synchronized Image Capacity, Weighted Arithmetic Packing and Single-Expansion Cycle Exclusion",
+      "license": "CC BY 4.0",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-synchronized-image-capacity",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-synchronized-image-capacity",
+      "archivedPath": "papers/gfgcf-synchronized-image-capacity/manuscript.md",
+      "sourceBlob": "4bd102f82fcf07a5c864c7a775a455e9be865e52",
+      "metadataBlob": "6d6517bc8b861fd10ba7dcdee961d6d32790c732",
+      "repositoryLinks": [
+        {
+          "label": "Pinned reproducibility packet",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/650a51b1df001ddd46b3f4282eb3e96f115ceb71/research/gfgcf-s7lmah-20261225"
+        },
+        {
+          "label": "Source PR #45",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/45"
+        },
+        {
+          "label": "Successful Lean CI and exact reproduction",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51831730978"
+        },
+        {
+          "label": "Earlier related paper on Zenodo",
+          "href": "https://doi.org/10.5281/zenodo.25637870"
+        },
+        {
+          "label": "Published Zenodo deposit (CC BY 4.0)",
+          "href": "https://doi.org/10.5281/zenodo.25638564"
+        },
+        {
+          "label": "Collatz Conjecture Challenge bibliography",
+          "href": "https://ccchallenge.org/#Manoharan2026-12-25f"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "gfgcf-uniform-cycle-pressure",
+      "title": "Uniform Orbit Compression and Near-Neutral Cycle Pressure",
+      "license": "All rights reserved",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/gfgcf-uniform-cycle-pressure",
+      "archivedPath": "papers/gfgcf-uniform-cycle-pressure/manuscript.md",
+      "sourceBlob": "2a1589ff2e651dd06c250319ed234e17d56e0c9a",
+      "metadataBlob": "c442260460ca037fffc5af7f6962dca051f34553",
+      "repositoryLinks": [
+        {
+          "label": "Research PR",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40"
+        },
+        {
+          "label": "Pinned D5E research code",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/tree/cc4b2b1f6ef97a72a7820754c9bb7c90e4f19284"
+        },
+        {
+          "label": "Prior D5 preprint",
+          "href": "https://doi.org/10.5281/zenodo.25631400"
+        },
+        {
+          "label": "Zenodo preprint DOI (CC BY 4.0)",
+          "href": "https://doi.org/10.5281/zenodo.25637508"
+        },
+        {
+          "label": "Verified Lean and reproducibility CI (70 tests)",
+          "href": "https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51824887212"
+        }
+      ],
+      "category": "gfg",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    },
+    {
+      "slug": "wilson-midpoint-free-energy-obstruction",
+      "title": "Midpoint Free Energy of Global Center Transport on the Wilson Lattice: An Endpoint Obstruction and Localized Conditional Criterion",
+      "license": "CC-BY-4.0",
+      "publicationStatus": "published_preprint",
+      "published": "2026-12-25",
+      "version": 1,
+      "url": "https://sci-layer.vercel.app/articles/wilson-midpoint-free-energy-obstruction",
+      "source": "https://github.com/ilakkmanoharan/SciLayer/tree/6c30a0c72185e124fcfc1903bc4fa95df508c2e0/content/articles/wilson-midpoint-free-energy-obstruction",
+      "archivedPath": "papers/wilson-midpoint-free-energy-obstruction/manuscript.md",
+      "sourceBlob": "3abf88dbf911dd5a764b0bb56fe274c2b81bba61",
+      "metadataBlob": "c05fe308de543a670b356ff906b5931af4806703",
+      "repositoryLinks": [
+        {
+          "label": "Paper PDF",
+          "href": "https://sci-layer.vercel.app/papers/wilson-midpoint-free-energy-obstruction/YM53B7dH2W_Wilson_Midpoint_Free_Energy.pdf"
+        },
+        {
+          "label": "Public research source and exact CI receipt",
+          "href": "https://github.com/ilakkmanoharan/ilak-conjectures/tree/b9641a417885b7d4fbae900c6e66e8e0e7aba7a2/research/yang-mills-wilson-2026-12-24"
+        },
+        {
+          "label": "Supporting Lean and regression evidence",
+          "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/wilson-midpoint-free-energy-obstruction"
+        },
+        {
+          "label": "Zenodo (version 1 DOI)",
+          "href": "https://doi.org/10.5281/zenodo.25638541"
+        }
+      ],
+      "category": "yang-mills",
+      "externalStatus": "Existing source metadata links; no new deposit or upstream merge asserted"
+    }
+  ],
+  "archivePRs": [
+    {
+      "number": 13,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/13",
+      "title": "Organize public research by concept and cross-link PRs with manuscripts",
+      "head": "60119a9384826f2110a116ffb1daaba042af5570",
+      "status": "merged",
+      "updated": "2026-12-25T20:30:31Z"
+    },
+    {
+      "number": 12,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/12",
+      "title": "RS-28 — Inhomogeneous recursive Einstein–matter convergence (research packet)",
+      "head": "6ae6f81c2927850da0b8c265d55861c7a75b13a9",
+      "status": "open",
+      "updated": "2026-12-25T20:30:11Z"
+    },
+    {
+      "number": 11,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11",
+      "title": "GFGCF: complete research snapshot, pointwise pressure and orbit-sparsity reductions",
+      "head": "35bc753cb3adcc39f5ddfd968b0a0e8a4fc477a7",
+      "status": "open",
+      "updated": "2026-12-25T21:00:29Z"
+    },
+    {
+      "number": 10,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/10",
+      "title": "FDA-C2-R Phase VI: arithmetic mismatch, sliding-strip entropy and growth ceilings",
+      "head": "ff8dc5c2747e3f7d45ad39236d07c9a28f915b59",
+      "status": "open",
+      "updated": "2026-12-25T20:30:21Z"
+    },
+    {
+      "number": 9,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/9",
+      "title": "FDA-C2-R Phase V: irregular parity profiles and entropy-gap exclusions",
+      "head": "3619edeb3bd30f910842b9c9b71499147bcbd15d",
+      "status": "open",
+      "updated": "2026-12-25T20:30:28Z"
+    },
+    {
+      "number": 8,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/8",
+      "title": "FDA-C2-R: entropy record-growth bound and smooth logarithmic parity-profile exclusion",
+      "head": "6cb37bda9025ff5cb932d63cac149bded7d32a44",
+      "status": "open",
+      "updated": "2026-12-25T20:30:24Z"
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/7",
+      "title": "Research draft: arithmetic exceptional-set exclusion and coprime-six record-growth criterion",
+      "head": "199285d411e49d91133316e2ff4138c673832c83",
+      "status": "open",
+      "updated": "2026-12-25T20:30:17Z"
+    },
+    {
+      "number": 6,
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/6",
+      "title": "Research draft: Yang–Mills Wilson physical-scale block certificates",
+      "head": "b88f7e530b01d874937e17fe9e2ef0ec318073eb",
+      "status": "open",
+      "updated": "2026-12-25T20:42:50Z"
+    }
+  ],
+  "counts": {
+    "papers": 114,
+    "indexedPRs": 361
+  }
+}

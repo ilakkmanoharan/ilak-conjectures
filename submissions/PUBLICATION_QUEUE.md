@@ -1,6 +1,6 @@
 # Paper and submission pipeline
 
-Snapshot 25 December 2026. This is a curated editorial queue, not a report of new external submissions. Archive: 95 preprints, 353 historical plus 7 recent PR records, 53 distinct manuscript paths on recent research branches (some versions overlap); 52 historical PR records lack a specific paper association. 67 historical entries have at least one explicit stored paper-metadata backlink; the rest must not be treated as established exact paper matches. [All cross-links](../PR_PAPER_INDEX.md) and [recent manuscripts](../RECENT_RESEARCH.md).
+Snapshot 25 December 2026. This is a curated editorial queue, not a report of new external submissions. Archive: 114 preprints, 353 historical plus 8 retrieved public archive PR records, 53 distinct manuscript paths on recent research branches (some versions overlap); 52 historical PR records lack a specific paper association. 67 historical entries have at least one explicit stored paper-metadata backlink; the rest must not be treated as established exact paper matches. [All cross-links](../PR_PAPER_INDEX.md) and [recent manuscripts](../RECENT_RESEARCH.md).
 
 ## Priority manuscript families and gaps
 
@@ -94,3 +94,7 @@ Snapshot 25 December 2026. This is a curated editorial queue, not a report of ne
 - [ ] Correct venue scope/policy; human declaration/endorsement/login if required; link related records and use DOI versioning.
 - [ ] Actual submission receipt and outcome recorded separately: prepared / submitted / listed or published preprint / peer-reviewed acceptance / rejected / blocked.
 - [ ] Cross-link relevant PR descriptions and central provenance index; preserve canonical source and review history.
+
+## December 25 expanded receipt register
+
+19 new preprints have been archived; consult [the exact paper catalogue](../PAPERS.md#december-25-additions-gfgcf-and-yangmills) and [synchronization receipts](../SYNC_RECEIPTS.md) before preparing additional venue submissions. Check prior-version DOI, licensing, relevance, proof scope and duplicate status individually. No new external submission is asserted by this index update.
