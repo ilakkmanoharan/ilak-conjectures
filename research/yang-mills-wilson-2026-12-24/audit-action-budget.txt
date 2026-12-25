@@ -1,0 +1,2 @@
+Exact scalar blob d6f7ff66cf0c93b5ec21ad18b7c997da0c19f589
+Author-side pinned Lean 4.33.1 source-side audit: 7 declarations checked. two_sided_positive and coarse_fine_energy axiom-free; two_sided_budget reports propext; remaining four report only propext, Quot.sound. 76 regression tests and 18-case byte-identical deterministic sweep passed. Private evidence retained by the source repository. This is neither an upstream LeftToSolve proof check nor independent validation of the analytic theory.
