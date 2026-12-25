@@ -1,0 +1,3 @@
+# FDA-C2-R — dyadic orbit compression and smooth parity-profile exclusion
+
+Research draft. [Paper](paper.md) · [Exact finite checks](evidence.json) · [Lean CI](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51702191008). Run the reproduction command in the manuscript. A second full execution produced byte-identical evidence. The exact smooth-profile exclusion is a paper proof; five supporting Lean declarations compile; the universal exceptional positive-integer exclusion remains open. No new blanket license is applied.
