@@ -4,6 +4,14 @@
 
 A public research record for conjectures, exact reductions, conditional hypotheses, axioms/assumption registers, formal lemmas, finite experiments, and publication and PR provenance. It is not a declaration that any major open conjecture has been solved.
 
+## Start by concept
+
+- [Concept-based research map](CONCEPTS.md) — all 95 preprints classified into 13 research concepts.
+- [PR → paper provenance index](PR_PAPER_INDEX.md) — 353 historical records + seven currently retrieved archive PRs; exact metadata backlinks, related reading and explicit gaps.
+- [Recent research manuscripts](RECENT_RESEARCH.md) — immutable source and PDF links for PRs #6–12, including GFGCF, FDA, Wilson Yang–Mills, and RS-28–35.
+- [Publication and venue pipeline](submissions/PUBLICATION_QUEUE.md) — candidate manuscripts, paper-match gaps, venue requirements and review gates.
+- [Public announcement](ANNOUNCEMENT.md).
+
 ## Explore
 
 - [95 published preprints](PAPERS.md) — 94 historical original texts and metadata, plus the new Phase 2 manuscript, existing licenses and canonical sources.
