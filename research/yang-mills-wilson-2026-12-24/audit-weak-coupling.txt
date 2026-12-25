@@ -1,0 +1,5 @@
+Author-side pinned Lean 4.33.1 audit of exact blob 504ca7fe61b71ff34f735fc57a39d333372e61cc
+chart_screen_strict, quadratic_pivot, combined_slack: propext, Quot.sound
+mixture_weighted_max: no axioms
+48 rational tests passed; 18-case deterministic sweep matched.
+Scope: scalar arithmetic and finite tests, not measure theory, Wilson continuum estimates or independent review.

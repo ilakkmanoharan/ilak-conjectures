@@ -1,0 +1,5 @@
+Author-side pinned Lean 4.33.1 audit of exact blob 570d3c5a9f402dff48f162412848990f2b84f036
+relative_posterior_slack, posterior_variance_factor, defect_strict, collar_obstruction_budget: propext, Quot.sound
+orthogonal_defect_budget: propext
+65 rational regressions passed; 18-case deterministic sweep matched.
+Only arithmetic and finite tests certified; analytical and continuum arguments unverified by Lean, no independent or upstream certification.

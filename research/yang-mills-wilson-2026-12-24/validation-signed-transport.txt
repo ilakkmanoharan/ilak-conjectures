@@ -1,0 +1,15 @@
+test_affinity_overlap_exact (test_signed_transport.SignedTransportTests.test_affinity_overlap_exact) ... ok
+test_central_signed_temporal_exact (test_signed_transport.SignedTransportTests.test_central_signed_temporal_exact) ... ok
+test_cube_positive_and_walsh_spectrum_exact (test_signed_transport.SignedTransportTests.test_cube_positive_and_walsh_spectrum_exact) ... ok
+test_direct_average_loss_exact (test_signed_transport.SignedTransportTests.test_direct_average_loss_exact) ... ok
+test_flat_su2_special_case_exact (test_signed_transport.SignedTransportTests.test_flat_su2_special_case_exact) ... ok
+test_flat_telescope_budget_exact (test_signed_transport.SignedTransportTests.test_flat_telescope_budget_exact) ... ok
+test_midpoint_green_identity_numerical (test_signed_transport.SignedTransportTests.test_midpoint_green_identity_numerical) ... ok
+test_nonlocal_capacity_and_congestion_lower_exact (test_signed_transport.SignedTransportTests.test_nonlocal_capacity_and_congestion_lower_exact) ... ok
+test_normalization_not_overlap (test_signed_transport.SignedTransportTests.test_normalization_not_overlap) ... ok
+test_triangle_primal_dual_exact (test_signed_transport.SignedTransportTests.test_triangle_primal_dual_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.259s
+
+OK

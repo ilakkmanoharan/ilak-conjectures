@@ -1,0 +1,13 @@
+test_diagonal_only_is_not_enough (test_collar_removal.CollarRemoval.test_diagonal_only_is_not_enough) ... ok
+test_exact_label_heatbath_comparison (test_collar_removal.CollarRemoval.test_exact_label_heatbath_comparison) ... ok
+test_noncommuting_defect_bridge (test_collar_removal.CollarRemoval.test_noncommuting_defect_bridge) ... ok
+test_plaquette_local_action_36_cases (test_collar_removal.CollarRemoval.test_plaquette_local_action_36_cases) ... ok
+test_prediction_vs_elapsed_contraction (test_collar_removal.CollarRemoval.test_prediction_vs_elapsed_contraction) ... ok
+test_relative_posterior_variance_gate (test_collar_removal.CollarRemoval.test_relative_posterior_variance_gate) ... ok
+test_small_bad_probability_is_not_posterior (test_collar_removal.CollarRemoval.test_small_bad_probability_is_not_posterior) ... ok
+test_variance_projection_gate_arithmetic (test_collar_removal.CollarRemoval.test_variance_projection_gate_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.059s
+
+OK

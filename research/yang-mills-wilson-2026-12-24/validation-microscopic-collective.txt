@@ -1,0 +1,18 @@
+test_diamagnetic_amplitude (test_microscopic_collective.MicroscopicCollective.test_diamagnetic_amplitude) ... ok
+test_frustrated_deterministic_triangle_and_congestion (test_microscopic_collective.MicroscopicCollective.test_frustrated_deterministic_triangle_and_congestion) ... ok
+test_markovization_path_comparison (test_microscopic_collective.MicroscopicCollective.test_markovization_path_comparison) ... ok
+test_physical_to_microscopic_bernoulli (test_microscopic_collective.MicroscopicCollective.test_physical_to_microscopic_bernoulli) ... ok
+test_positive_mass_anchor (test_microscopic_collective.MicroscopicCollective.test_positive_mass_anchor) ... ok
+test_relative_boundary_linear_scale (test_microscopic_collective.MicroscopicCollective.test_relative_boundary_linear_scale) ... ok
+test_spatial_intermediate_twist_not_invariant (test_microscopic_collective.MicroscopicCollective.test_spatial_intermediate_twist_not_invariant) ... ok
+test_symmetrized_spatial_commutator_identity (test_microscopic_collective.MicroscopicCollective.test_symmetrized_spatial_commutator_identity) ... ok
+test_temporal_symmetrized_cost_su2 (test_microscopic_collective.MicroscopicCollective.test_temporal_symmetrized_cost_su2) ... ok
+test_two_linear_gaps_not_enough (test_microscopic_collective.MicroscopicCollective.test_two_linear_gaps_not_enough) ... ok
+test_weighted_twist_pushforward_overlap (test_microscopic_collective.MicroscopicCollective.test_weighted_twist_pushforward_overlap) ... ok
+test_z2_orientation_overlap_exact (test_microscopic_collective.MicroscopicCollective.test_z2_orientation_overlap_exact) ... ok
+test_z4_complex_orientation_overlap (test_microscopic_collective.MicroscopicCollective.test_z4_complex_orientation_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.089s
+
+OK

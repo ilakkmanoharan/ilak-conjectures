@@ -1,0 +1,2 @@
+Exact Lean blob b99b3fcc99a3cf0147a8832ee6f6e1578efd0c7b
+Author-side pinned Lean 4.33.1: eight scalar and finite-list declarations checked. boundary_budget and positive_overlap_loss axiom-free; path_edge_budget reports propext; other five only propext and Quot.sound. 89 tests and byte-identical 18-case sweep passed. Initial genuine core tactic error corrected and exact source rechecked. Private source-side evidence retained by author. Not an upstream LeftToSolve check or independent review of analytic Wilson arguments.

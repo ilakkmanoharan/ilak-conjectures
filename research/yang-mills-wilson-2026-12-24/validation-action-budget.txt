@@ -1,0 +1,16 @@
+test_actual_su2_temporal_action_variation (test_action_budget.ActionBudget.test_actual_su2_temporal_action_variation) ... ok
+test_boundary_buffer_ratio (test_action_budget.ActionBudget.test_boundary_buffer_ratio) ... ok
+test_center_character_row_test (test_action_budget.ActionBudget.test_center_character_row_test) ... ok
+test_gram_shift_and_infinite_energy_diagnostic (test_action_budget.ActionBudget.test_gram_shift_and_infinite_energy_diagnostic) ... ok
+test_kernel_tilt_normalization (test_action_budget.ActionBudget.test_kernel_tilt_normalization) ... ok
+test_microscopic_scaling (test_action_budget.ActionBudget.test_microscopic_scaling) ... ok
+test_phase_variance_diagnostic (test_action_budget.ActionBudget.test_phase_variance_diagnostic) ... ok
+test_posterior_retention_and_energy (test_action_budget.ActionBudget.test_posterior_retention_and_energy) ... ok
+test_refinement_does_not_resolve_slow_collective_modes (test_action_budget.ActionBudget.test_refinement_does_not_resolve_slow_collective_modes) ... ok
+test_row_comparison_survives_composition (test_action_budget.ActionBudget.test_row_comparison_survives_composition) ... ok
+test_two_sided_kernel_minorization (test_action_budget.ActionBudget.test_two_sided_kernel_minorization) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.058s
+
+OK

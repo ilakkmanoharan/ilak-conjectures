@@ -1,0 +1,4 @@
+Author-side pinned Lean 4.33.1 audit of exact blob 491cfba67c1d4afd47d017226302928a9ce3abf1
+extend_collar, collar_defect_identity, collar_strict_contraction, collar_defect_monotone: propext, Quot.sound
+57 rational tests passed; 18-case deterministic sweep matched.
+Scope: scalar arithmetic and finite tests. Analytical arguments are not kernel-certified or independently reviewed.

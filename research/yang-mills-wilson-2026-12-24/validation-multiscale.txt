@@ -1,0 +1,13 @@
+test_decimation_tv_18_cases (test_multiscale.Multiscale.test_decimation_tv_18_cases) ... ok
+test_geometric_budget (test_multiscale.Multiscale.test_geometric_budget) ... ok
+test_history_accumulation_obstruction (test_multiscale.Multiscale.test_history_accumulation_obstruction) ... ok
+test_history_screening_24_cases (test_multiscale.Multiscale.test_history_screening_24_cases) ... ok
+test_nontrivial_exact_covariance_guard (test_multiscale.Multiscale.test_nontrivial_exact_covariance_guard) ... ok
+test_projection_angles_12_cases (test_multiscale.Multiscale.test_projection_angles_12_cases) ... ok
+test_recursive_budget (test_multiscale.Multiscale.test_recursive_budget) ... ok
+test_slab_endpoint_24_cases (test_multiscale.Multiscale.test_slab_endpoint_24_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.398s
+
+OK
