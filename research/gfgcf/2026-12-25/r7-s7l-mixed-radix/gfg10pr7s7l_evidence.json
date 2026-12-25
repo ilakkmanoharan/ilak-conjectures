@@ -1,0 +1,986 @@
+{
+  "scope": "60 reconstructed maps plus shortcut",
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "modulus": 2,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 82,
+      "radix_one": 44,
+      "nonzero_digits": 18,
+      "target_period": 3
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "modulus": 3,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 28,
+      "target_period": 7
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "modulus": 3,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 28,
+      "target_period": 3
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "modulus": 4,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 19,
+      "target_period": 3
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "modulus": 4,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 19,
+      "target_period": 9
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "modulus": 5,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 13
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "modulus": 7,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 7,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 32,
+      "target_period": 5
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "modulus": 8,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 17,
+      "target_period": 5
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "modulus": 9,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 10
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "modulus": 6,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 113,
+      "radix_one": 13,
+      "nonzero_digits": 35,
+      "target_period": 5
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "modulus": 7,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 7,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 32,
+      "target_period": 7
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "modulus": 20,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 23,
+      "target_period": 6
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "modulus": 3,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 97,
+      "radix_one": 29,
+      "nonzero_digits": 27,
+      "target_period": 4
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "modulus": 4,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 2,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 85,
+      "radix_one": 41,
+      "nonzero_digits": 19,
+      "target_period": 3
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "modulus": 5,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 3
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "modulus": 6,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 109,
+      "radix_one": 17,
+      "nonzero_digits": 31,
+      "target_period": 11
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "modulus": 8,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 2,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 114,
+      "radix_one": 12,
+      "nonzero_digits": 14,
+      "target_period": 8
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "modulus": 10,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 120,
+      "radix_one": 6,
+      "nonzero_digits": 24,
+      "target_period": 3
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "modulus": 12,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 112,
+      "radix_one": 14,
+      "nonzero_digits": 26,
+      "target_period": 8
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "modulus": 20,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 125,
+      "radix_one": 1,
+      "nonzero_digits": 24,
+      "target_period": 5
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "modulus": 11,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 11,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 116,
+      "radix_one": 10,
+      "nonzero_digits": 23,
+      "target_period": 5
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "modulus": 13,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 13,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 24,
+      "target_period": 10
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "modulus": 15,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 2,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 5
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "modulus": 16,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 2,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 124,
+      "radix_one": 2,
+      "nonzero_digits": 15,
+      "target_period": 3
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "modulus": 5,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 6
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "modulus": 9,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 7
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "modulus": 3,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 28,
+      "target_period": 3
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "modulus": 17,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 17,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 23,
+      "target_period": 9
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "modulus": 19,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 19,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 24,
+      "target_period": 12
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "modulus": 23,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 23,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 23,
+      "target_period": 9
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "modulus": 8,
+      "unit": false,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 2,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 82,
+      "radix_one": 44,
+      "nonzero_digits": 16,
+      "target_period": 3
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "modulus": 9,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 6
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "modulus": 3,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 28,
+      "target_period": 2
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "modulus": 4,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 19,
+      "target_period": 4
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "modulus": 9,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 2
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "modulus": 27,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 21,
+      "target_period": 3
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "modulus": 81,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 4
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 18,
+      "target_period": 6
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "modulus": 243,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 5
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 14,
+      "target_period": 15
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "modulus": 729,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 6
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 13,
+      "target_period": 42
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "modulus": 2187,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 7
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 12,
+      "target_period": 123
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "modulus": 6561,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 8
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 11,
+      "target_period": 366
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "modulus": 19683,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 9
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 11,
+      "target_period": 1095
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "modulus": 59049,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 10
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 10,
+      "target_period": 3282
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "modulus": 4,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 19,
+      "target_period": 3
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "modulus": 8,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 17,
+      "target_period": 3
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "modulus": 16,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 4
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 15,
+      "target_period": 3
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "modulus": 32,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 5
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 12,
+      "target_period": 3
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "modulus": 64,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 6
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 12,
+      "target_period": 3
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "modulus": 128,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 7
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 10,
+      "target_period": 3
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "modulus": 256,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 8
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 10,
+      "target_period": 3
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "modulus": 512,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 9
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 10,
+      "target_period": 3
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "modulus": 1024,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 10
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 9,
+      "target_period": 3
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "modulus": 6,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 35,
+      "target_period": 3
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "modulus": 9,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 3,
+        "block": 1,
+        "deficit": 2
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 3
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "modulus": 13,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 13,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 24,
+      "target_period": 2
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "modulus": 16,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 4
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 15,
+      "target_period": 4
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "modulus": 5,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 5,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 27,
+      "target_period": 3
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "modulus": 7,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 7,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 32,
+      "target_period": 4
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "modulus": 8,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 3
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 17,
+      "target_period": 2
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "modulus": 16,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 4
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 15,
+      "target_period": 3
+    },
+    {
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "modulus": 2,
+      "unit": true,
+      "two_step_radix_certificate": {
+        "prime": 2,
+        "block": 1,
+        "deficit": 1
+      },
+      "prefix_checks": 133,
+      "nontrivial_radix": 126,
+      "radix_one": 0,
+      "nonzero_digits": 21,
+      "target_period": 2
+    }
+  ],
+  "prefix_checks": 8113,
+  "nonunit_catalogue_count": 14,
+  "radix_one_steps": 233,
+  "max_certificate_block": 2,
+  "target_cycle_templates": 61
+}
