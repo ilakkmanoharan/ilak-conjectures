@@ -1,0 +1,14 @@
+test_center_twist_actual_SU2_plaquettes (test_label_rg.LabelRG.test_center_twist_actual_SU2_plaquettes) ... ok
+test_collar_defect_budget_and_countermodel (test_label_rg.LabelRG.test_collar_defect_budget_and_countermodel) ... ok
+test_finite_covariance_resolvent (test_label_rg.LabelRG.test_finite_covariance_resolvent) ... ok
+test_hidden_boundary_schur_envelope (test_label_rg.LabelRG.test_hidden_boundary_schur_envelope) ... ok
+test_integrated_wilson_cross_ratios_18_cases (test_label_rg.LabelRG.test_integrated_wilson_cross_ratios_18_cases) ... ok
+test_large_endpoint_chart_jumps (test_label_rg.LabelRG.test_large_endpoint_chart_jumps) ... ok
+test_resolvent_path_envelope (test_label_rg.LabelRG.test_resolvent_path_envelope) ... ok
+test_sector_minorization (test_label_rg.LabelRG.test_sector_minorization) ... ok
+test_uniform_collar_budget (test_label_rg.LabelRG.test_uniform_collar_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.196s
+
+OK
