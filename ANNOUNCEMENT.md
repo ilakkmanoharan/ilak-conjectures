@@ -33,3 +33,14 @@ As of the 24–25 December 2026 archive snapshots, it brings together **114 arch
 My aim is to make ambitious research modular, reproducible, and accessible to other researchers. A verified finite identity or Lean-checked supporting lemma is valuable, even when a universal theorem remains open. I welcome careful mathematical review, counterexamples, corrections, reproducibility checks, and collaborations. I use AI assistance for research and implementation; the archive preserves explicit scope and assumptions rather than treating generated proofs as automatically established mathematics.
 
 I will continue consolidating standalone manuscripts, linking every PR to its research evidence, and submitting relevant, distinct, review-ready work to eligible venues while maintaining a public record of what is actually submitted, verified, or still open.
+
+## External publication and formal-contribution links
+
+- [alphaXiv — Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures](https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures) · [alphaXiv — Formal Certificate Architecture](https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent) · [alphaXiv publication links in the venue register](VENUES.md#alphaxiv).
+- [Collatz Conjecture Challenge — Manoharan2026u](https://ccchallenge.org/#Manoharan2026u) (being formalised) · [Collatz research record](https://ccchallenge.org/#Manoharan2026v) (ready to be audited).
+- [Google DeepMind Formal Conjectures — all contributions](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+author%3Ailakkmanoharan) · [merged BSD Mordell–Weil instance PR #10342](https://github.com/google-deepmind/formal-conjectures/pull/10342).
+- [Google DeepMind Formal Papers 2026 — all contributions](https://github.com/google-deepmind/formal-papers-2026/pulls?q=is%3Apr+author%3Ailakkmanoharan) · [Residual compression / SAT PR #53](https://github.com/google-deepmind/formal-papers-2026/pull/53) · [Finite parity words / Collatz PR #57](https://github.com/google-deepmind/formal-papers-2026/pull/57) (open for review as checked December 25).
+- [Mathlib contributions](https://github.com/leanprover-community/mathlib4/pulls?q=is%3Apr+author%3Ailakkmanoharan) · [CSLib Frontier contributions](https://github.com/cslib-community/cslib-frontier/pulls?q=is%3Apr+author%3Ailakkmanoharan) · [Zenodo DOI register](VENUES.md#zenodo--doi).
+- [Cross-venue synchronization receipts](SYNC_RECEIPTS.md).
+
+Venue links distinguish published preprints, bibliography, open PRs and merged contributions. A listed PR or preprint does not establish peer review or resolution of a conjecture.
