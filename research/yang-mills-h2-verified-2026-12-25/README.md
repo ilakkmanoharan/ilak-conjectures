@@ -75,3 +75,10 @@ Acknowledgements: source files retain their original attribution, including Will
 ## Additional public audited supporting certificates
 
 [Six exact historical supporting Lean files and their verification provenance](certificates/README.md). These are conditional or abstract results, not new official H2 submissions. Older lower-gap snapshot distinguished from the subsequent research draft.
+
+## External publication receipts (2026-12-25)
+
+- [Zenodo preprint DOI 10.5281/zenodo.25641912](https://doi.org/10.5281/zenodo.25641912), [public record](https://zenodo.org/records/25641912), public open-access PDF under CC BY 4.0. No new blanket license was applied to separately archived Lean sources.
+- [SciLayer manuscript submission receipt](https://sci-layer.vercel.app/submissions?submitted=two-kernel-checked-finite-measure-implications-in-a-yang-mills-reduction-chain-my3j5q1j): upload success, available to reviewers; publication/peer-review acceptance not yet established.
+- alphaXiv: AI Track required for this AI-written research note; publication not completed because the site opened a different existing draft and its standard Publish route errored. Do not overwrite that draft or claim alphaXiv publication.
+- LeftToSolve: both parent author reductions are merged; exact H2 proof files already publicly archived. Avoid duplicate/overlapping upstream PRs. Mathlib, CSLib, Formal Conjectures and other registries require scope-specific clean ports or eligible registered statements and separate checks before any submission. No new acceptance is asserted.
