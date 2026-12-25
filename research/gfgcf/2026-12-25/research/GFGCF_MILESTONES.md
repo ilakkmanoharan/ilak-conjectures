@@ -48,3 +48,16 @@ Status: ordinary proofs, exact finite certificate verification, finite observati
 The R7 results are partial; see GFG10PR7.md and CI receipts.
 
 - [x] R7 supporting seven Lean declarations: proof job 159965262005 in CI run 51745243082 passed at fc3bf57ee5f2448c0ec13a49c5fc0ecd8ee70518; standard axioms only. Initial run failed at cap-sum proof and was corrected.
+
+
+## GFG-10P-R7-D5E-R — 25 December 2026
+
+- [x] Arithmetic window order and endpoint correction; conditional polynomial cycle-minimum bound.
+- [x] Pointwise record-gap packing inequality; restricted exclusion for gaps o(B^s).
+- [x] Exact 10-billion Collatz coefficient-to-descent transfer; periods 1–301,993 excluded under the replayed cutoff.
+- [x] Exact two-slope map period sieve: 2,992,588 of 3,000,000 combinations excluded.
+- [x] Five supporting Lean declarations checked in canonical CI: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51828036652 .
+- [ ] Unrestricted near-neutrality and large-gap exclusion remain open.
+- [ ] Full analytical Lean formalization and universal competing cycles remain open.
+
+Source: https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/40 ; mirror: `research/gfg-r7d-20261225/research/GFG10PR7D5ER.md`.
