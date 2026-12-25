@@ -1,0 +1,168 @@
+name: Sync private append-only backup
+
+on:
+  push:
+    branches: ['**']
+    tags: ['**']
+  workflow_dispatch:
+  schedule:
+    # Recover current refs after events GitHub does not trigger, including GITHUB_TOKEN pushes.
+    - cron: '37 */6 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    if: github.repository == 'ilakkmanoharan/ilak-conjectures'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SOURCE_URL: https://github.com/ilakkmanoharan/ilak-conjectures.git
+      BACKUP_URL: https://github.com/ilakkmanoharan/Ilak-conjectures-backup.git
+      BACKUP_TOKEN: ${{ secrets.ILAK_CONJECTURES_BACKUP_TOKEN }}
+      EVENT_NAME: ${{ github.event_name }}
+      EVENT_REF: ${{ github.ref }}
+      EVENT_BEFORE: ${{ github.event.before }}
+      EVENT_AFTER: ${{ github.event.after }}
+    steps:
+      - name: Archive exact refs without deletion or force-push
+        shell: bash
+        run: |
+          : "${BACKUP_TOKEN:?The repository-scoped backup credential is required}"
+          #!/usr/bin/env bash
+          # Add immutable snapshots and advance only fast-forward mirror branches.
+          # This script never sends a deletion refspec, --force, --mirror, or --prune.
+          set -euo pipefail
+          : "${SOURCE_URL:?missing source URL}"
+          : "${BACKUP_URL:?missing backup URL}"
+          export GIT_TERMINAL_PROMPT=0
+          work=$(mktemp -d "${RUNNER_TEMP:-/tmp}/ilak-backup.XXXXXX")
+          trap 'rm -rf "$work"' EXIT
+          git init --quiet --bare "$work/repo.git"
+          cd "$work/repo.git"
+
+          # Optional scoped HTTPS header; never put credentials in a URL or in logs.
+          if [[ -n ${BACKUP_TOKEN:-} ]]; then
+            basic=$(printf 'x-access-token:%s' "$BACKUP_TOKEN" | base64 -w0)
+            if [[ ${GITHUB_ACTIONS:-} == true ]]; then
+              printf '::add-mask::%s\n' "$basic"
+            fi
+            unset BACKUP_TOKEN
+            backup_git() {
+              GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.$BACKUP_URL.extraheader" \
+                GIT_CONFIG_VALUE_0="Authorization: Basic $basic" git "$@"
+            }
+          else
+            # Used by the local Git integration tests.
+            backup_git() { git "$@"; }
+          fi
+
+          git fetch --quiet --no-tags "$SOURCE_URL" \
+            '+refs/heads/*:refs/source/heads/*' '+refs/tags/*:refs/source/tags/*'
+          # Local fetch refspecs may update scratch refs; no remote refs are deleted.
+          backup_git fetch --quiet --no-tags "$BACKUP_URL" \
+            '+refs/heads/*:refs/backup/heads/*' '+refs/tags/*:refs/backup/tags/*'
+
+          declare -A snapshot=()
+          source_snapshot() {
+            local source_ref=$1 oid=$2 ref_id target
+            [[ "$source_ref" == refs/heads/* || "$source_ref" == refs/tags/* ]] || {
+              printf 'Unsupported source ref: %s\n' "$source_ref" >&2; return 1;
+            }
+            git check-ref-format "$source_ref"
+            [[ "$oid" =~ ^[0-9a-f]{40}$ ]] || { echo "Invalid source object ID" >&2; return 1; }
+            # All-zero SHA is the absent side of a branch/tag creation/deletion.
+            [[ "$oid" == 0000000000000000000000000000000000000000 ]] && return 0
+            if ! git cat-file -e "$oid" 2>/dev/null; then
+              # A push can be overtaken by another push; try its exact event SHA.
+              git fetch --quiet --no-tags "$SOURCE_URL" "$oid" || true
+            fi
+            git cat-file -e "$oid" 2>/dev/null || {
+              printf 'Cannot recover observed event object %s for %s; audit required.\n' "$oid" "$source_ref" >&2
+              return 1
+            }
+            ref_id=$(printf '%s' "$source_ref" | sha256sum | cut -d' ' -f1)
+            target="refs/tags/backup-snapshots/v1/$ref_id/$oid"
+            snapshot["$target"]=$oid
+            printf 'Snapshot %s %s -> %s\n' "$source_ref" "$oid" "$target"
+          }
+
+          # Preserve every branch/tag tip visible at reconciliation.
+          while read -r local_ref oid; do
+            source_snapshot "refs/${local_ref#refs/source/}" "$oid"
+          done < <(git for-each-ref --format='%(refname) %(objectname)' refs/source/heads refs/source/tags)
+
+          # Preserve both sides of this push, even for ref deletion or rapid force-push.
+          # Input arrives as environment variables, never interpolated into shell source.
+          event_failed=0
+          if [[ ${EVENT_NAME:-} == push && -n ${EVENT_REF:-} ]]; then
+            for oid in "${EVENT_BEFORE:-}" "${EVENT_AFTER:-}"; do
+              if [[ -n "$oid" ]]; then
+                source_snapshot "$EVENT_REF" "$oid" || event_failed=1
+              fi
+            done
+          fi
+
+          # Bootstrap the empty destination on main so its default branch is usable.
+          # This creates only one previously absent ref. All later updates are archived first.
+          if ! git for-each-ref --format='%(refname)' refs/backup/heads | grep -q .; then
+            initial_main=$(git rev-parse --verify --quiet refs/source/heads/main || true)
+            if [[ -n "$initial_main" ]]; then
+              backup_git push --porcelain "$BACKUP_URL" "$initial_main:refs/heads/main"
+            fi
+          fi
+
+          # First ensure all immutable snapshots exist. Same-name different object is a hard error.
+          # Each push creates refs only; concurrent duplicate creation is harmless if matching.
+          # We deliberately do not use a GitHub Actions concurrency group (pending runs may be canceled).
+          refspecs=()
+          for dest in "${!snapshot[@]}"; do
+            oid=${snapshot[$dest]}
+            old=$(git rev-parse --verify --quiet "refs/backup/${dest#refs/}" || true)
+            if [[ -n "$old" ]]; then
+              [[ "$oid" == "$old" ]] || { echo "Snapshot conflict: $dest" >&2; exit 1; }
+            else
+              refspecs+=("$oid:$dest")
+            fi
+          done
+          if (( ${#refspecs[@]} )); then
+            # Batch to avoid argument-length limits in repositories with many branches.
+            for ((i=0; i<${#refspecs[@]}; i+=100)); do
+              backup_git push --atomic --porcelain "$BACKUP_URL" "${refspecs[@]:i:100}"
+            done
+          fi
+
+          # Update convenient same-name refs only by creating a new ref or fast-forwarding a branch.
+          # Tags are created once. Divergent/reused refs are retained, with the new source tip in snapshots.
+          # Do not fail the archival operation for a mirror naming or non-fast-forward conflict,
+          # but report it explicitly and verify the immutable snapshots afterward.
+          while read -r local_ref oid; do
+            path=${local_ref#refs/source/}
+            dest="refs/$path"
+            if [[ "$dest" == refs/tags/backup-snapshots/* || "$dest" == refs/tags/backup-snapshots ]]; then
+              echo "Reserved mirror tag name: $dest (captured in snapshots only)"
+              continue
+            fi
+            old=$(git rev-parse --verify --quiet "refs/backup/$path" || true)
+            [[ "$old" == "$oid" ]] && continue
+            if [[ -n "$old" ]]; then
+              if [[ "$dest" == refs/tags/* ]] || ! git merge-base --is-ancestor "$old" "$oid"; then
+                printf 'Preserved existing divergent mirror %s at %s; new tip %s is archived.\n' "$dest" "$old" "$oid"
+                continue
+              fi
+            fi
+            if ! backup_git push --porcelain "$BACKUP_URL" "$oid:$dest"; then
+              # A concurrent job or historical branch-name prefix may conflict; no force/retry overwrite.
+              printf 'Warning: mirror update not applied for %s; immutable snapshot remains.\n' "$dest" >&2
+            fi
+          done < <(git for-each-ref --format='%(refname) %(objectname)' refs/source/heads refs/source/tags)
+
+          backup_git ls-remote --refs "$BACKUP_URL" > "$work/remote-refs"
+          for dest in "${!snapshot[@]}"; do
+            oid=${snapshot[$dest]}
+            awk -v oid="$oid" -v ref="$dest" '$1==oid && $2==ref { found=1 } END { exit !found }' "$work/remote-refs" ||
+              { echo "Unverified snapshot: $dest ($oid)" >&2; exit 1; }
+          done
+          printf 'Verified %s immutable snapshot refs. No backup refs deleted or force-updated.\n' "${#snapshot[@]}"
+          (( event_failed == 0 )) || { echo "Current refs archived, but an exact event object was unavailable." >&2; exit 1; }
