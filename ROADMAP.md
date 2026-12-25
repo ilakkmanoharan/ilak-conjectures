@@ -27,3 +27,14 @@ Workflow: Backlog → In progress → Review → Verified/completed (only the st
 - [ ] Exclude longer non-target cycles and all divergent positive integers; universal entry remains open.
 
 [Research draft and code](research/arithmetic-exceptional-exclusion/README.md).
+
+## Phase IV — FDA-C2-R record-growth exclusion (review)
+
+- [x] Dyadic common-clock compression, entropy/log-log record-growth condition, explicit correction tail estimate (paper proof).
+- [x] Exclude eventual exact smooth logarithmic floor parity profiles using factor complexity (paper proof; not arbitrary bounded perturbations).
+- [x] Replay 524,286 finite seed/length pairs, three symbolic residue-lift examples, and 47 unit-map rational moment transfers to individual orbit count bounds.
+- [x] Five additional arithmetic supporting Lean declarations CI-checked (22 total).
+- [ ] Formalize the finite counting, entropy, reciprocal and factor-complexity proofs in Lean/Mathlib.
+- [ ] Exclude irregular high-complexity positive integer words and longer non-target cycles; develop nonunit compression separately.
+
+[Phase IV research draft](research/record-growth-exclusion/README.md).

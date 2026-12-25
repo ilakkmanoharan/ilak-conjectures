@@ -1,0 +1,1748 @@
+{
+  "dyadic_rows": [
+    {
+      "actual_high_sources": 1,
+      "distinct_high_images": 1,
+      "distinct_images": 2,
+      "entropy_tail_words": 2,
+      "improved_finite_orbit_count_upper": 2,
+      "k": 1,
+      "seeds": 2
+    },
+    {
+      "actual_high_sources": 1,
+      "distinct_high_images": 1,
+      "distinct_images": 3,
+      "entropy_tail_words": 3,
+      "improved_finite_orbit_count_upper": 3,
+      "k": 2,
+      "seeds": 4
+    },
+    {
+      "actual_high_sources": 2,
+      "distinct_high_images": 2,
+      "distinct_images": 5,
+      "entropy_tail_words": 7,
+      "improved_finite_orbit_count_upper": 5,
+      "k": 3,
+      "seeds": 8
+    },
+    {
+      "actual_high_sources": 5,
+      "distinct_high_images": 5,
+      "distinct_images": 9,
+      "entropy_tail_words": 11,
+      "improved_finite_orbit_count_upper": 9,
+      "k": 4,
+      "seeds": 16
+    },
+    {
+      "actual_high_sources": 13,
+      "distinct_high_images": 8,
+      "distinct_images": 15,
+      "entropy_tail_words": 26,
+      "improved_finite_orbit_count_upper": 15,
+      "k": 5,
+      "seeds": 32
+    },
+    {
+      "actual_high_sources": 16,
+      "distinct_high_images": 14,
+      "distinct_images": 27,
+      "entropy_tail_words": 42,
+      "improved_finite_orbit_count_upper": 27,
+      "k": 6,
+      "seeds": 64
+    },
+    {
+      "actual_high_sources": 37,
+      "distinct_high_images": 23,
+      "distinct_images": 47,
+      "entropy_tail_words": 64,
+      "improved_finite_orbit_count_upper": 47,
+      "k": 7,
+      "seeds": 128
+    },
+    {
+      "actual_high_sources": 68,
+      "distinct_high_images": 42,
+      "distinct_images": 87,
+      "entropy_tail_words": 163,
+      "improved_finite_orbit_count_upper": 87,
+      "k": 8,
+      "seeds": 256
+    },
+    {
+      "actual_high_sources": 99,
+      "distinct_high_images": 67,
+      "distinct_images": 159,
+      "entropy_tail_words": 256,
+      "improved_finite_orbit_count_upper": 154,
+      "k": 9,
+      "seeds": 512
+    },
+    {
+      "actual_high_sources": 208,
+      "distinct_high_images": 120,
+      "distinct_images": 294,
+      "entropy_tail_words": 386,
+      "improved_finite_orbit_count_upper": 274,
+      "k": 10,
+      "seeds": 1024
+    },
+    {
+      "actual_high_sources": 385,
+      "distinct_high_images": 232,
+      "distinct_images": 547,
+      "entropy_tail_words": 1024,
+      "improved_finite_orbit_count_upper": 506,
+      "k": 11,
+      "seeds": 2048
+    },
+    {
+      "actual_high_sources": 685,
+      "distinct_high_images": 395,
+      "distinct_images": 1023,
+      "entropy_tail_words": 1586,
+      "improved_finite_orbit_count_upper": 901,
+      "k": 12,
+      "seeds": 4096
+    },
+    {
+      "actual_high_sources": 1390,
+      "distinct_high_images": 806,
+      "distinct_images": 1924,
+      "entropy_tail_words": 4096,
+      "improved_finite_orbit_count_upper": 1707,
+      "k": 13,
+      "seeds": 8192
+    },
+    {
+      "actual_high_sources": 2488,
+      "distinct_high_images": 1436,
+      "distinct_images": 3625,
+      "entropy_tail_words": 6476,
+      "improved_finite_orbit_count_upper": 3143,
+      "k": 14,
+      "seeds": 16384
+    },
+    {
+      "actual_high_sources": 4797,
+      "distinct_high_images": 2700,
+      "distinct_images": 6822,
+      "entropy_tail_words": 9949,
+      "improved_finite_orbit_count_upper": 5843,
+      "k": 15,
+      "seeds": 32768
+    },
+    {
+      "actual_high_sources": 9544,
+      "distinct_high_images": 5206,
+      "distinct_images": 12866,
+      "entropy_tail_words": 26333,
+      "improved_finite_orbit_count_upper": 11049,
+      "k": 16,
+      "seeds": 65536
+    },
+    {
+      "actual_high_sources": 16329,
+      "distinct_high_images": 9116,
+      "distinct_images": 24276,
+      "entropy_tail_words": 41226,
+      "improved_finite_orbit_count_upper": 20165,
+      "k": 17,
+      "seeds": 131072
+    },
+    {
+      "actual_high_sources": 34065,
+      "distinct_high_images": 18071,
+      "distinct_images": 45909,
+      "entropy_tail_words": 63004,
+      "improved_finite_orbit_count_upper": 38236,
+      "k": 18,
+      "seeds": 262144
+    }
+  ],
+  "finite_seed_length_checks": 524286,
+  "profiles": [
+    {
+      "checkpoints": [
+        {
+          "depth": 32,
+          "nonzero_lift_bits": 28,
+          "prefix_odd_count": 26,
+          "residue_bit_length": 31,
+          "residue_mod_1000000007": 677721592
+        },
+        {
+          "depth": 64,
+          "nonzero_lift_bits": 44,
+          "prefix_odd_count": 47,
+          "residue_bit_length": 64,
+          "residue_mod_1000000007": 473868694
+        },
+        {
+          "depth": 128,
+          "nonzero_lift_bits": 74,
+          "prefix_odd_count": 89,
+          "residue_bit_length": 125,
+          "residue_mod_1000000007": 527153822
+        },
+        {
+          "depth": 256,
+          "nonzero_lift_bits": 137,
+          "prefix_odd_count": 171,
+          "residue_bit_length": 256,
+          "residue_mod_1000000007": 353290538
+        },
+        {
+          "depth": 512,
+          "nonzero_lift_bits": 270,
+          "prefix_odd_count": 334,
+          "residue_bit_length": 510,
+          "residue_mod_1000000007": 117940378
+        },
+        {
+          "depth": 1024,
+          "nonzero_lift_bits": 543,
+          "prefix_odd_count": 658,
+          "residue_bit_length": 1024,
+          "residue_mod_1000000007": 853537052
+        },
+        {
+          "depth": 2048,
+          "nonzero_lift_bits": 1046,
+          "prefix_odd_count": 1306,
+          "residue_bit_length": 2047,
+          "residue_mod_1000000007": 886368970
+        },
+        {
+          "depth": 4096,
+          "nonzero_lift_bits": 2081,
+          "prefix_odd_count": 2599,
+          "residue_bit_length": 4094,
+          "residue_mod_1000000007": 377015291
+        }
+      ],
+      "depth": 4096,
+      "finite_distinct_factor_counts": {
+        "128": 1120,
+        "16": 57,
+        "256": 2209,
+        "32": 172,
+        "4": 13,
+        "64": 435,
+        "8": 28
+      },
+      "profile_power": 2
+    },
+    {
+      "checkpoints": [
+        {
+          "depth": 32,
+          "nonzero_lift_bits": 30,
+          "prefix_odd_count": 29,
+          "residue_bit_length": 31,
+          "residue_mod_1000000007": 610612728
+        },
+        {
+          "depth": 64,
+          "nonzero_lift_bits": 44,
+          "prefix_odd_count": 51,
+          "residue_bit_length": 61,
+          "residue_mod_1000000007": 249112457
+        },
+        {
+          "depth": 128,
+          "nonzero_lift_bits": 79,
+          "prefix_odd_count": 94,
+          "residue_bit_length": 122,
+          "residue_mod_1000000007": 479301027
+        },
+        {
+          "depth": 256,
+          "nonzero_lift_bits": 154,
+          "prefix_odd_count": 176,
+          "residue_bit_length": 255,
+          "residue_mod_1000000007": 290086095
+        },
+        {
+          "depth": 512,
+          "nonzero_lift_bits": 278,
+          "prefix_odd_count": 340,
+          "residue_bit_length": 512,
+          "residue_mod_1000000007": 740658503
+        },
+        {
+          "depth": 1024,
+          "nonzero_lift_bits": 561,
+          "prefix_odd_count": 665,
+          "residue_bit_length": 1024,
+          "residue_mod_1000000007": 913869584
+        },
+        {
+          "depth": 2048,
+          "nonzero_lift_bits": 1069,
+          "prefix_odd_count": 1312,
+          "residue_bit_length": 2047,
+          "residue_mod_1000000007": 561471836
+        },
+        {
+          "depth": 4096,
+          "nonzero_lift_bits": 2074,
+          "prefix_odd_count": 2607,
+          "residue_bit_length": 4096,
+          "residue_mod_1000000007": 466931173
+        }
+      ],
+      "depth": 4096,
+      "finite_distinct_factor_counts": {
+        "128": 1176,
+        "16": 58,
+        "256": 2711,
+        "32": 178,
+        "4": 12,
+        "64": 482,
+        "8": 25
+      },
+      "profile_power": 3
+    },
+    {
+      "checkpoints": [
+        {
+          "depth": 32,
+          "nonzero_lift_bits": 32,
+          "prefix_odd_count": 32,
+          "residue_bit_length": 32,
+          "residue_mod_1000000007": 294967267
+        },
+        {
+          "depth": 64,
+          "nonzero_lift_bits": 47,
+          "prefix_odd_count": 55,
+          "residue_bit_length": 61,
+          "residue_mod_1000000007": 165840989
+        },
+        {
+          "depth": 128,
+          "nonzero_lift_bits": 82,
+          "prefix_odd_count": 98,
+          "residue_bit_length": 126,
+          "residue_mod_1000000007": 918622599
+        },
+        {
+          "depth": 256,
+          "nonzero_lift_bits": 154,
+          "prefix_odd_count": 181,
+          "residue_bit_length": 255,
+          "residue_mod_1000000007": 356628002
+        },
+        {
+          "depth": 512,
+          "nonzero_lift_bits": 271,
+          "prefix_odd_count": 345,
+          "residue_bit_length": 512,
+          "residue_mod_1000000007": 157173672
+        },
+        {
+          "depth": 1024,
+          "nonzero_lift_bits": 530,
+          "prefix_odd_count": 671,
+          "residue_bit_length": 1023,
+          "residue_mod_1000000007": 169533579
+        },
+        {
+          "depth": 2048,
+          "nonzero_lift_bits": 1011,
+          "prefix_odd_count": 1319,
+          "residue_bit_length": 2047,
+          "residue_mod_1000000007": 756282395
+        },
+        {
+          "depth": 4096,
+          "nonzero_lift_bits": 2022,
+          "prefix_odd_count": 2614,
+          "residue_bit_length": 4094,
+          "residue_mod_1000000007": 406794923
+        }
+      ],
+      "depth": 4096,
+      "finite_distinct_factor_counts": {
+        "128": 1413,
+        "16": 62,
+        "256": 3237,
+        "32": 188,
+        "4": 8,
+        "64": 517,
+        "8": 21
+      },
+      "profile_power": 4
+    }
+  ],
+  "scope": "finite checks and exact rational transfer of prior moment certificates; no conjecture-completion claim",
+  "unit_catalogue_consequences": [
+    {
+      "affine_offset_constant": [
+        5,
+        1
+      ],
+      "beta_approx": 0.9649735219955474,
+      "count_base": [
+        57735027,
+        20000000
+      ],
+      "count_prefactor": [
+        903760432,
+        37735027
+      ],
+      "exponent_denominator": 2,
+      "id": 1,
+      "modulus": 3,
+      "name": "Ternary seven-cycle",
+      "reciprocal_sum_upper": [
+        52178632943051664,
+        28489605769757
+      ],
+      "record_log_lower_coefficient_approx": 1.0362978643517788,
+      "rho_upper": [
+        19245009,
+        20000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        5,
+        1
+      ],
+      "beta_approx": 0.7618595084205352,
+      "count_base": [
+        57735027,
+        25000000
+      ],
+      "count_prefactor": [
+        898760432,
+        32735027
+      ],
+      "exponent_denominator": 2,
+      "id": 2,
+      "modulus": 3,
+      "name": "Sierpi\u0144ski triangle",
+      "reciprocal_sum_upper": [
+        51889957808051664,
+        188389785769757
+      ],
+      "record_log_lower_coefficient_approx": 1.3125779608279362,
+      "rho_upper": [
+        19245009,
+        25000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        16,
+        3
+      ],
+      "beta_approx": 0.8913950054375872,
+      "count_base": [
+        68818193,
+        20000000
+      ],
+      "count_prefactor": [
+        1562818439,
+        48818193
+      ],
+      "exponent_denominator": 2,
+      "id": 3,
+      "modulus": 4,
+      "name": "Koch curve",
+      "reciprocal_sum_upper": [
+        4727487514683988,
+        5998633101261
+      ],
+      "record_log_lower_coefficient_approx": 1.121837113625175,
+      "rho_upper": [
+        68818193,
+        80000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        20,
+        3
+      ],
+      "beta_approx": 0.8471209573726272,
+      "count_base": [
+        161803399,
+        50000000
+      ],
+      "count_prefactor": [
+        4480495172,
+        111803399
+      ],
+      "exponent_denominator": 2,
+      "id": 4,
+      "modulus": 4,
+      "name": "Cantor dust",
+      "reciprocal_sum_upper": [
+        2899837392130758512,
+        4270509822046799
+      ],
+      "record_log_lower_coefficient_approx": 1.1804689652603237,
+      "rho_upper": [
+        161803399,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        33,
+        4
+      ],
+      "beta_approx": 0.9594617277827856,
+      "count_base": [
+        234209751,
+        50000000
+      ],
+      "count_prefactor": [
+        10021019293,
+        184209751
+      ],
+      "exponent_denominator": 2,
+      "id": 5,
+      "modulus": 5,
+      "name": "Vicsek fractal",
+      "reciprocal_sum_upper": [
+        11735102166898630215,
+        2908717836517999
+      ],
+      "record_log_lower_coefficient_approx": 1.0422510570701908,
+      "rho_upper": [
+        234209751,
+        250000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        29,
+        3
+      ],
+      "beta_approx": 0.8786081804508822,
+      "count_base": [
+        2763631,
+        500000
+      ],
+      "count_prefactor": [
+        190190539,
+        2263631
+      ],
+      "exponent_denominator": 2,
+      "id": 6,
+      "modulus": 7,
+      "name": "Hexaflake",
+      "reciprocal_sum_upper": [
+        3679315286409763,
+        1666867695839
+      ],
+      "record_log_lower_coefficient_approx": 1.1381637711213004,
+      "rho_upper": [
+        2763631,
+        3500000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        60,
+        7
+      ],
+      "beta_approx": 0.8187107011404743,
+      "count_base": [
+        13718589,
+        2500000
+      ],
+      "count_prefactor": [
+        957801230,
+        11218589
+      ],
+      "exponent_denominator": 2,
+      "id": 7,
+      "modulus": 8,
+      "name": "Sierpi\u0144ski carpet",
+      "reciprocal_sum_upper": [
+        105117451344515760,
+        70468568349079
+      ],
+      "record_log_lower_coefficient_approx": 1.221432672868435,
+      "rho_upper": [
+        13718589,
+        20000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        61,
+        8
+      ],
+      "beta_approx": 0.908367417062624,
+      "count_base": [
+        73587289,
+        10000000
+      ],
+      "count_prefactor": [
+        1713703410,
+        21195763
+      ],
+      "exponent_denominator": 2,
+      "id": 8,
+      "modulus": 9,
+      "name": "Three-of-four Cantor product",
+      "reciprocal_sum_upper": [
+        1134961092827599410,
+        347879932543493
+      ],
+      "record_log_lower_coefficient_approx": 1.1008761226087205,
+      "rho_upper": [
+        73587289,
+        90000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        109,
+        6
+      ],
+      "beta_approx": 0.8500151498102877,
+      "count_base": [
+        52281271,
+        10000000
+      ],
+      "count_prefactor": [
+        6734283959,
+        42281271
+      ],
+      "exponent_denominator": 2,
+      "id": 10,
+      "modulus": 7,
+      "name": "Gosper curve",
+      "reciprocal_sum_upper": [
+        352076924651431889,
+        107024340374937
+      ],
+      "record_log_lower_coefficient_approx": 1.1764496200134633,
+      "rho_upper": [
+        7468753,
+        10000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        45,
+        4
+      ],
+      "beta_approx": 0.8270682067418038,
+      "count_base": [
+        378526133,
+        100000000
+      ],
+      "count_prefactor": [
+        21854515714,
+        278526133
+      ],
+      "exponent_denominator": 2,
+      "id": 14,
+      "modulus": 5,
+      "name": "Sierpi\u0144ski pentagon",
+      "reciprocal_sum_upper": [
+        41362526609040769810,
+        33833646436066311
+      ],
+      "record_log_lower_coefficient_approx": 1.2090901232190423,
+      "rho_upper": [
+        378526133,
+        500000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        85,
+        4
+      ],
+      "beta_approx": 0.79515007672381,
+      "count_base": [
+        192172903,
+        25000000
+      ],
+      "count_prefactor": [
+        53399067034,
+        167172903
+      ],
+      "exponent_denominator": 2,
+      "id": 21,
+      "modulus": 13,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "reciprocal_sum_upper": [
+        10261853729415379702,
+        1708083954042507
+      ],
+      "record_log_lower_coefficient_approx": 1.2576242262595458,
+      "rho_upper": [
+        14782531,
+        25000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        43,
+        4
+      ],
+      "beta_approx": 0.8506852239351801,
+      "count_base": [
+        393190897,
+        100000000
+      ],
+      "count_prefactor": [
+        7175166445,
+        97730299
+      ],
+      "exponent_denominator": 2,
+      "id": 24,
+      "modulus": 5,
+      "name": "Quadratic Koch",
+      "reciprocal_sum_upper": [
+        14106050653169255825,
+        10438485572111797
+      ],
+      "record_log_lower_coefficient_approx": 1.1755229453429383,
+      "rho_upper": [
+        393190897,
+        500000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        115,
+        8
+      ],
+      "beta_approx": 0.856009869306716,
+      "count_base": [
+        655905097,
+        100000000
+      ],
+      "count_prefactor": [
+        85823567707,
+        555905097
+      ],
+      "exponent_denominator": 2,
+      "id": 25,
+      "modulus": 9,
+      "name": "Revised Peano",
+      "reciprocal_sum_upper": [
+        56292115501745902579,
+        15077066747713399
+      ],
+      "record_log_lower_coefficient_approx": 1.1682108301039822,
+      "rho_upper": [
+        655905097,
+        900000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        25,
+        2
+      ],
+      "beta_approx": 0.7618595084205352,
+      "count_base": [
+        57735027,
+        25000000
+      ],
+      "count_prefactor": [
+        2226666053,
+        32735027
+      ],
+      "exponent_denominator": 2,
+      "id": 26,
+      "modulus": 3,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "reciprocal_sum_upper": [
+        128556624689938431,
+        188389785769757
+      ],
+      "record_log_lower_coefficient_approx": 1.3125779608279362,
+      "rho_upper": [
+        19245009,
+        25000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        549,
+        16
+      ],
+      "beta_approx": 0.8475682664189338,
+      "count_base": [
+        220759527,
+        20000000
+      ],
+      "count_prefactor": [
+        129124323295,
+        200759527
+      ],
+      "exponent_denominator": 2,
+      "id": 27,
+      "modulus": 17,
+      "name": "17-of-35 Cantor",
+      "reciprocal_sum_upper": [
+        44053837917417071355,
+        2176241905339661
+      ],
+      "record_log_lower_coefficient_approx": 1.1798459659480958,
+      "rho_upper": [
+        220759527,
+        340000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        356,
+        9
+      ],
+      "beta_approx": 0.804398774334804,
+      "count_base": [
+        53406957,
+        5000000
+      ],
+      "count_prefactor": [
+        40210438621,
+        48406957
+      ],
+      "exponent_denominator": 2,
+      "id": 28,
+      "modulus": 19,
+      "name": "19-of-39 Cantor",
+      "reciprocal_sum_upper": [
+        40802826161274839643,
+        2013392644000151
+      ],
+      "record_log_lower_coefficient_approx": 1.2431644998799856,
+      "rho_upper": [
+        53406957,
+        95000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        859,
+        22
+      ],
+      "beta_approx": 0.8709307687645913,
+      "count_base": [
+        30690267,
+        2000000
+      ],
+      "count_prefactor": [
+        27619240300,
+        28690267
+      ],
+      "exponent_denominator": 2,
+      "id": 29,
+      "modulus": 23,
+      "name": "23-of-47 Cantor",
+      "reciprocal_sum_upper": [
+        19495762760315682300,
+        439240327468711
+      ],
+      "record_log_lower_coefficient_approx": 1.148196889884247,
+      "rho_upper": [
+        30690267,
+        46000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        39,
+        8
+      ],
+      "beta_approx": 0.8591041074773726,
+      "count_base": [
+        20636863,
+        3125000
+      ],
+      "count_prefactor": [
+        925533835,
+        17511863
+      ],
+      "exponent_denominator": 2,
+      "id": 31,
+      "modulus": 9,
+      "name": "Vicsek corners and center",
+      "reciprocal_sum_upper": [
+        171901034592836445,
+        131131229269231
+      ],
+      "record_log_lower_coefficient_approx": 1.164003281204587,
+      "rho_upper": [
+        20636863,
+        28125000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        7,
+        2
+      ],
+      "beta_approx": 0.9649735219955474,
+      "count_base": [
+        57735027,
+        20000000
+      ],
+      "count_prefactor": [
+        61165484,
+        3430457
+      ],
+      "exponent_denominator": 2,
+      "id": 32,
+      "modulus": 3,
+      "name": "Ternary Cantor endpoints",
+      "reciprocal_sum_upper": [
+        3531390870208068,
+        2589964160887
+      ],
+      "record_log_lower_coefficient_approx": 1.0362978643517788,
+      "rho_upper": [
+        19245009,
+        20000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        13,
+        3
+      ],
+      "beta_approx": 0.6942419139750591,
+      "count_base": [
+        261803399,
+        100000000
+      ],
+      "count_prefactor": [
+        4874264581,
+        161803399
+      ],
+      "exponent_denominator": 2,
+      "id": 33,
+      "modulus": 4,
+      "name": "Binary Sierpinski triangle",
+      "reciprocal_sum_upper": [
+        5104396139724443276,
+        22360679772046799
+      ],
+      "record_log_lower_coefficient_approx": 1.4404200896979051,
+      "rho_upper": [
+        261803399,
+        400000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        43,
+        8
+      ],
+      "beta_approx": 0.5979942917704639,
+      "count_base": [
+        46509491,
+        12500000
+      ],
+      "count_prefactor": [
+        2312974550,
+        34009491
+      ],
+      "exponent_denominator": 2,
+      "id": 34,
+      "modulus": 9,
+      "name": "Deleted cells d=2",
+      "reciprocal_sum_upper": [
+        322725807049362150,
+        748101207306973
+      ],
+      "record_log_lower_coefficient_approx": 1.6722567652599656,
+      "rho_upper": [
+        46509491,
+        112500000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        188,
+        13
+      ],
+      "beta_approx": 0.726930225031624,
+      "count_base": [
+        274436323,
+        25000000
+      ],
+      "count_prefactor": [
+        107554038616,
+        249436323
+      ],
+      "exponent_denominator": 2,
+      "id": 35,
+      "modulus": 27,
+      "name": "Deleted cells d=3",
+      "reciprocal_sum_upper": [
+        88550204644725146904,
+        11101681190915519
+      ],
+      "record_log_lower_coefficient_approx": 1.375647848397687,
+      "rho_upper": [
+        274436323,
+        675000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        3319,
+        80
+      ],
+      "beta_approx": 0.8309582048958055,
+      "count_base": [
+        3853641279,
+        100000000
+      ],
+      "count_prefactor": [
+        12955841979998,
+        3753641279
+      ],
+      "exponent_denominator": 2,
+      "id": 36,
+      "modulus": 81,
+      "name": "Deleted cells d=4",
+      "reciprocal_sum_upper": [
+        1348033521374677398710934,
+        5313102460195748053
+      ],
+      "record_log_lower_coefficient_approx": 1.2034299608671544,
+      "rho_upper": [
+        1284547093,
+        2700000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        14822,
+        121
+      ],
+      "beta_approx": 0.8975939436099813,
+      "count_base": [
+        13845407517,
+        100000000
+      ],
+      "count_prefactor": [
+        412149990966056,
+        13745407517
+      ],
+      "exponent_denominator": 2,
+      "id": 37,
+      "modulus": 243,
+      "name": "Deleted cells d=5",
+      "reciprocal_sum_upper": [
+        17119153749158741502728856,
+        1774106593864196231
+      ],
+      "record_log_lower_coefficient_approx": 1.1140895135479163,
+      "rho_upper": [
+        170930957,
+        300000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        266083,
+        728
+      ],
+      "beta_approx": 0.9374879177657691,
+      "count_base": [
+        12070144749,
+        25000000
+      ],
+      "count_prefactor": [
+        3216090043371050,
+        12045144749
+      ],
+      "exponent_denominator": 2,
+      "id": 38,
+      "modulus": 729,
+      "name": "Deleted cells d=6",
+      "reciprocal_sum_upper": [
+        9432937380881421524116297350,
+        24712040802479242333
+      ],
+      "record_log_lower_coefficient_approx": 1.066680413741449,
+      "rho_upper": [
+        4023381583,
+        6075000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        1196288,
+        1093
+      ],
+      "beta_approx": 0.9612716052916622,
+      "count_base": [
+        8118425421,
+        5000000
+      ],
+      "count_prefactor": [
+        19432847609335912,
+        8113425421
+      ],
+      "exponent_denominator": 2,
+      "id": 39,
+      "modulus": 2187,
+      "name": "Deleted cells d=7",
+      "reciprocal_sum_upper": [
+        12778894046758191337630535112,
+        846372881088924917
+      ],
+      "record_log_lower_coefficient_approx": 1.0402887118428792,
+      "rho_upper": [
+        300682423,
+        405000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        21526639,
+        6560
+      ],
+      "beta_approx": 0.9756552286691781,
+      "count_base": [
+        529720493541,
+        100000000
+      ],
+      "count_prefactor": [
+        11404840907639233802,
+        529620493541
+      ],
+      "exponent_denominator": 2,
+      "id": 40,
+      "modulus": 6561,
+      "name": "Deleted cells d=8",
+      "reciprocal_sum_upper": [
+        13212493586166164781647148831992934,
+        22311058861427859093773
+      ],
+      "record_log_lower_coefficient_approx": 1.0249522276060867,
+      "rho_upper": [
+        176573497847,
+        218700000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        96860042,
+        9841
+      ],
+      "beta_approx": 0.9845075676278394,
+      "count_base": [
+        1688750044711,
+        100000000
+      ],
+      "count_prefactor": [
+        327161424571758810808,
+        1688650044711
+      ],
+      "exponent_denominator": 2,
+      "id": 41,
+      "modulus": 19683,
+      "name": "Deleted cells d=9",
+      "reciprocal_sum_upper": [
+        3624912283519038548462043244829397768,
+        157354014832575966975493
+      ],
+      "record_log_lower_coefficient_approx": 1.0157362247702062,
+      "rho_upper": [
+        1688750044711,
+        1968300000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        1743421723,
+        59048
+      ],
+      "beta_approx": 0.9900434855877543,
+      "count_base": [
+        5293073207847,
+        100000000
+      ],
+      "count_prefactor": [
+        9228215100562261958750,
+        5292973207847
+      ],
+      "exponent_denominator": 2,
+      "id": 42,
+      "modulus": 59049,
+      "name": "Deleted cells d=10",
+      "reciprocal_sum_upper": [
+        961428301161408188008029671377596333750,
+        1079460939569601379208197
+      ],
+      "record_log_lower_coefficient_approx": 1.0100566435284757,
+      "rho_upper": [
+        1764357735949,
+        1968300000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8471209573726272,
+      "count_base": [
+        161803399,
+        50000000
+      ],
+      "count_prefactor": [
+        1406230591,
+        111803399
+      ],
+      "exponent_denominator": 2,
+      "id": 43,
+      "modulus": 4,
+      "name": "Thue-Morse d=2",
+      "reciprocal_sum_upper": [
+        910131557606315236,
+        4270509822046799
+      ],
+      "record_log_lower_coefficient_approx": 1.1804689652603237,
+      "rho_upper": [
+        161803399,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8333333393273004,
+      "count_base": [
+        70710679,
+        12500000
+      ],
+      "count_prefactor": [
+        1189581543,
+        58210679
+      ],
+      "exponent_denominator": 2,
+      "id": 44,
+      "modulus": 8,
+      "name": "Thue-Morse d=3",
+      "reciprocal_sum_upper": [
+        74769883227909064,
+        189439029206551
+      ],
+      "record_log_lower_coefficient_approx": 1.1999999913686876,
+      "rho_upper": [
+        70710679,
+        100000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8392546602276808,
+      "count_base": [
+        128077641,
+        12500000
+      ],
+      "count_prefactor": [
+        4214062153,
+        115577641
+      ],
+      "exponent_denominator": 2,
+      "id": 45,
+      "modulus": 16,
+      "name": "Thue-Morse d=4",
+      "reciprocal_sum_upper": [
+        507978484313996304,
+        488977446375007
+      ],
+      "record_log_lower_coefficient_approx": 1.1915334491305782,
+      "rho_upper": [
+        128077641,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8507449822491215,
+      "count_base": [
+        119228151,
+        6250000
+      ],
+      "count_prefactor": [
+        7743579815,
+        112978151
+      ],
+      "exponent_denominator": 2,
+      "id": 46,
+      "modulus": 32,
+      "name": "Thue-Morse d=5",
+      "reciprocal_sum_upper": [
+        29544086510827906080,
+        9125454152871199
+      ],
+      "record_log_lower_coefficient_approx": 1.1754403738665513,
+      "rho_upper": [
+        119228151,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8633117543934307,
+      "count_base": [
+        56639111,
+        1562500
+      ],
+      "count_prefactor": [
+        7304882819,
+        55076611
+      ],
+      "exponent_denominator": 2,
+      "id": 47,
+      "modulus": 64,
+      "name": "Thue-Morse d=6",
+      "reciprocal_sum_upper": [
+        2036884031149951552,
+        183705447389783
+      ],
+      "record_log_lower_coefficient_approx": 1.1583301106592803,
+      "rho_upper": [
+        56639111,
+        100000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8753359984997426,
+      "count_base": [
+        109228701,
+        1562500
+      ],
+      "count_prefactor": [
+        28070213657,
+        107666201
+      ],
+      "exponent_denominator": 2,
+      "id": 48,
+      "modulus": 128,
+      "name": "Thue-Morse d=7",
+      "reciprocal_sum_upper": [
+        392457340741960903296,
+        9773000923165099
+      ],
+      "record_log_lower_coefficient_approx": 1.1424184561287571,
+      "rho_upper": [
+        109228701,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8862637314117787,
+      "count_base": [
+        106445123,
+        781250
+      ],
+      "count_prefactor": [
+        54605566849,
+        105663873
+      ],
+      "exponent_denominator": 2,
+      "id": 49,
+      "modulus": 256,
+      "name": "Thue-Morse d=8",
+      "reciprocal_sum_upper": [
+        1487999047609991021312,
+        9885370641858621
+      ],
+      "record_log_lower_coefficient_approx": 1.1283323062391875,
+      "rho_upper": [
+        106445123,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.8959708880791148,
+      "count_base": [
+        104517027,
+        390625
+      ],
+      "count_prefactor": [
+        53564781025,
+        52063201
+      ],
+      "exponent_denominator": 2,
+      "id": 50,
+      "modulus": 512,
+      "name": "Thue-Morse d=9",
+      "reciprocal_sum_upper": [
+        2866397012295174489600,
+        4971149215376573
+      ],
+      "record_log_lower_coefficient_approx": 1.1161076920076216,
+      "rho_upper": [
+        104517027,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.9045076896372396,
+      "count_base": [
+        206347634,
+        390625
+      ],
+      "count_prefactor": [
+        422805911441,
+        205957009
+      ],
+      "exponent_denominator": 2,
+      "id": 51,
+      "modulus": 1024,
+      "name": "Thue-Morse d=10",
+      "reciprocal_sum_upper": [
+        44669439727136706864128,
+        19942031043566647
+      ],
+      "record_log_lower_coefficient_approx": 1.1055737960625391,
+      "rho_upper": [
+        103173817,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.9133298362828848,
+      "count_base": [
+        3210619,
+        625000
+      ],
+      "count_prefactor": [
+        13704349,
+        861873
+      ],
+      "exponent_denominator": 2,
+      "id": 52,
+      "modulus": 6,
+      "name": "Bedford-McMullen carpet",
+      "reciprocal_sum_upper": [
+        87998886564062,
+        154959306871
+      ],
+      "record_log_lower_coefficient_approx": 1.0948947031773864,
+      "rho_upper": [
+        3210619,
+        3750000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        17,
+        4
+      ],
+      "beta_approx": 0.9303821173397788,
+      "count_base": [
+        386171457,
+        50000000
+      ],
+      "count_prefactor": [
+        15396858280,
+        336171457
+      ],
+      "exponent_denominator": 2,
+      "id": 53,
+      "modulus": 9,
+      "name": "Pascal cells modulo 3",
+      "reciprocal_sum_upper": [
+        17837481585630341880,
+        7152444766165717
+      ],
+      "record_log_lower_coefficient_approx": 1.074827193432391,
+      "rho_upper": [
+        128723819,
+        150000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.7807168633927231,
+      "count_base": [
+        148150921,
+        20000000
+      ],
+      "count_prefactor": [
+        3980074867,
+        128150921
+      ],
+      "exponent_denominator": 2,
+      "id": 54,
+      "modulus": 13,
+      "name": "Fibonacci-word curve",
+      "reciprocal_sum_upper": [
+        7665472843535032591,
+        14333562486851759
+      ],
+      "record_log_lower_coefficient_approx": 1.2808740875076643,
+      "rho_upper": [
+        148150921,
+        260000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        28,
+        3
+      ],
+      "beta_approx": 0.8392546602276808,
+      "count_base": [
+        128077641,
+        12500000
+      ],
+      "count_prefactor": [
+        19327223791,
+        115577641
+      ],
+      "exponent_denominator": 2,
+      "id": 55,
+      "modulus": 16,
+      "name": "Paperfolding dragon",
+      "reciprocal_sum_upper": [
+        39606163683685712496,
+        8312616588375119
+      ],
+      "record_log_lower_coefficient_approx": 1.1915334491305782,
+      "rho_upper": [
+        128077641,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        11,
+        4
+      ],
+      "beta_approx": 0.9261994835870798,
+      "count_base": [
+        444002747,
+        100000000
+      ],
+      "count_prefactor": [
+        6560041205,
+        344002747
+      ],
+      "exponent_denominator": 2,
+      "id": 56,
+      "modulus": 5,
+      "name": "Vicsek cross adjacency",
+      "reciprocal_sum_upper": [
+        14563381577265950675,
+        19263208856453991
+      ],
+      "record_log_lower_coefficient_approx": 1.0796810165852155,
+      "rho_upper": [
+        444002747,
+        500000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        25,
+        6
+      ],
+      "beta_approx": 0.8386524792017145,
+      "count_base": [
+        511379797,
+        100000000
+      ],
+      "count_prefactor": [
+        5250924569,
+        137126599
+      ],
+      "exponent_denominator": 2,
+      "id": 57,
+      "modulus": 7,
+      "name": "Rauzy substitution",
+      "reciprocal_sum_upper": [
+        18796517181102727451,
+        25864846940079597
+      ],
+      "record_log_lower_coefficient_approx": 1.1923890107042512,
+      "rho_upper": [
+        511379797,
+        700000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        30,
+        7
+      ],
+      "beta_approx": 0.865957499656596,
+      "count_base": [
+        151348303,
+        25000000
+      ],
+      "count_prefactor": [
+        5423538908,
+        126348303
+      ],
+      "exponent_denominator": 2,
+      "id": 58,
+      "modulus": 8,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "reciprocal_sum_upper": [
+        6566747279842184992,
+        6147059354020191
+      ],
+      "record_log_lower_coefficient_approx": 1.1547910843159854,
+      "rho_upper": [
+        151348303,
+        200000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        142,
+        15
+      ],
+      "beta_approx": 0.7636794058271941,
+      "count_base": [
+        830924631,
+        100000000
+      ],
+      "count_prefactor": [
+        127031468543,
+        730924631
+      ],
+      "exponent_denominator": 2,
+      "id": 59,
+      "modulus": 16,
+      "name": "Koch turns at two scales",
+      "reciprocal_sum_upper": [
+        1688857217991686122128,
+        562136130297513839
+      ],
+      "record_log_lower_coefficient_approx": 1.309450002670729,
+      "rho_upper": [
+        830924631,
+        1600000000
+      ],
+      "unit": true
+    },
+    {
+      "affine_offset_constant": [
+        2,
+        1
+      ],
+      "beta_approx": 0.9499843264870371,
+      "count_base": [
+        193185167,
+        100000000
+      ],
+      "count_prefactor": [
+        865925835,
+        93185167
+      ],
+      "exponent_denominator": 2,
+      "id": "0-shortcut",
+      "modulus": 2,
+      "name": "Classical Collatz (shortcut)",
+      "reciprocal_sum_upper": [
+        111522684696059630,
+        211680450394037
+      ],
+      "record_log_lower_coefficient_approx": 1.0526489460072639,
+      "rho_upper": [
+        193185167,
+        200000000
+      ],
+      "unit": true
+    }
+  ]
+}
