@@ -1,0 +1,13 @@
+test_all_small_units (test_gfg10pr7s7.TestS7.test_all_small_units) ... ok
+test_catalogue_certificate (test_gfg10pr7s7.TestS7.test_catalogue_certificate) ... ok
+test_drift (test_gfg10pr7s7.TestS7.test_drift) ... ok
+test_explicit_high_complexity (test_gfg10pr7s7.TestS7.test_explicit_high_complexity) ... ok
+test_fixed_seed (test_gfg10pr7s7.TestS7.test_fixed_seed) ... ok
+test_nonunit_control (test_gfg10pr7s7.TestS7.test_nonunit_control) ... ok
+test_positive_minimum (test_gfg10pr7s7.TestS7.test_positive_minimum) ... ok
+test_shortcut_all_words (test_gfg10pr7s7.TestS7.test_shortcut_all_words) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.647s
+
+OK

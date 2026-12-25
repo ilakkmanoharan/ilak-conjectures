@@ -1,0 +1,657 @@
+{
+  "scope": "60 reconstructed catalogue maps plus classical shortcut",
+  "unit_catalogue_count": 46,
+  "unit_shortcut": true,
+  "checks": 3666,
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "modulus": 2,
+      "all_unit": false,
+      "max_numerator": 6
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "modulus": 3,
+      "all_unit": true,
+      "max_numerator": 4,
+      "expanding_symbol": 1,
+      "eps": "1/18",
+      "certified_drift_lower": "1/8",
+      "lift_checks": 78
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "modulus": 3,
+      "all_unit": true,
+      "max_numerator": 4,
+      "expanding_symbol": 1,
+      "eps": "1/18",
+      "certified_drift_lower": "1/8",
+      "lift_checks": 78
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "modulus": 4,
+      "all_unit": true,
+      "max_numerator": 7,
+      "expanding_symbol": 2,
+      "eps": "1/32",
+      "certified_drift_lower": "1/10",
+      "lift_checks": 78
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "modulus": 4,
+      "all_unit": true,
+      "max_numerator": 5,
+      "expanding_symbol": 2,
+      "eps": "1/32",
+      "certified_drift_lower": "1/10",
+      "lift_checks": 78
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "modulus": 5,
+      "all_unit": true,
+      "max_numerator": 9,
+      "expanding_symbol": 3,
+      "eps": "1/50",
+      "certified_drift_lower": "1/12",
+      "lift_checks": 78
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "modulus": 7,
+      "all_unit": true,
+      "max_numerator": 11,
+      "expanding_symbol": 1,
+      "eps": "1/98",
+      "certified_drift_lower": "1/16",
+      "lift_checks": 78
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "modulus": 8,
+      "all_unit": true,
+      "max_numerator": 11,
+      "expanding_symbol": 4,
+      "eps": "1/128",
+      "certified_drift_lower": "1/18",
+      "lift_checks": 78
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "modulus": 9,
+      "all_unit": true,
+      "max_numerator": 17,
+      "expanding_symbol": 2,
+      "eps": "1/162",
+      "certified_drift_lower": "1/20",
+      "lift_checks": 78
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "modulus": 6,
+      "all_unit": false,
+      "max_numerator": 7
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "modulus": 7,
+      "all_unit": true,
+      "max_numerator": 13,
+      "expanding_symbol": 6,
+      "eps": "1/98",
+      "certified_drift_lower": "1/16",
+      "lift_checks": 78
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "modulus": 20,
+      "all_unit": false,
+      "max_numerator": 39
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "modulus": 3,
+      "all_unit": false,
+      "max_numerator": 4
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "modulus": 4,
+      "all_unit": false,
+      "max_numerator": 5
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "modulus": 5,
+      "all_unit": true,
+      "max_numerator": 9,
+      "expanding_symbol": 1,
+      "eps": "1/50",
+      "certified_drift_lower": "1/12",
+      "lift_checks": 78
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "modulus": 6,
+      "all_unit": false,
+      "max_numerator": 11
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "modulus": 8,
+      "all_unit": false,
+      "max_numerator": 15
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "modulus": 10,
+      "all_unit": false,
+      "max_numerator": 13
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "modulus": 12,
+      "all_unit": false,
+      "max_numerator": 17
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "modulus": 20,
+      "all_unit": false,
+      "max_numerator": 23
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "modulus": 11,
+      "all_unit": false,
+      "max_numerator": 12
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "modulus": 13,
+      "all_unit": true,
+      "max_numerator": 16,
+      "expanding_symbol": 6,
+      "eps": "1/338",
+      "certified_drift_lower": "1/28",
+      "lift_checks": 78
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "modulus": 15,
+      "all_unit": false,
+      "max_numerator": 29
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "modulus": 16,
+      "all_unit": false,
+      "max_numerator": 23
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "modulus": 5,
+      "all_unit": true,
+      "max_numerator": 7,
+      "expanding_symbol": 1,
+      "eps": "1/50",
+      "certified_drift_lower": "1/12",
+      "lift_checks": 78
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "modulus": 9,
+      "all_unit": true,
+      "max_numerator": 11,
+      "expanding_symbol": 1,
+      "eps": "1/162",
+      "certified_drift_lower": "1/20",
+      "lift_checks": 78
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "modulus": 3,
+      "all_unit": true,
+      "max_numerator": 4,
+      "expanding_symbol": 1,
+      "eps": "1/18",
+      "certified_drift_lower": "1/8",
+      "lift_checks": 78
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "modulus": 17,
+      "all_unit": true,
+      "max_numerator": 21,
+      "expanding_symbol": 1,
+      "eps": "1/578",
+      "certified_drift_lower": "1/36",
+      "lift_checks": 78
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "modulus": 19,
+      "all_unit": true,
+      "max_numerator": 22,
+      "expanding_symbol": 1,
+      "eps": "1/722",
+      "certified_drift_lower": "1/40",
+      "lift_checks": 78
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "modulus": 23,
+      "all_unit": true,
+      "max_numerator": 26,
+      "expanding_symbol": 1,
+      "eps": "1/1058",
+      "certified_drift_lower": "1/48",
+      "lift_checks": 78
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "modulus": 8,
+      "all_unit": false,
+      "max_numerator": 9
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "modulus": 9,
+      "all_unit": true,
+      "max_numerator": 10,
+      "expanding_symbol": 0,
+      "eps": "1/162",
+      "certified_drift_lower": "1/20",
+      "lift_checks": 78
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "modulus": 3,
+      "all_unit": true,
+      "max_numerator": 4,
+      "expanding_symbol": 0,
+      "eps": "1/18",
+      "certified_drift_lower": "1/8",
+      "lift_checks": 78
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "modulus": 4,
+      "all_unit": true,
+      "max_numerator": 5,
+      "expanding_symbol": 3,
+      "eps": "1/32",
+      "certified_drift_lower": "1/10",
+      "lift_checks": 78
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "modulus": 9,
+      "all_unit": true,
+      "max_numerator": 10,
+      "expanding_symbol": 4,
+      "eps": "1/162",
+      "certified_drift_lower": "1/20",
+      "lift_checks": 78
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "modulus": 27,
+      "all_unit": true,
+      "max_numerator": 28,
+      "expanding_symbol": 4,
+      "eps": "1/1458",
+      "certified_drift_lower": "1/56",
+      "lift_checks": 78
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "modulus": 81,
+      "all_unit": true,
+      "max_numerator": 82,
+      "expanding_symbol": 4,
+      "eps": "1/13122",
+      "certified_drift_lower": "1/164",
+      "lift_checks": 78
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "modulus": 243,
+      "all_unit": true,
+      "max_numerator": 244,
+      "expanding_symbol": 4,
+      "eps": "1/118098",
+      "certified_drift_lower": "1/488",
+      "lift_checks": 78
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "modulus": 729,
+      "all_unit": true,
+      "max_numerator": 730,
+      "expanding_symbol": 4,
+      "eps": "1/1062882",
+      "certified_drift_lower": "1/1460",
+      "lift_checks": 78
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "modulus": 2187,
+      "all_unit": true,
+      "max_numerator": 2188,
+      "expanding_symbol": 4,
+      "eps": "1/9565938",
+      "certified_drift_lower": "1/4376",
+      "lift_checks": 78
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "modulus": 6561,
+      "all_unit": true,
+      "max_numerator": 6562,
+      "expanding_symbol": 4,
+      "eps": "1/86093442",
+      "certified_drift_lower": "1/13124",
+      "lift_checks": 78
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "modulus": 19683,
+      "all_unit": true,
+      "max_numerator": 19684,
+      "expanding_symbol": 4,
+      "eps": "1/774840978",
+      "certified_drift_lower": "1/39368",
+      "lift_checks": 78
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "modulus": 59049,
+      "all_unit": true,
+      "max_numerator": 59050,
+      "expanding_symbol": 4,
+      "eps": "1/6973568802",
+      "certified_drift_lower": "1/118100",
+      "lift_checks": 78
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "modulus": 4,
+      "all_unit": true,
+      "max_numerator": 5,
+      "expanding_symbol": 1,
+      "eps": "1/32",
+      "certified_drift_lower": "1/10",
+      "lift_checks": 78
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "modulus": 8,
+      "all_unit": true,
+      "max_numerator": 9,
+      "expanding_symbol": 1,
+      "eps": "1/128",
+      "certified_drift_lower": "1/18",
+      "lift_checks": 78
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "modulus": 16,
+      "all_unit": true,
+      "max_numerator": 17,
+      "expanding_symbol": 1,
+      "eps": "1/512",
+      "certified_drift_lower": "1/34",
+      "lift_checks": 78
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "modulus": 32,
+      "all_unit": true,
+      "max_numerator": 33,
+      "expanding_symbol": 1,
+      "eps": "1/2048",
+      "certified_drift_lower": "1/66",
+      "lift_checks": 78
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "modulus": 64,
+      "all_unit": true,
+      "max_numerator": 65,
+      "expanding_symbol": 1,
+      "eps": "1/8192",
+      "certified_drift_lower": "1/130",
+      "lift_checks": 78
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "modulus": 128,
+      "all_unit": true,
+      "max_numerator": 129,
+      "expanding_symbol": 1,
+      "eps": "1/32768",
+      "certified_drift_lower": "1/258",
+      "lift_checks": 78
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "modulus": 256,
+      "all_unit": true,
+      "max_numerator": 257,
+      "expanding_symbol": 1,
+      "eps": "1/131072",
+      "certified_drift_lower": "1/514",
+      "lift_checks": 78
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "modulus": 512,
+      "all_unit": true,
+      "max_numerator": 513,
+      "expanding_symbol": 1,
+      "eps": "1/524288",
+      "certified_drift_lower": "1/1026",
+      "lift_checks": 78
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "modulus": 1024,
+      "all_unit": true,
+      "max_numerator": 1025,
+      "expanding_symbol": 1,
+      "eps": "1/2097152",
+      "certified_drift_lower": "1/2050",
+      "lift_checks": 78
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "modulus": 6,
+      "all_unit": true,
+      "max_numerator": 7,
+      "expanding_symbol": 0,
+      "eps": "1/72",
+      "certified_drift_lower": "1/14",
+      "lift_checks": 78
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "modulus": 9,
+      "all_unit": true,
+      "max_numerator": 19,
+      "expanding_symbol": 7,
+      "eps": "1/162",
+      "certified_drift_lower": "1/20",
+      "lift_checks": 78
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "modulus": 13,
+      "all_unit": true,
+      "max_numerator": 14,
+      "expanding_symbol": 1,
+      "eps": "1/338",
+      "certified_drift_lower": "1/28",
+      "lift_checks": 78
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "modulus": 16,
+      "all_unit": true,
+      "max_numerator": 17,
+      "expanding_symbol": 1,
+      "eps": "1/512",
+      "certified_drift_lower": "1/34",
+      "lift_checks": 78
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "modulus": 5,
+      "all_unit": true,
+      "max_numerator": 9,
+      "expanding_symbol": 2,
+      "eps": "1/50",
+      "certified_drift_lower": "1/12",
+      "lift_checks": 78
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "modulus": 7,
+      "all_unit": true,
+      "max_numerator": 15,
+      "expanding_symbol": 3,
+      "eps": "1/98",
+      "certified_drift_lower": "1/16",
+      "lift_checks": 78
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "modulus": 8,
+      "all_unit": true,
+      "max_numerator": 17,
+      "expanding_symbol": 7,
+      "eps": "1/128",
+      "certified_drift_lower": "1/18",
+      "lift_checks": 78
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "modulus": 16,
+      "all_unit": true,
+      "max_numerator": 33,
+      "expanding_symbol": 8,
+      "eps": "1/512",
+      "certified_drift_lower": "1/34",
+      "lift_checks": 78
+    },
+    {
+      "id": "0-shortcut",
+      "name": "Classical Collatz (shortcut)",
+      "modulus": 2,
+      "all_unit": true,
+      "max_numerator": 3,
+      "expanding_symbol": 1,
+      "eps": "1/8",
+      "certified_drift_lower": "1/6",
+      "lift_checks": 78
+    }
+  ],
+  "rich_prefixes": [
+    {
+      "stages": 1,
+      "length": 12,
+      "factors_of_stage_length": 2,
+      "odd_count": 11,
+      "canonical_bit_length": 12,
+      "positive_witness_bit_length": 12
+    },
+    {
+      "stages": 2,
+      "length": 73,
+      "factors_of_stage_length": 4,
+      "odd_count": 68,
+      "canonical_bit_length": 73,
+      "positive_witness_bit_length": 73
+    },
+    {
+      "stages": 3,
+      "length": 321,
+      "factors_of_stage_length": 8,
+      "odd_count": 304,
+      "canonical_bit_length": 321,
+      "positive_witness_bit_length": 321
+    },
+    {
+      "stages": 4,
+      "length": 1226,
+      "factors_of_stage_length": 16,
+      "odd_count": 1177,
+      "canonical_bit_length": 1223,
+      "positive_witness_bit_length": 1223
+    }
+  ]
+}
