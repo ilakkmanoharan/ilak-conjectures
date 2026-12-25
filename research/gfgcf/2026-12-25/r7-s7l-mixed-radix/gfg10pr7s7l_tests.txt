@@ -1,0 +1,14 @@
+test_arbitrarily_long_zero_runs_for_canonical_seed (test_gfg10pr7s7l.TestS7L.test_arbitrarily_long_zero_runs_for_canonical_seed) ... ok
+test_catalogue_prefix_checks (test_gfg10pr7s7l.TestS7L.test_catalogue_prefix_checks) ... ok
+test_catalogue_short_radix_independent (test_gfg10pr7s7l.TestS7L.test_catalogue_short_radix_independent) ... ok
+test_cycle_templates (test_gfg10pr7s7l.TestS7L.test_cycle_templates) ... ok
+test_exact_survivor_minimum (test_gfg10pr7s7l.TestS7L.test_exact_survivor_minimum) ... ok
+test_exhaustive_compatibility (test_gfg10pr7s7l.TestS7L.test_exhaustive_compatibility) ... ok
+test_injective_survivor_interval (test_gfg10pr7s7l.TestS7L.test_injective_survivor_interval) ... ok
+test_matching_floor (test_gfg10pr7s7l.TestS7L.test_matching_floor) ... ok
+test_nonunit_radix_one (test_gfg10pr7s7l.TestS7L.test_nonunit_radix_one) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.286s
+
+OK

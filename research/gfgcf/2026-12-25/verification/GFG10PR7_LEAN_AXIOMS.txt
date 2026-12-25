@@ -1,0 +1,10 @@
+Primary proof job 159965262005 in workflow 51745243082 at commit fc3bf57ee5f2448c0ec13a49c5fc0ecd8ee70518: success.
+Earlier proof run 51745086303 failed one capped_run_sum proof; fixed in fc3bf57ee5f2448c0ec13a49c5fc0ecd8ee70518.
+'GFGCF.SupercriticalPressure.finite_power_recurrence' depends on axioms: [propext, Quot.sound]
+'GFGCF.SupercriticalPressure.finite_denominator_dvd' depends on axioms: [propext, Quot.sound]
+'GFGCF.SupercriticalPressure.repeated_block_dvd' depends on axioms: [propext, Quot.sound]
+'GFGCF.SupercriticalPressure.repeated_block_bound' depends on axioms: [propext, Quot.sound]
+'GFGCF.SupercriticalPressure.cylinder_endpoint_shift' depends on axioms: [propext, Quot.sound]
+'GFGCF.SupercriticalPressure.halving_count' depends on axioms: [propext, Quot.sound]
+'GFGCF.SupercriticalPressure.capped_run_sum' depends on axioms: [propext, Quot.sound]
+No sorryAx or nonstandard axioms in the seven new declarations. Full mathematical and real-analysis results not kernel-verified.

@@ -1,0 +1,1810 @@
+{
+  "systems": 60,
+  "bound": 100000,
+  "limit": 20000,
+  "unresolved": 0,
+  "global_max_first_discharge": 9842,
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 220,
+      "witness": 35655,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 3,
+        "2": 3,
+        "4": 3,
+        "8": 7,
+        "16": 27,
+        "32": 27,
+        "64": 27,
+        "128": 703,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1,
+        0
+      ],
+      "six_repeat_example": {
+        "seed": 63,
+        "modulus": 64,
+        "steps": 12
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 202,
+      "witness": 56938,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 10,
+        "4": 14,
+        "8": 41,
+        "16": 53,
+        "32": 122,
+        "64": 2345,
+        "128": 11614,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 721,
+        "modulus": 729,
+        "steps": 6
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 16,
+      "witness": 59041,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 10,
+        "4": 19,
+        "8": 397,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 721,
+        "modulus": 729,
+        "steps": 6
+      }
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 40,
+      "witness": 48890,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 6,
+        "4": 31,
+        "8": 54,
+        "16": 483,
+        "32": 26911,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 2730,
+        "modulus": 4096,
+        "steps": 6
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 26,
+      "witness": 70722,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 3,
+        "2": 15,
+        "4": 22,
+        "8": 159,
+        "16": 159,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 4082,
+        "modulus": 4096,
+        "steps": 6
+      }
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 85,
+      "witness": 42147,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 3,
+        "4": 28,
+        "8": 63,
+        "16": 91,
+        "32": 1872,
+        "64": 17358,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 7801,
+        "modulus": 15625,
+        "steps": 6
+      }
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 23,
+      "witness": 35659,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 3,
+        "2": 4,
+        "4": 11,
+        "8": 74,
+        "16": 4145,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 88236,
+        "modulus": 117649,
+        "steps": 6
+      }
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 14,
+      "witness": 34132,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 9,
+        "2": 12,
+        "4": 44,
+        "8": 1269,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 87380,
+        "modulus": 262144,
+        "steps": 6
+      }
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 33,
+      "witness": 53196,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 11,
+        "4": 43,
+        "8": 52,
+        "16": 2111,
+        "32": 53196,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 199289,
+        "modulus": 531441,
+        "steps": 6
+      }
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 13,
+      "witness": 12296,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 3,
+        "4": 7,
+        "8": 3863,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 46640,
+        "modulus": 46656,
+        "steps": 6
+      }
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 19,
+      "witness": 20551,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 5,
+        "4": 18,
+        "8": 18,
+        "16": 9104,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 117618,
+        "modulus": 117649,
+        "steps": 6
+      }
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 20,
+      "witness": 17894,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 1,
+        "4": 2,
+        "8": 9,
+        "16": 2422,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 5818162,
+        "modulus": 64000000,
+        "steps": 6
+      }
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 16,
+      "witness": 5089,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 4,
+        "4": 13,
+        "8": 229,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 715,
+        "modulus": 729,
+        "steps": 6
+      }
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 12,
+      "witness": 65529,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 9,
+        "4": 57,
+        "8": 16377,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 4089,
+        "modulus": 4096,
+        "steps": 6
+      }
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 19,
+      "witness": 19211,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 3,
+        "4": 11,
+        "8": 486,
+        "16": 19211,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 11711,
+        "modulus": 15625,
+        "steps": 6
+      }
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 13,
+      "witness": 52281,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 3,
+        "2": 3,
+        "4": 45,
+        "8": 3069,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        3
+      ],
+      "six_repeat_example": {
+        "seed": 9333,
+        "modulus": 46656,
+        "steps": 6
+      }
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 9,
+      "witness": 79591,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 5,
+        "4": 743,
+        "8": 79591,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        7
+      ],
+      "six_repeat_example": {
+        "seed": 112359,
+        "modulus": 262144,
+        "steps": 6
+      }
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 10,
+      "witness": 51,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 5,
+        "4": 5,
+        "8": 51,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 333281,
+        "modulus": 1000000,
+        "steps": 6
+      }
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 8,
+      "witness": 95380,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 5,
+        "4": 340,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 1194388,
+        "modulus": 2985984,
+        "steps": 6
+      }
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 10,
+      "witness": 10,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 2,
+        "4": 2,
+        "8": 5,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 21333124,
+        "modulus": 64000000,
+        "steps": 6
+      }
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 7,
+      "witness": 23829,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        3
+      ],
+      "six_repeat_example": {
+        "seed": 1771432,
+        "modulus": 1771561,
+        "steps": 6
+      }
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 6,
+      "witness": 36549,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 45,
+        "4": 1397,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        6
+      ],
+      "six_repeat_example": {
+        "seed": 3217805,
+        "modulus": 4826809,
+        "steps": 6
+      }
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 12,
+      "witness": 637,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 3,
+        "2": 6,
+        "4": 6,
+        "8": 637,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        7
+      ],
+      "six_repeat_example": {
+        "seed": 9763387,
+        "modulus": 11390625,
+        "steps": 6
+      }
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 8,
+      "witness": 1,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        7
+      ],
+      "six_repeat_example": {
+        "seed": 11983735,
+        "modulus": 16777216,
+        "steps": 6
+      }
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 17,
+      "witness": 89361,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 6,
+        "4": 111,
+        "8": 236,
+        "16": 89361,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 15611,
+        "modulus": 15625,
+        "steps": 6
+      }
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 9,
+      "witness": 39322,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 3,
+        "2": 19,
+        "4": 928,
+        "8": 39322,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 531397,
+        "modulus": 531441,
+        "steps": 6
+      }
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 14,
+      "witness": 22090,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 4,
+        "4": 4,
+        "8": 2164,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 706,
+        "modulus": 729,
+        "steps": 6
+      }
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 9,
+      "witness": 38013,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 1,
+        "4": 1,
+        "8": 38013,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 18103114,
+        "modulus": 24137569,
+        "steps": 6
+      }
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 8,
+      "witness": 2,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 2,
+        "4": 2,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 31363852,
+        "modulus": 47045881,
+        "steps": 6
+      }
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 8,
+      "witness": 93105,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 4,
+        "4": 8,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 49345121,
+        "modulus": 148035889,
+        "steps": 6
+      }
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 7,
+      "witness": 32753,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 9,
+        "2": 9,
+        "4": 497,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 262129,
+        "modulus": 262144,
+        "steps": 6
+      }
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 19,
+      "witness": 45911,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 11,
+        "2": 15,
+        "4": 15,
+        "8": 391,
+        "16": 7451,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        0
+      ],
+      "six_repeat_example": {
+        "seed": 531441,
+        "modulus": 531441,
+        "steps": 6
+      }
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 129,
+      "witness": 50942,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 6,
+        "4": 6,
+        "8": 6,
+        "16": 69,
+        "32": 162,
+        "64": 1230,
+        "128": 50942,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        0
+      ],
+      "six_repeat_example": {
+        "seed": 729,
+        "modulus": 729,
+        "steps": 6
+      }
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 10,
+      "witness": 16383,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 7,
+        "2": 15,
+        "4": 255,
+        "8": 16383,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        3
+      ],
+      "six_repeat_example": {
+        "seed": 4095,
+        "modulus": 4096,
+        "steps": 6
+      }
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 6,
+      "witness": 59044,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 13,
+        "2": 76,
+        "4": 6556,
+        "8": null,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 531436,
+        "modulus": 531441,
+        "steps": 6
+      }
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 10,
+      "witness": 5659,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 37,
+        "4": 37,
+        "8": 1291,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 387420466,
+        "modulus": 387420489,
+        "steps": 6
+      }
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 18,
+      "witness": 23722,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 91,
+        "8": 109,
+        "16": 11973,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 282429536404,
+        "modulus": 282429536481,
+        "steps": 6
+      }
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 41,
+      "witness": 325,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 36,
+        "8": 36,
+        "16": 325,
+        "32": 325,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 205891132094410,
+        "modulus": 205891132094649,
+        "steps": 6
+      }
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 122,
+      "witness": 973,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 36,
+        "8": 36,
+        "16": 108,
+        "32": 324,
+        "64": 973,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 150094635296998396,
+        "modulus": 150094635296999121,
+        "steps": 6
+      }
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 365,
+      "witness": 2917,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 36,
+        "8": 36,
+        "16": 108,
+        "32": 324,
+        "64": 324,
+        "128": 2917,
+        "256": 2917,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 109418989131512357026,
+        "modulus": 109418989131512359209,
+        "steps": 6
+      }
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 1094,
+      "witness": 8749,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 36,
+        "8": 36,
+        "16": 108,
+        "32": 324,
+        "64": 324,
+        "128": 972,
+        "256": 2916,
+        "512": 8749,
+        "1024": 8749
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 79766443076872509856804,
+        "modulus": 79766443076872509863361,
+        "steps": 6
+      }
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 3281,
+      "witness": 26245,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 36,
+        "8": 36,
+        "16": 108,
+        "32": 324,
+        "64": 324,
+        "128": 972,
+        "256": 2916,
+        "512": 2916,
+        "1024": 8748
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 58149737003040059690370490,
+        "modulus": 58149737003040059690390169,
+        "steps": 6
+      }
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 9842,
+      "witness": 78733,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 12,
+        "4": 36,
+        "8": 36,
+        "16": 108,
+        "32": 324,
+        "64": 324,
+        "128": 972,
+        "256": 2916,
+        "512": 2916,
+        "1024": 8748
+      },
+      "expanding_word_block": [
+        4
+      ],
+      "six_repeat_example": {
+        "seed": 42391158275216203514294374156,
+        "modulus": 42391158275216203514294433201,
+        "steps": 6
+      }
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 25,
+      "witness": 85809,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 10,
+        "4": 10,
+        "8": 161,
+        "16": 266,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 4093,
+        "modulus": 4096,
+        "steps": 6
+      }
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 20,
+      "witness": 88764,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 10,
+        "4": 15,
+        "8": 34,
+        "16": 88764,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 262137,
+        "modulus": 262144,
+        "steps": 6
+      }
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 16,
+      "witness": 3988,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 40,
+        "8": 72,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 16777201,
+        "modulus": 16777216,
+        "steps": 6
+      }
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 17,
+      "witness": 79086,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 63,
+        "8": 77,
+        "16": 79086,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 1073741793,
+        "modulus": 1073741824,
+        "steps": 6
+      }
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 18,
+      "witness": 23404,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 141,
+        "8": 346,
+        "16": 23404,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 68719476673,
+        "modulus": 68719476736,
+        "steps": 6
+      }
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 21,
+      "witness": 45721,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 255,
+        "8": 317,
+        "16": 13659,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 4398046510977,
+        "modulus": 4398046511104,
+        "steps": 6
+      }
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 20,
+      "witness": 94973,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 525,
+        "8": 573,
+        "16": 8200,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 281474976710401,
+        "modulus": 281474976710656,
+        "steps": 6
+      }
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 21,
+      "witness": 7409,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 1023,
+        "8": 1085,
+        "16": 7409,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 18014398509481473,
+        "modulus": 18014398509481984,
+        "steps": 6
+      }
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 36,
+      "witness": 65488,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 7,
+        "4": 2061,
+        "8": 2109,
+        "16": 14577,
+        "32": 30751,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 1152921504606845953,
+        "modulus": 1152921504606846976,
+        "steps": 6
+      }
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 37,
+      "witness": 82006,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 6,
+        "4": 8,
+        "8": 22,
+        "16": 596,
+        "32": 19942,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        0
+      ],
+      "six_repeat_example": {
+        "seed": 46656,
+        "modulus": 46656,
+        "steps": 6
+      }
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 38,
+      "witness": 29662,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 6,
+        "2": 6,
+        "4": 6,
+        "8": 21,
+        "16": 683,
+        "32": 29398,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        0
+      ],
+      "six_repeat_example": {
+        "seed": 531441,
+        "modulus": 531441,
+        "steps": 6
+      }
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 13,
+      "witness": 33195,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 4,
+        "2": 17,
+        "4": 222,
+        "8": 3542,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 4826797,
+        "modulus": 4826809,
+        "steps": 6
+      }
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 19,
+      "witness": 89588,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 1,
+        "2": 1,
+        "4": 49,
+        "8": 426,
+        "16": 89588,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 16777201,
+        "modulus": 16777216,
+        "steps": 6
+      }
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 52,
+      "witness": 7812,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 7,
+        "2": 7,
+        "4": 12,
+        "8": 52,
+        "16": 862,
+        "32": 7812,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 7812,
+        "modulus": 15625,
+        "steps": 6
+      }
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 19,
+      "witness": 19300,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 8,
+        "4": 8,
+        "8": 1529,
+        "16": 13513,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        1
+      ],
+      "six_repeat_example": {
+        "seed": 117643,
+        "modulus": 117649,
+        "steps": 6
+      }
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 25,
+      "witness": 64967,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 5,
+        "2": 5,
+        "4": 5,
+        "8": 91,
+        "16": 9477,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        3
+      ],
+      "six_repeat_example": {
+        "seed": 262139,
+        "modulus": 262144,
+        "steps": 6
+      }
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "bound": 100000,
+      "limit": 20000,
+      "max_observed_first_discharge": 11,
+      "witness": 48178,
+      "unresolved": 0,
+      "minimum_survivors": {
+        "1": 2,
+        "2": 22,
+        "4": 22,
+        "8": 14450,
+        "16": null,
+        "32": null,
+        "64": null,
+        "128": null,
+        "256": null,
+        "512": null,
+        "1024": null
+      },
+      "expanding_word_block": [
+        2
+      ],
+      "six_repeat_example": {
+        "seed": 16777202,
+        "modulus": 16777216,
+        "steps": 6
+      }
+    }
+  ]
+}

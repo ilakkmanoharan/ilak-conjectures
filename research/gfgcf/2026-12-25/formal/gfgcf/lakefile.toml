@@ -1,0 +1,15 @@
+name = "GFGCF"
+version = "0.1.0"
+defaultTargets = ["GFGCF", "GFGCFCatalogue", "GFG10P", "GFG10PR"]
+
+[[lean_lib]]
+name = "GFGCF"
+
+[[lean_lib]]
+name = "GFGCFCatalogue"
+
+[[lean_lib]]
+name = "GFG10P"
+
+[[lean_lib]]
+name = "GFG10PR"

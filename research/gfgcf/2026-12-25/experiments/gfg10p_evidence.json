@@ -1,0 +1,3373 @@
+{
+  "systems": 60,
+  "N": 1000001,
+  "period_cap": 50000,
+  "node_cap": 250000,
+  "mix_certificates": 60,
+  "simple_noncontracting_scc": 23,
+  "period_bounds": 60,
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 2,
+        "valuation": 1,
+        "scaled_denominator": 2000002,
+        "no_expansion_block_upper": "2000004000002",
+        "no_contraction_block_lower": "12000024000012",
+        "block_denominator": "4000008000004",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          6,
+          6000006,
+          6000008
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "1/3",
+      "competing_period_lower_bound": 7667,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 4701
+        },
+        {
+          "a": 6,
+          "count": 2966
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 3000003,
+        "no_expansion_block_upper": "1000001",
+        "no_contraction_block_lower": "4000004",
+        "block_denominator": "3000003",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          4,
+          4000004,
+          4000012
+        ]
+      ],
+      "one_contraction_period_lower_bound": 5,
+      "distinct_packed_period_lower_bound": 5,
+      "positive_offset_eta": "2",
+      "competing_period_lower_bound": 665,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 138
+        },
+        {
+          "a": 4,
+          "count": 527
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 3000003,
+        "no_expansion_block_upper": "1000008",
+        "no_contraction_block_lower": "4000004",
+        "block_denominator": "3000003",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000008
+        ],
+        [
+          4,
+          4000004,
+          4000012
+        ]
+      ],
+      "one_contraction_period_lower_bound": 5,
+      "distinct_packed_period_lower_bound": 5,
+      "positive_offset_eta": "7",
+      "competing_period_lower_bound": 665,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 138
+        },
+        {
+          "a": 4,
+          "count": 527
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 2,
+        "scaled_denominator": 4000004,
+        "no_expansion_block_upper": "1000012",
+        "no_contraction_block_lower": "5000005",
+        "block_denominator": "4000004",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000012
+        ],
+        [
+          5,
+          5000005,
+          5000018
+        ],
+        [
+          7,
+          7000007,
+          7000009
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "11",
+      "competing_period_lower_bound": 129,
+      "first_unexcluded_reason": "multi-group-length-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 92595
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 2,
+        "scaled_denominator": 4000004,
+        "no_expansion_block_upper": "1000008",
+        "no_contraction_block_lower": "5000005",
+        "block_denominator": "4000004",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000008
+        ],
+        [
+          5,
+          5000005,
+          5000022
+        ]
+      ],
+      "one_contraction_period_lower_bound": 8,
+      "distinct_packed_period_lower_bound": 8,
+      "positive_offset_eta": "7",
+      "competing_period_lower_bound": 577,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 80
+        },
+        {
+          "a": 5,
+          "count": 497
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 5000005,
+        "no_expansion_block_upper": "1000022",
+        "no_contraction_block_lower": "7000007",
+        "block_denominator": "5000005",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000022
+        ],
+        [
+          7,
+          7000007,
+          7000030
+        ],
+        [
+          8,
+          8000008,
+          8000037
+        ],
+        [
+          9,
+          9000009,
+          9000022
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "21",
+      "competing_period_lower_bound": 48,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 11
+        },
+        {
+          "a": 7,
+          "count": 10
+        },
+        {
+          "a": 8,
+          "count": 13
+        },
+        {
+          "a": 9,
+          "count": 14
+        }
+      ],
+      "search_nodes": 16600
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 7,
+        "valuation": 1,
+        "scaled_denominator": 7000007,
+        "no_expansion_block_upper": "5000038",
+        "no_contraction_block_lower": "8000008",
+        "block_denominator": "7000007",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000041
+        ],
+        [
+          2,
+          2000002,
+          2000031
+        ],
+        [
+          5,
+          5000005,
+          5000038
+        ],
+        [
+          8,
+          8000008,
+          8000060
+        ],
+        [
+          11,
+          11000011,
+          11000014
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "40",
+      "competing_period_lower_bound": 29,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 2,
+          "count": 1
+        },
+        {
+          "a": 5,
+          "count": 8
+        },
+        {
+          "a": 8,
+          "count": 16
+        },
+        {
+          "a": 11,
+          "count": 4
+        }
+      ],
+      "search_nodes": 34414
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 3,
+        "scaled_denominator": 8000008,
+        "no_expansion_block_upper": "5000039",
+        "no_contraction_block_lower": "9000009",
+        "block_denominator": "8000008",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000054
+        ],
+        [
+          3,
+          3000003,
+          3000056
+        ],
+        [
+          5,
+          5000005,
+          5000039
+        ],
+        [
+          9,
+          9000009,
+          9000012
+        ],
+        [
+          11,
+          11000011,
+          11000015
+        ]
+      ],
+      "one_contraction_period_lower_bound": 3,
+      "distinct_packed_period_lower_bound": 3,
+      "positive_offset_eta": "53",
+      "competing_period_lower_bound": 27,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 3
+        },
+        {
+          "a": 9,
+          "count": 7
+        },
+        {
+          "a": 11,
+          "count": 17
+        }
+      ],
+      "search_nodes": 13532
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 2,
+        "scaled_denominator": 9000009,
+        "no_expansion_block_upper": "7000060",
+        "no_contraction_block_lower": "10000010",
+        "block_denominator": "9000009",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000038
+        ],
+        [
+          2,
+          2000002,
+          2000050
+        ],
+        [
+          7,
+          7000007,
+          7000060
+        ],
+        [
+          10,
+          10000010,
+          10000023
+        ],
+        [
+          11,
+          11000011,
+          11000062
+        ],
+        [
+          16,
+          16000016,
+          16000030
+        ],
+        [
+          17,
+          17000017,
+          17000028
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "37",
+      "competing_period_lower_bound": 21,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 2,
+          "count": 3
+        },
+        {
+          "a": 7,
+          "count": 2
+        },
+        {
+          "a": 10,
+          "count": 2
+        },
+        {
+          "a": 11,
+          "count": 9
+        },
+        {
+          "a": 16,
+          "count": 3
+        },
+        {
+          "a": 17,
+          "count": 2
+        }
+      ],
+      "search_nodes": 71866
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 6000006,
+        "no_expansion_block_upper": "24000600000576",
+        "no_contraction_block_lower": "42000084000042",
+        "block_denominator": "36000072000036",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          2,
+          2000002,
+          2000044
+        ],
+        [
+          3,
+          3000003,
+          3000009
+        ],
+        [
+          4,
+          4000004,
+          4000096
+        ],
+        [
+          7,
+          7000007,
+          7000032
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "23",
+      "competing_period_lower_bound": 72,
+      "first_unexcluded_reason": "node-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 250001
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 7,
+        "valuation": 1,
+        "scaled_denominator": 7000007,
+        "no_expansion_block_upper": "5000064",
+        "no_contraction_block_lower": "10000010",
+        "block_denominator": "7000007",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000096
+        ],
+        [
+          2,
+          2000002,
+          2000105
+        ],
+        [
+          5,
+          5000005,
+          5000064
+        ],
+        [
+          10,
+          10000010,
+          10000103
+        ],
+        [
+          13,
+          12999942,
+          13000013
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "95",
+      "competing_period_lower_bound": 25,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 5,
+          "count": 14
+        },
+        {
+          "a": 10,
+          "count": 8
+        },
+        {
+          "a": 13,
+          "count": 3
+        }
+      ],
+      "search_nodes": 19860
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 3,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 20000020,
+        "no_expansion_block_upper": "6400019200019200006400",
+        "no_contraction_block_lower": "9200024800022000006400",
+        "block_denominator": "8000024000024000008000",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1001031
+        ],
+        [
+          3,
+          3000003,
+          3000915
+        ],
+        [
+          6,
+          6000006,
+          6001050
+        ],
+        [
+          7,
+          7000007,
+          7001076
+        ],
+        [
+          8,
+          8000008,
+          8000612
+        ],
+        [
+          9,
+          9000009,
+          9000360
+        ],
+        [
+          13,
+          13000013,
+          13000982
+        ],
+        [
+          15,
+          15000015,
+          15000710
+        ],
+        [
+          16,
+          15999944,
+          16000016
+        ],
+        [
+          23,
+          23000016,
+          23000023
+        ],
+        [
+          31,
+          31000031,
+          31000249
+        ],
+        [
+          32,
+          32000032,
+          32000424
+        ],
+        [
+          39,
+          38999653,
+          39000504
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "1030",
+      "competing_period_lower_bound": 6,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 7,
+          "count": 1
+        },
+        {
+          "a": 9,
+          "count": 1
+        },
+        {
+          "a": 31,
+          "count": 1
+        },
+        {
+          "a": 32,
+          "count": 3
+        }
+      ],
+      "search_nodes": 2097
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 3000003,
+        "no_expansion_block_upper": "3000009000006",
+        "no_contraction_block_lower": "12000024000012",
+        "block_denominator": "9000018000009",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          3,
+          3000003,
+          3000006
+        ],
+        [
+          4,
+          4000004,
+          4000018
+        ]
+      ],
+      "one_contraction_period_lower_bound": 5,
+      "distinct_packed_period_lower_bound": 5,
+      "positive_offset_eta": "7/2",
+      "competing_period_lower_bound": 129,
+      "first_unexcluded_reason": "multi-group-length-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 145899
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 3,
+        "prime": 2,
+        "valuation": 2,
+        "scaled_denominator": 4000004,
+        "no_expansion_block_upper": "16000112000240000144",
+        "no_contraction_block_lower": "80000240000240000080",
+        "block_denominator": "64000192000192000064",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          4,
+          4000004,
+          4000012
+        ],
+        [
+          5,
+          5000005,
+          5000012
+        ]
+      ],
+      "one_contraction_period_lower_bound": 8,
+      "distinct_packed_period_lower_bound": 8,
+      "positive_offset_eta": "2",
+      "competing_period_lower_bound": 129,
+      "first_unexcluded_reason": "multi-group-length-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 105063
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 5000005,
+        "no_expansion_block_upper": "3000032",
+        "no_contraction_block_lower": "9000009",
+        "block_denominator": "5000005",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000042
+        ],
+        [
+          3,
+          3000003,
+          3000032
+        ],
+        [
+          9,
+          9000009,
+          9000040
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "41",
+      "competing_period_lower_bound": 129,
+      "first_unexcluded_reason": "multi-group-length-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 178813
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 6000006,
+        "no_expansion_block_upper": "24000312000288",
+        "no_contraction_block_lower": "65999813999964",
+        "block_denominator": "36000072000036",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000033
+        ],
+        [
+          2,
+          2000002,
+          2000052
+        ],
+        [
+          4,
+          4000004,
+          4000048
+        ],
+        [
+          6,
+          5999982,
+          6000006
+        ],
+        [
+          11,
+          11000002,
+          11000011
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "32",
+      "competing_period_lower_bound": 41,
+      "first_unexcluded_reason": "node-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 250001
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 2,
+        "valuation": 3,
+        "scaled_denominator": 8000008,
+        "no_expansion_block_upper": "32000544000512",
+        "no_contraction_block_lower": "119999472000000",
+        "block_denominator": "64000128000064",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000119
+        ],
+        [
+          2,
+          2000002,
+          2000032
+        ],
+        [
+          3,
+          3000001,
+          3000003
+        ],
+        [
+          4,
+          4000004,
+          4000064
+        ],
+        [
+          8,
+          8000000,
+          8000008
+        ],
+        [
+          15,
+          14999934,
+          15000015
+        ]
+      ],
+      "one_contraction_period_lower_bound": 3,
+      "distinct_packed_period_lower_bound": 3,
+      "positive_offset_eta": "118",
+      "competing_period_lower_bound": 32,
+      "first_unexcluded_reason": "node-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 250001
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 10000010,
+        "no_expansion_block_upper": "80001740008100",
+        "no_contraction_block_lower": "130000260000130",
+        "block_denominator": "100000200000100",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000132
+        ],
+        [
+          4,
+          4000004,
+          4000188
+        ],
+        [
+          6,
+          6000006,
+          6000140
+        ],
+        [
+          8,
+          7999994,
+          8000054
+        ],
+        [
+          10,
+          10000010,
+          10000150
+        ],
+        [
+          13,
+          13000013,
+          13000170
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "131",
+      "competing_period_lower_bound": 38,
+      "first_unexcluded_reason": "node-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 250001
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 3,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 12000012,
+        "no_expansion_block_upper": "1440022176040032019296",
+        "no_contraction_block_lower": "2447997551997552002448",
+        "block_denominator": "1728005184005184001728",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000108
+        ],
+        [
+          3,
+          3000003,
+          3000042
+        ],
+        [
+          4,
+          4000004,
+          4000016
+        ],
+        [
+          5,
+          4999962,
+          5000172
+        ],
+        [
+          8,
+          8000004,
+          8000008
+        ],
+        [
+          10,
+          10000010,
+          10000134
+        ],
+        [
+          12,
+          11999988,
+          12000012
+        ],
+        [
+          17,
+          17000017,
+          17000045
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "107",
+      "competing_period_lower_bound": 26,
+      "first_unexcluded_reason": "node-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 250001
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 6,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 20000020,
+        "no_expansion_block_upper": "54400326400816001088000816000326400054400000",
+        "no_contraction_block_lower": "73597497633487783616631119646571563004800000",
+        "block_denominator": "64000384000960001280000960000384000064000000",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000331
+        ],
+        [
+          3,
+          3000003,
+          3000762
+        ],
+        [
+          5,
+          5000005,
+          5000625
+        ],
+        [
+          6,
+          6000006,
+          6000358
+        ],
+        [
+          8,
+          8000008,
+          8000320
+        ],
+        [
+          9,
+          9000009,
+          9000503
+        ],
+        [
+          10,
+          10000010,
+          10000200
+        ],
+        [
+          12,
+          12000012,
+          12000520
+        ],
+        [
+          13,
+          13000013,
+          13000578
+        ],
+        [
+          14,
+          14000014,
+          14000646
+        ],
+        [
+          15,
+          15000000,
+          15000015
+        ],
+        [
+          17,
+          16999994,
+          17000017
+        ],
+        [
+          20,
+          19999860,
+          20000020
+        ],
+        [
+          23,
+          23000023,
+          23000651
+        ]
+      ],
+      "one_contraction_period_lower_bound": 3,
+      "distinct_packed_period_lower_bound": 3,
+      "positive_offset_eta": "330",
+      "competing_period_lower_bound": 15,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 5,
+          "count": 1
+        },
+        {
+          "a": 13,
+          "count": 1
+        },
+        {
+          "a": 23,
+          "count": 13
+        }
+      ],
+      "search_nodes": 15447
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 3,
+        "prime": 11,
+        "valuation": 1,
+        "scaled_denominator": 11000011,
+        "no_expansion_block_upper": "1089049005574992527076",
+        "no_contraction_block_lower": "1451998547998548001452",
+        "block_denominator": "1331003993003993001331",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000029
+        ],
+        [
+          2,
+          2000002,
+          2000067
+        ],
+        [
+          3,
+          3000003,
+          3000202
+        ],
+        [
+          4,
+          4000004,
+          4000122
+        ],
+        [
+          5,
+          5000005,
+          5000182
+        ],
+        [
+          7,
+          7000007,
+          7000166
+        ],
+        [
+          9,
+          8999948,
+          9000009
+        ],
+        [
+          11,
+          10999989,
+          11000242
+        ],
+        [
+          12,
+          12000012,
+          12000141
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "199/3",
+      "competing_period_lower_bound": 19,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 7,
+          "count": 2
+        },
+        {
+          "a": 9,
+          "count": 2
+        },
+        {
+          "a": 12,
+          "count": 15
+        }
+      ],
+      "search_nodes": 4437
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 13,
+        "valuation": 1,
+        "scaled_denominator": 13000013,
+        "no_expansion_block_upper": "8000195",
+        "no_contraction_block_lower": "16000016",
+        "block_denominator": "13000013",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000043
+        ],
+        [
+          2,
+          2000002,
+          2000245
+        ],
+        [
+          5,
+          5000005,
+          5000139
+        ],
+        [
+          6,
+          6000006,
+          6000121
+        ],
+        [
+          7,
+          7000007,
+          7000164
+        ],
+        [
+          8,
+          7999981,
+          8000195
+        ],
+        [
+          16,
+          16000016,
+          16000219
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "243/2",
+      "competing_period_lower_bound": 34,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 6,
+          "count": 1
+        },
+        {
+          "a": 7,
+          "count": 4
+        },
+        {
+          "a": 16,
+          "count": 28
+        }
+      ],
+      "search_nodes": 70234
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 4,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 15000015,
+        "no_expansion_block_upper": "47250189000283500189000047250",
+        "no_contraction_block_lower": "97875391500587250391500097875",
+        "block_denominator": "50625202500303750202500050625",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          3,
+          3000003,
+          3000273
+        ],
+        [
+          4,
+          4000004,
+          4000165
+        ],
+        [
+          5,
+          5000005,
+          5000365
+        ],
+        [
+          6,
+          6000006,
+          6000033
+        ],
+        [
+          7,
+          7000007,
+          7000299
+        ],
+        [
+          11,
+          11000011,
+          11000125
+        ],
+        [
+          12,
+          11999919,
+          12000012
+        ],
+        [
+          14,
+          13999988,
+          14000014
+        ],
+        [
+          29,
+          29000029,
+          29000111
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "90",
+      "competing_period_lower_bound": 12,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 3,
+          "count": 1
+        },
+        {
+          "a": 11,
+          "count": 4
+        },
+        {
+          "a": 12,
+          "count": 2
+        },
+        {
+          "a": 29,
+          "count": 5
+        }
+      ],
+      "search_nodes": 28225
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 2,
+        "prime": 2,
+        "valuation": 4,
+        "scaled_denominator": 16000016,
+        "no_expansion_block_upper": "208000416000208",
+        "no_contraction_block_lower": "367996016006048",
+        "block_denominator": "256000512000256",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000437
+        ],
+        [
+          2,
+          1999992,
+          2000284
+        ],
+        [
+          3,
+          3000003,
+          3000321
+        ],
+        [
+          5,
+          5000005,
+          5000304
+        ],
+        [
+          6,
+          6000006,
+          6000154
+        ],
+        [
+          7,
+          7000007,
+          7000408
+        ],
+        [
+          10,
+          9999972,
+          10000306
+        ],
+        [
+          13,
+          12999911,
+          13000013
+        ],
+        [
+          16,
+          15999856,
+          16000016
+        ],
+        [
+          23,
+          22999958,
+          23000023
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "436",
+      "competing_period_lower_bound": 13,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 5,
+          "count": 2
+        },
+        {
+          "a": 10,
+          "count": 2
+        },
+        {
+          "a": 23,
+          "count": 9
+        }
+      ],
+      "search_nodes": 10449
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 5000005,
+        "no_expansion_block_upper": "4000004",
+        "no_contraction_block_lower": "7000007",
+        "block_denominator": "5000005",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          2,
+          2000002,
+          2000021
+        ],
+        [
+          3,
+          3000003,
+          3000042
+        ],
+        [
+          4,
+          3999993,
+          4000004
+        ],
+        [
+          7,
+          7000007,
+          7000035
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "13",
+      "competing_period_lower_bound": 48,
+      "first_unexcluded_reason": "node-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 250001
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 2,
+        "scaled_denominator": 9000009,
+        "no_expansion_block_upper": "8000008",
+        "no_contraction_block_lower": "11000011",
+        "block_denominator": "9000009",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          2,
+          2000002,
+          2000019
+        ],
+        [
+          4,
+          4000004,
+          4000073
+        ],
+        [
+          5,
+          5000005,
+          5000112
+        ],
+        [
+          7,
+          7000006,
+          7000007
+        ],
+        [
+          8,
+          7999978,
+          8000008
+        ],
+        [
+          11,
+          11000011,
+          11000099
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "107/5",
+      "competing_period_lower_bound": 28,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 4,
+          "count": 1
+        },
+        {
+          "a": 5,
+          "count": 2
+        },
+        {
+          "a": 7,
+          "count": 6
+        },
+        {
+          "a": 8,
+          "count": 1
+        },
+        {
+          "a": 11,
+          "count": 18
+        }
+      ],
+      "search_nodes": 54060
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 3000003,
+        "no_expansion_block_upper": "1000002",
+        "no_contraction_block_lower": "4000004",
+        "block_denominator": "3000003",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000002
+        ],
+        [
+          4,
+          4000004,
+          4000027
+        ]
+      ],
+      "one_contraction_period_lower_bound": 5,
+      "distinct_packed_period_lower_bound": 5,
+      "positive_offset_eta": "23/4",
+      "competing_period_lower_bound": 665,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 138
+        },
+        {
+          "a": 4,
+          "count": 527
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 17,
+        "valuation": 1,
+        "scaled_denominator": 17000017,
+        "no_expansion_block_upper": "15000548",
+        "no_contraction_block_lower": "21000021",
+        "block_denominator": "17000017",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          2,
+          2000002,
+          2000071
+        ],
+        [
+          3,
+          3000003,
+          3000086
+        ],
+        [
+          4,
+          4000004,
+          4000529
+        ],
+        [
+          5,
+          5000005,
+          5000112
+        ],
+        [
+          7,
+          7000006,
+          7000385
+        ],
+        [
+          8,
+          8000008,
+          8000283
+        ],
+        [
+          12,
+          12000012,
+          12000440
+        ],
+        [
+          14,
+          13999855,
+          14000014
+        ],
+        [
+          15,
+          14999888,
+          15000548
+        ],
+        [
+          21,
+          21000021,
+          21000272
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "525/4",
+      "competing_period_lower_bound": 16,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 15,
+          "count": 1
+        },
+        {
+          "a": 21,
+          "count": 14
+        }
+      ],
+      "search_nodes": 11355
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 19,
+        "valuation": 1,
+        "scaled_denominator": 19000019,
+        "no_expansion_block_upper": "16000246",
+        "no_contraction_block_lower": "22000022",
+        "block_denominator": "19000019",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          2,
+          2000002,
+          2000358
+        ],
+        [
+          3,
+          3000003,
+          3000697
+        ],
+        [
+          4,
+          4000004,
+          4000481
+        ],
+        [
+          5,
+          4999972,
+          5000253
+        ],
+        [
+          8,
+          8000008,
+          8000366
+        ],
+        [
+          9,
+          9000009,
+          9000534
+        ],
+        [
+          13,
+          13000004,
+          13000320
+        ],
+        [
+          16,
+          16000016,
+          16000246
+        ],
+        [
+          22,
+          22000022,
+          22000228
+        ]
+      ],
+      "one_contraction_period_lower_bound": 3,
+      "distinct_packed_period_lower_bound": 3,
+      "positive_offset_eta": "694/3",
+      "competing_period_lower_bound": 30,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 4,
+          "count": 1
+        },
+        {
+          "a": 9,
+          "count": 1
+        },
+        {
+          "a": 13,
+          "count": 1
+        },
+        {
+          "a": 16,
+          "count": 4
+        },
+        {
+          "a": 22,
+          "count": 23
+        }
+      ],
+      "search_nodes": 50331
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 23,
+        "valuation": 1,
+        "scaled_denominator": 23000023,
+        "no_expansion_block_upper": "21000146",
+        "no_contraction_block_lower": "26000026",
+        "block_denominator": "23000023",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          2,
+          2000002,
+          2000379
+        ],
+        [
+          4,
+          4000004,
+          4000373
+        ],
+        [
+          7,
+          7000007,
+          7000300
+        ],
+        [
+          8,
+          8000008,
+          8000055
+        ],
+        [
+          10,
+          9999919,
+          10000044
+        ],
+        [
+          12,
+          12000012,
+          12000834
+        ],
+        [
+          14,
+          14000014,
+          14000477
+        ],
+        [
+          15,
+          15000015,
+          15000852
+        ],
+        [
+          18,
+          18000018,
+          18000635
+        ],
+        [
+          21,
+          21000021,
+          21000146
+        ],
+        [
+          26,
+          26000026,
+          26000552
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "377/2",
+      "competing_period_lower_bound": 31,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 14,
+          "count": 2
+        },
+        {
+          "a": 21,
+          "count": 12
+        },
+        {
+          "a": 26,
+          "count": 17
+        }
+      ],
+      "search_nodes": 201123
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 7,
+        "prime": 2,
+        "valuation": 3,
+        "scaled_denominator": 8000008,
+        "no_expansion_block_upper": "262155272395687878994919459876298684135544979456",
+        "no_contraction_block_lower": "2359312515121545298575442575409545232515074359296",
+        "block_denominator": "2097166680108040265400393400364040206680066097152",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000001
+        ],
+        [
+          8,
+          8000008,
+          8000056
+        ],
+        [
+          9,
+          9000009,
+          9000024
+        ]
+      ],
+      "one_contraction_period_lower_bound": 19,
+      "distinct_packed_period_lower_bound": 19,
+      "positive_offset_eta": "6",
+      "competing_period_lower_bound": 129,
+      "first_unexcluded_reason": "multi-group-length-cap",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 49636
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 2,
+        "scaled_denominator": 9000009,
+        "no_expansion_block_upper": "1000032",
+        "no_contraction_block_lower": "10000010",
+        "block_denominator": "9000009",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000032
+        ],
+        [
+          10,
+          10000010,
+          10000026
+        ]
+      ],
+      "one_contraction_period_lower_bound": 22,
+      "distinct_packed_period_lower_bound": 22,
+      "positive_offset_eta": "31",
+      "competing_period_lower_bound": 1049,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 48
+        },
+        {
+          "a": 10,
+          "count": 1001
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 1,
+        "scaled_denominator": 3000003,
+        "no_expansion_block_upper": "1000006",
+        "no_contraction_block_lower": "4000004",
+        "block_denominator": "3000003",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000006
+        ],
+        [
+          4,
+          4000004,
+          4000005
+        ]
+      ],
+      "one_contraction_period_lower_bound": 5,
+      "distinct_packed_period_lower_bound": 5,
+      "positive_offset_eta": "5",
+      "competing_period_lower_bound": 665,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 138
+        },
+        {
+          "a": 4,
+          "count": 527
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 2,
+        "scaled_denominator": 4000004,
+        "no_expansion_block_upper": "1000011",
+        "no_contraction_block_lower": "5000005",
+        "block_denominator": "4000004",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000011
+        ],
+        [
+          5,
+          5000005,
+          5000006
+        ]
+      ],
+      "one_contraction_period_lower_bound": 8,
+      "distinct_packed_period_lower_bound": 8,
+      "positive_offset_eta": "10",
+      "competing_period_lower_bound": 1493,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 207
+        },
+        {
+          "a": 5,
+          "count": 1286
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 2,
+        "scaled_denominator": 9000009,
+        "no_expansion_block_upper": "1000036",
+        "no_contraction_block_lower": "10000010",
+        "block_denominator": "9000009",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000036
+        ],
+        [
+          10,
+          10000010,
+          10000015
+        ]
+      ],
+      "one_contraction_period_lower_bound": 22,
+      "distinct_packed_period_lower_bound": 22,
+      "positive_offset_eta": "35",
+      "competing_period_lower_bound": 1049,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 48
+        },
+        {
+          "a": 10,
+          "count": 1001
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 3,
+        "scaled_denominator": 27000027,
+        "no_expansion_block_upper": "1000351",
+        "no_contraction_block_lower": "28000028",
+        "block_denominator": "27000027",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000351
+        ],
+        [
+          28,
+          28000028,
+          28000051
+        ]
+      ],
+      "one_contraction_period_lower_bound": 92,
+      "distinct_packed_period_lower_bound": 92,
+      "positive_offset_eta": "350",
+      "competing_period_lower_bound": 733,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 8
+        },
+        {
+          "a": 28,
+          "count": 725
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 4,
+        "scaled_denominator": 81000081,
+        "no_expansion_block_upper": "1003240",
+        "no_contraction_block_lower": "82000082",
+        "block_denominator": "81000081",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1003240
+        ],
+        [
+          82,
+          82000082,
+          82000159
+        ]
+      ],
+      "one_contraction_period_lower_bound": 359,
+      "distinct_packed_period_lower_bound": 359,
+      "positive_offset_eta": "3239",
+      "competing_period_lower_bound": 359,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 82,
+          "count": 358
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 5,
+        "scaled_denominator": 243000243,
+        "no_expansion_block_upper": "1029403",
+        "no_contraction_block_lower": "244000244",
+        "block_denominator": "243000243",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1029403
+        ],
+        [
+          244,
+          244000244,
+          244000483
+        ]
+      ],
+      "one_contraction_period_lower_bound": 1332,
+      "distinct_packed_period_lower_bound": 1332,
+      "positive_offset_eta": "29402",
+      "competing_period_lower_bound": 1332,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 244,
+          "count": 1331
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 6,
+        "scaled_denominator": 729000729,
+        "no_expansion_block_upper": "1265356",
+        "no_contraction_block_lower": "730000730",
+        "block_denominator": "729000729",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1265356
+        ],
+        [
+          730,
+          730000730,
+          730001455
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4635,
+      "distinct_packed_period_lower_bound": 4635,
+      "positive_offset_eta": "265355",
+      "competing_period_lower_bound": 4635,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 730,
+          "count": 4634
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 7,
+        "scaled_denominator": 2187002187,
+        "no_expansion_block_upper": "3390391",
+        "no_contraction_block_lower": "2188002188",
+        "block_denominator": "2187002187",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          3390391
+        ],
+        [
+          2188,
+          2188002188,
+          2188004371
+        ]
+      ],
+      "one_contraction_period_lower_bound": 14122,
+      "distinct_packed_period_lower_bound": 14123,
+      "positive_offset_eta": "2390390",
+      "competing_period_lower_bound": 14123,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 2188,
+          "count": 14122
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 8,
+        "scaled_denominator": 6561006561,
+        "no_expansion_block_upper": "22520080",
+        "no_contraction_block_lower": "6562006562",
+        "block_denominator": "6561006561",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          22520080
+        ],
+        [
+          6562,
+          6562006562,
+          6562013119
+        ]
+      ],
+      "one_contraction_period_lower_bound": 36992,
+      "distinct_packed_period_lower_bound": 36995,
+      "positive_offset_eta": "21520079",
+      "competing_period_lower_bound": 36995,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 6562,
+          "count": 36994
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 9,
+        "scaled_denominator": 19683019683,
+        "no_expansion_block_upper": "194700403",
+        "no_contraction_block_lower": "19684019684",
+        "block_denominator": "19683019683",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          194700403
+        ],
+        [
+          19684,
+          19684019684,
+          19684039363
+        ]
+      ],
+      "one_contraction_period_lower_bound": 50001,
+      "distinct_packed_period_lower_bound": 50001,
+      "positive_offset_eta": "193700402",
+      "competing_period_lower_bound": 50001,
+      "first_unexcluded_reason": "period-cap",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 0
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 10,
+        "scaled_denominator": 59049059049,
+        "no_expansion_block_upper": "1744362676",
+        "no_contraction_block_lower": "59050059050",
+        "block_denominator": "59049059049",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1744362676
+        ],
+        [
+          59050,
+          59050059050,
+          59050118095
+        ]
+      ],
+      "one_contraction_period_lower_bound": 50001,
+      "distinct_packed_period_lower_bound": 50001,
+      "positive_offset_eta": "1743362675",
+      "competing_period_lower_bound": 50001,
+      "first_unexcluded_reason": "period-cap",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": null,
+      "search_nodes": 0
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 2,
+        "scaled_denominator": 4000004,
+        "no_expansion_block_upper": "1000002",
+        "no_contraction_block_lower": "5000005",
+        "block_denominator": "4000004",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000002
+        ],
+        [
+          5,
+          5000005,
+          5000008
+        ]
+      ],
+      "one_contraction_period_lower_bound": 8,
+      "distinct_packed_period_lower_bound": 8,
+      "positive_offset_eta": "1",
+      "competing_period_lower_bound": 1493,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 207
+        },
+        {
+          "a": 5,
+          "count": 1286
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 3,
+        "scaled_denominator": 8000008,
+        "no_expansion_block_upper": "1000006",
+        "no_contraction_block_lower": "9000009",
+        "block_denominator": "8000008",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000006
+        ],
+        [
+          9,
+          9000009,
+          9000016
+        ]
+      ],
+      "one_contraction_period_lower_bound": 19,
+      "distinct_packed_period_lower_bound": 19,
+      "positive_offset_eta": "5",
+      "competing_period_lower_bound": 1567,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 84
+        },
+        {
+          "a": 9,
+          "count": 1483
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 4,
+        "scaled_denominator": 16000016,
+        "no_expansion_block_upper": "1000014",
+        "no_contraction_block_lower": "17000017",
+        "block_denominator": "16000016",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000014
+        ],
+        [
+          17,
+          17000017,
+          17000032
+        ]
+      ],
+      "one_contraction_period_lower_bound": 47,
+      "distinct_packed_period_lower_bound": 47,
+      "positive_offset_eta": "13",
+      "competing_period_lower_bound": 701,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 15
+        },
+        {
+          "a": 17,
+          "count": 686
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 5,
+        "scaled_denominator": 32000032,
+        "no_expansion_block_upper": "1000030",
+        "no_contraction_block_lower": "33000033",
+        "block_denominator": "32000032",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000030
+        ],
+        [
+          33,
+          33000033,
+          33000064
+        ]
+      ],
+      "one_contraction_period_lower_bound": 114,
+      "distinct_packed_period_lower_bound": 114,
+      "positive_offset_eta": "29",
+      "competing_period_lower_bound": 909,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 8
+        },
+        {
+          "a": 33,
+          "count": 901
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 6,
+        "scaled_denominator": 64000064,
+        "no_expansion_block_upper": "1000062",
+        "no_contraction_block_lower": "65000065",
+        "block_denominator": "64000064",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000062
+        ],
+        [
+          65,
+          65000065,
+          65000128
+        ]
+      ],
+      "one_contraction_period_lower_bound": 270,
+      "distinct_packed_period_lower_bound": 270,
+      "positive_offset_eta": "61",
+      "competing_period_lower_bound": 2423,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 9
+        },
+        {
+          "a": 65,
+          "count": 2414
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 7,
+        "scaled_denominator": 128000128,
+        "no_expansion_block_upper": "1000126",
+        "no_contraction_block_lower": "129000129",
+        "block_denominator": "128000128",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000126
+        ],
+        [
+          129,
+          129000129,
+          129000256
+        ]
+      ],
+      "one_contraction_period_lower_bound": 625,
+      "distinct_packed_period_lower_bound": 625,
+      "positive_offset_eta": "125",
+      "competing_period_lower_bound": 3122,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 5
+        },
+        {
+          "a": 129,
+          "count": 3117
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 8,
+        "scaled_denominator": 256000256,
+        "no_expansion_block_upper": "1000254",
+        "no_contraction_block_lower": "257000257",
+        "block_denominator": "256000256",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000254
+        ],
+        [
+          257,
+          257000257,
+          257000512
+        ]
+      ],
+      "one_contraction_period_lower_bound": 1423,
+      "distinct_packed_period_lower_bound": 1423,
+      "positive_offset_eta": "253",
+      "competing_period_lower_bound": 1423,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 257,
+          "count": 1422
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 9,
+        "scaled_denominator": 512000512,
+        "no_expansion_block_upper": "1000510",
+        "no_contraction_block_lower": "513000513",
+        "block_denominator": "512000512",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000510
+        ],
+        [
+          513,
+          513000513,
+          513001024
+        ]
+      ],
+      "one_contraction_period_lower_bound": 3197,
+      "distinct_packed_period_lower_bound": 3197,
+      "positive_offset_eta": "509",
+      "competing_period_lower_bound": 3197,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 513,
+          "count": 3196
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 10,
+        "scaled_denominator": 1024001024,
+        "no_expansion_block_upper": "1001022",
+        "no_contraction_block_lower": "1025001025",
+        "block_denominator": "1024001024",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1001022
+        ],
+        [
+          1025,
+          1025001025,
+          1025002048
+        ]
+      ],
+      "one_contraction_period_lower_bound": 7094,
+      "distinct_packed_period_lower_bound": 7095,
+      "positive_offset_eta": "1021",
+      "competing_period_lower_bound": 7095,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 1
+        },
+        {
+          "a": 1025,
+          "count": 7094
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 1,
+        "scaled_denominator": 6000006,
+        "no_expansion_block_upper": "1000004",
+        "no_contraction_block_lower": "7000007",
+        "block_denominator": "6000006",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000004
+        ],
+        [
+          7,
+          7000007,
+          7000012
+        ]
+      ],
+      "one_contraction_period_lower_bound": 13,
+      "distinct_packed_period_lower_bound": 13,
+      "positive_offset_eta": "3",
+      "competing_period_lower_bound": 972,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 77
+        },
+        {
+          "a": 7,
+          "count": 895
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 3,
+        "valuation": 2,
+        "scaled_denominator": 9000009,
+        "no_expansion_block_upper": "1000027",
+        "no_contraction_block_lower": "10000010",
+        "block_denominator": "9000009",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000027
+        ],
+        [
+          10,
+          10000010,
+          10000016
+        ],
+        [
+          19,
+          19000019,
+          19000021
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "26",
+      "competing_period_lower_bound": 97,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 22
+        },
+        {
+          "a": 10,
+          "count": 12
+        },
+        {
+          "a": 19,
+          "count": 63
+        }
+      ],
+      "search_nodes": 59058
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 13,
+        "valuation": 1,
+        "scaled_denominator": 13000013,
+        "no_expansion_block_upper": "1000012",
+        "no_contraction_block_lower": "14000014",
+        "block_denominator": "13000013",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000012
+        ],
+        [
+          14,
+          14000014,
+          14000026
+        ]
+      ],
+      "one_contraction_period_lower_bound": 36,
+      "distinct_packed_period_lower_bound": 36,
+      "positive_offset_eta": "11",
+      "competing_period_lower_bound": 3383,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 95
+        },
+        {
+          "a": 14,
+          "count": 3288
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 4,
+        "scaled_denominator": 16000016,
+        "no_expansion_block_upper": "1000126",
+        "no_contraction_block_lower": "17000017",
+        "block_denominator": "16000016",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000126
+        ],
+        [
+          17,
+          17000017,
+          17000032
+        ]
+      ],
+      "one_contraction_period_lower_bound": 47,
+      "distinct_packed_period_lower_bound": 47,
+      "positive_offset_eta": "125",
+      "competing_period_lower_bound": 701,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 15
+        },
+        {
+          "a": 17,
+          "count": 686
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 5,
+        "valuation": 1,
+        "scaled_denominator": 5000005,
+        "no_expansion_block_upper": "3000010",
+        "no_contraction_block_lower": "9000009",
+        "block_denominator": "5000005",
+        "noncontracting_sccs_simple": true
+      },
+      "groups": [
+        [
+          3,
+          3000003,
+          3000010
+        ],
+        [
+          9,
+          9000009,
+          9000011
+        ]
+      ],
+      "one_contraction_period_lower_bound": 2,
+      "distinct_packed_period_lower_bound": 2,
+      "positive_offset_eta": "7/3",
+      "competing_period_lower_bound": 1299,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 50000,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 3,
+          "count": 695
+        },
+        {
+          "a": 9,
+          "count": 604
+        }
+      ],
+      "search_nodes": 1
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 7,
+        "valuation": 1,
+        "scaled_denominator": 7000007,
+        "no_expansion_block_upper": "1000020",
+        "no_contraction_block_lower": "8000008",
+        "block_denominator": "7000007",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000020
+        ],
+        [
+          8,
+          8000008,
+          8000014
+        ],
+        [
+          15,
+          15000015,
+          15000019
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "19",
+      "competing_period_lower_bound": 113,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 13
+        },
+        {
+          "a": 8,
+          "count": 81
+        },
+        {
+          "a": 15,
+          "count": 19
+        }
+      ],
+      "search_nodes": 94984
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 3,
+        "scaled_denominator": 8000008,
+        "no_expansion_block_upper": "1000024",
+        "no_contraction_block_lower": "9000009",
+        "block_denominator": "8000008",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000024
+        ],
+        [
+          9,
+          9000009,
+          9000014
+        ],
+        [
+          17,
+          17000017,
+          17000018
+        ]
+      ],
+      "one_contraction_period_lower_bound": 4,
+      "distinct_packed_period_lower_bound": 4,
+      "positive_offset_eta": "23",
+      "competing_period_lower_bound": 82,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 18
+        },
+        {
+          "a": 9,
+          "count": 17
+        },
+        {
+          "a": 17,
+          "count": 47
+        }
+      ],
+      "search_nodes": 36616
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "N": 1000001,
+      "mix": {
+        "N": 1000001,
+        "block_length": 1,
+        "prime": 2,
+        "valuation": 4,
+        "scaled_denominator": 16000016,
+        "no_expansion_block_upper": "1000128",
+        "no_contraction_block_lower": "17000017",
+        "block_denominator": "16000016",
+        "noncontracting_sccs_simple": false
+      },
+      "groups": [
+        [
+          1,
+          1000001,
+          1000128
+        ],
+        [
+          17,
+          17000017,
+          17000031
+        ],
+        [
+          33,
+          33000033,
+          33000041
+        ]
+      ],
+      "one_contraction_period_lower_bound": 5,
+      "distinct_packed_period_lower_bound": 5,
+      "positive_offset_eta": "127",
+      "competing_period_lower_bound": 120,
+      "first_unexcluded_reason": "necessary-histogram",
+      "histogram_period_cap": 128,
+      "candidate_histogram_not_cycle": [
+        {
+          "a": 1,
+          "count": 22
+        },
+        {
+          "a": 17,
+          "count": 15
+        },
+        {
+          "a": 33,
+          "count": 83
+        }
+      ],
+      "search_nodes": 102407
+    }
+  ]
+}

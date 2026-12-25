@@ -1,0 +1,609 @@
+{
+  "systems": 60,
+  "bound": 1000000,
+  "limit": 100000,
+  "unresolved": 0,
+  "max_first_discharge": 9842,
+  "rows": [
+    {
+      "id": 0,
+      "name": "Classical Collatz (ordinary)",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 287,
+      "witness": 626331
+    },
+    {
+      "id": 1,
+      "name": "Ternary seven-cycle",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 202,
+      "witness": 56938
+    },
+    {
+      "id": 2,
+      "name": "Sierpi\u0144ski triangle",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 19,
+      "witness": 199009
+    },
+    {
+      "id": 3,
+      "name": "Koch curve",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 59,
+      "witness": 382006
+    },
+    {
+      "id": 4,
+      "name": "Cantor dust",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 32,
+      "witness": 590150
+    },
+    {
+      "id": 5,
+      "name": "Vicsek fractal",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 130,
+      "witness": 982716
+    },
+    {
+      "id": 6,
+      "name": "Hexaflake",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 28,
+      "witness": 296328
+    },
+    {
+      "id": 7,
+      "name": "Sierpi\u0144ski carpet",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 17,
+      "witness": 316661
+    },
+    {
+      "id": 8,
+      "name": "Three-of-four Cantor product",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 52,
+      "witness": 739490
+    },
+    {
+      "id": 9,
+      "name": "Pentaflake",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 17,
+      "witness": 383546
+    },
+    {
+      "id": 10,
+      "name": "Gosper curve",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 24,
+      "witness": 960812
+    },
+    {
+      "id": 11,
+      "name": "Menger sponge",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 30,
+      "witness": 252825
+    },
+    {
+      "id": 12,
+      "name": "Terdragon",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 26,
+      "witness": 492061
+    },
+    {
+      "id": 13,
+      "name": "Hilbert curve",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 15,
+      "witness": 589817
+    },
+    {
+      "id": 14,
+      "name": "Sierpi\u0144ski pentagon",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 25,
+      "witness": 307131
+    },
+    {
+      "id": 15,
+      "name": "Sierpi\u0144ski hexagon",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 20,
+      "witness": 551061
+    },
+    {
+      "id": 16,
+      "name": "Minkowski sausage",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 12,
+      "witness": 636647
+    },
+    {
+      "id": 17,
+      "name": "Two-by-five Cantor product",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 15,
+      "witness": 331581
+    },
+    {
+      "id": 18,
+      "name": "Three-by-four Cantor product",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 8,
+      "witness": 95380
+    },
+    {
+      "id": 19,
+      "name": "Four-by-five Cantor product",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 10,
+      "witness": 10
+    },
+    {
+      "id": 20,
+      "name": "Eleven-of-thirteen Cantor set",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 8,
+      "witness": 805126
+    },
+    {
+      "id": 21,
+      "name": "Thirteen-of-fifteen Cantor set",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 7,
+      "witness": 247461
+    },
+    {
+      "id": 22,
+      "name": "Three-by-five Cantor product",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 15,
+      "witness": 198637
+    },
+    {
+      "id": 23,
+      "name": "Four-by-four Cantor product",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 11,
+      "witness": 908151
+    },
+    {
+      "id": 24,
+      "name": "Quadratic Koch",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 23,
+      "witness": 671861
+    },
+    {
+      "id": 25,
+      "name": "Revised Peano",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 11,
+      "witness": 354250
+    },
+    {
+      "id": 26,
+      "name": "Revised Sierpi\u0144ski arrowhead",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 24,
+      "witness": 783976
+    },
+    {
+      "id": 27,
+      "name": "17-of-35 Cantor",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 10,
+      "witness": 609366
+    },
+    {
+      "id": 28,
+      "name": "19-of-39 Cantor",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 8,
+      "witness": 2
+    },
+    {
+      "id": 29,
+      "name": "23-of-47 Cantor",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 8,
+      "witness": 93105
+    },
+    {
+      "id": 30,
+      "name": "Hilbert octant",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 8,
+      "witness": 262129
+    },
+    {
+      "id": 31,
+      "name": "Vicsek corners and center",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 23,
+      "witness": 367341
+    },
+    {
+      "id": 32,
+      "name": "Ternary Cantor endpoints",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 201,
+      "witness": 431070
+    },
+    {
+      "id": 33,
+      "name": "Binary Sierpinski triangle",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 13,
+      "witness": 278527
+    },
+    {
+      "id": 34,
+      "name": "Deleted cells d=2",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 7,
+      "witness": 531436
+    },
+    {
+      "id": 35,
+      "name": "Deleted cells d=3",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 10,
+      "witness": 5659
+    },
+    {
+      "id": 36,
+      "name": "Deleted cells d=4",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 18,
+      "witness": 23722
+    },
+    {
+      "id": 37,
+      "name": "Deleted cells d=5",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 41,
+      "witness": 325
+    },
+    {
+      "id": 38,
+      "name": "Deleted cells d=6",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 122,
+      "witness": 973
+    },
+    {
+      "id": 39,
+      "name": "Deleted cells d=7",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 365,
+      "witness": 2917
+    },
+    {
+      "id": 40,
+      "name": "Deleted cells d=8",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 1094,
+      "witness": 8749
+    },
+    {
+      "id": 41,
+      "name": "Deleted cells d=9",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 3281,
+      "witness": 26245
+    },
+    {
+      "id": 42,
+      "name": "Deleted cells d=10",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 9842,
+      "witness": 78733
+    },
+    {
+      "id": 43,
+      "name": "Thue-Morse d=2",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 36,
+      "witness": 134346
+    },
+    {
+      "id": 44,
+      "name": "Thue-Morse d=3",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 24,
+      "witness": 531180
+    },
+    {
+      "id": 45,
+      "name": "Thue-Morse d=4",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 22,
+      "witness": 124077
+    },
+    {
+      "id": 46,
+      "name": "Thue-Morse d=5",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 18,
+      "witness": 154222
+    },
+    {
+      "id": 47,
+      "name": "Thue-Morse d=6",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 20,
+      "witness": 334035
+    },
+    {
+      "id": 48,
+      "name": "Thue-Morse d=7",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 21,
+      "witness": 45721
+    },
+    {
+      "id": 49,
+      "name": "Thue-Morse d=8",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 26,
+      "witness": 186052
+    },
+    {
+      "id": 50,
+      "name": "Thue-Morse d=9",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 31,
+      "witness": 764941
+    },
+    {
+      "id": 51,
+      "name": "Thue-Morse d=10",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 36,
+      "witness": 65488
+    },
+    {
+      "id": 52,
+      "name": "Bedford-McMullen carpet",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 56,
+      "witness": 919909
+    },
+    {
+      "id": 53,
+      "name": "Pascal cells modulo 3",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 57,
+      "witness": 792166
+    },
+    {
+      "id": 54,
+      "name": "Fibonacci-word curve",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 15,
+      "witness": 652375
+    },
+    {
+      "id": 55,
+      "name": "Paperfolding dragon",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 20,
+      "witness": 601205
+    },
+    {
+      "id": 56,
+      "name": "Vicsek cross adjacency",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 52,
+      "witness": 7812
+    },
+    {
+      "id": 57,
+      "name": "Rauzy substitution",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 25,
+      "witness": 607120
+    },
+    {
+      "id": 58,
+      "name": "Sierpinski tetrahedron omitted-corner weights",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 35,
+      "witness": 488511
+    },
+    {
+      "id": 59,
+      "name": "Koch turns at two scales",
+      "bound": 1000000,
+      "limit": 100000,
+      "unresolved": 0,
+      "unresolved_examples": [],
+      "max_first_discharge": 12,
+      "witness": 282290
+    }
+  ]
+}
