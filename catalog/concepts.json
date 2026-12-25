@@ -18,7 +18,7 @@
     {
       "id": "gfg",
       "title": "Generalized functional-graph convergence and pressure",
-      "papers": 0,
+      "papers": 18,
       "prs": 5,
       "desc": "GFGCF and the record-growth program: directed orbit graphs, finite and pointwise survivor obstructions, pressure, packing, cycle strips, arithmetic lifting and entropy. Global positive-integer convergence remains open."
     },
@@ -47,13 +47,13 @@
       "id": "formal",
       "title": "Formal mathematics and composable proof infrastructure",
       "papers": 3,
-      "prs": 27,
+      "prs": 28,
       "desc": "LemmaPilot, LemmaLib, Lean/Mathlib/CSLib interfaces, reproducibility, problem reduction, checkers, proof credit and research governance."
     },
     {
       "id": "yang-mills",
       "title": "Yang–Mills and constructive gauge theory",
-      "papers": 0,
+      "papers": 1,
       "prs": 10,
       "desc": "Wilson lattice, conditional transfer/localization, physical-scale block contraction, Laplace/Fourier spectral criteria, twists and midpoint free energy. Uniform interacting bounds and continuum reconstruction remain open."
     },
@@ -275,6 +275,12 @@
       "archivedPath": "papers/collatz-four-block-progression-rigidity/manuscript.md"
     },
     {
+      "slug": "collatz-fractal-atlas-survivor-entropy-coupling",
+      "category": "fractal",
+      "url": "https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling",
+      "archivedPath": "research/fractal-atlas-phase2/paper.md"
+    },
+    {
       "slug": "collatz-fractal-energy-first-descent",
       "category": "collatz",
       "url": "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent",
@@ -423,6 +429,114 @@
       "category": "ai",
       "url": "https://sci-layer.vercel.app/articles/from-databricks-meets-pytorch-to-keras-ai-platform-evolution",
       "archivedPath": "papers/from-databricks-meets-pytorch-to-keras-ai-platform-evolution/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-arithmetic-near-neutrality-record-packing",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-arithmetic-near-neutrality-record-packing",
+      "archivedPath": "papers/gfgcf-arithmetic-near-neutrality-record-packing/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-arithmetic-separation-symbolic-complexity",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-arithmetic-separation-symbolic-complexity",
+      "archivedPath": "papers/gfgcf-arithmetic-separation-symbolic-complexity/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-critical-pressure-and-orbit-sparsity",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-critical-pressure-and-orbit-sparsity",
+      "archivedPath": "papers/gfgcf-critical-pressure-and-orbit-sparsity/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-depth-normalized-pressure-packing",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-depth-normalized-pressure-packing",
+      "archivedPath": "papers/gfgcf-depth-normalized-pressure-packing/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-exponential-slope-matching-barrier",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-exponential-slope-matching-barrier",
+      "archivedPath": "papers/gfgcf-exponential-slope-matching-barrier/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-fractional-moments-survivor-counts",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-fractional-moments-survivor-counts",
+      "archivedPath": "papers/gfgcf-fractional-moments-survivor-counts/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-functional-graph-arithmetic-framework",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-functional-graph-arithmetic-framework",
+      "archivedPath": "papers/gfgcf-functional-graph-arithmetic-framework/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-joint-congruence-nonmatching-packing",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-joint-congruence-nonmatching-packing",
+      "archivedPath": "papers/gfgcf-joint-congruence-nonmatching-packing/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-joint-horizon-pressure-height",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-joint-horizon-pressure-height",
+      "archivedPath": "papers/gfgcf-joint-horizon-pressure-height/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-lift-staircase-symbolic-entropy",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-lift-staircase-symbolic-entropy",
+      "archivedPath": "papers/gfgcf-lift-staircase-symbolic-entropy/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-mixed-radix-pointwise-obstructions",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-mixed-radix-pointwise-obstructions",
+      "archivedPath": "papers/gfgcf-mixed-radix-pointwise-obstructions/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-multiscale-overlap-adaptive-pressure",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-multiscale-overlap-adaptive-pressure",
+      "archivedPath": "papers/gfgcf-multiscale-overlap-adaptive-pressure/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-pointwise-cycle-exclusions",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-pointwise-cycle-exclusions",
+      "archivedPath": "papers/gfgcf-pointwise-cycle-exclusions/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-prime-adic-height-records",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-prime-adic-height-records",
+      "archivedPath": "papers/gfgcf-prime-adic-height-records/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-record-excursion-height-lattice-strip",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-record-excursion-height-lattice-strip",
+      "archivedPath": "papers/gfgcf-record-excursion-height-lattice-strip/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-supercritical-pressure-repetition-and-sparsity",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity",
+      "archivedPath": "papers/gfgcf-supercritical-pressure-repetition-and-sparsity/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-synchronized-image-capacity",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-synchronized-image-capacity",
+      "archivedPath": "papers/gfgcf-synchronized-image-capacity/manuscript.md"
+    },
+    {
+      "slug": "gfgcf-uniform-cycle-pressure",
+      "category": "gfg",
+      "url": "https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure",
+      "archivedPath": "papers/gfgcf-uniform-cycle-pressure/manuscript.md"
     },
     {
       "slug": "goal-inference-hypothesis-ranking-asra-phase-5",
@@ -653,16 +767,16 @@
       "archivedPath": "papers/universe-as-computation/manuscript-v2.md"
     },
     {
+      "slug": "wilson-midpoint-free-energy-obstruction",
+      "category": "yang-mills",
+      "url": "https://sci-layer.vercel.app/articles/wilson-midpoint-free-energy-obstruction",
+      "archivedPath": "papers/wilson-midpoint-free-energy-obstruction/manuscript.md"
+    },
+    {
       "slug": "world-as-graph-database-distributed-robotic-intelligence",
       "category": "spatial",
       "url": "https://sci-layer.vercel.app/articles/world-as-graph-database-distributed-robotic-intelligence",
       "archivedPath": "papers/world-as-graph-database-distributed-robotic-intelligence/manuscript.md"
-    },
-    {
-      "slug": "collatz-fractal-atlas-survivor-entropy-coupling",
-      "category": "fractal",
-      "url": "https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling",
-      "archivedPath": "research/fractal-atlas-phase2/paper.md"
     }
   ],
   "pullRequests": [
@@ -7160,9 +7274,9 @@
       "title": "RS-28 — Inhomogeneous recursive Einstein–matter convergence (research packet)",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/12",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-25T08:25:20Z",
-      "updated": "2026-12-25T18:54:45Z",
+      "updated": "2026-12-25T20:30:11Z",
       "head_sha": "6ae6f81c2927850da0b8c265d55861c7a75b13a9",
       "branch": "research/rs28-inhomogeneous-20261225",
       "category": "spacetime",
@@ -7218,14 +7332,40 @@
       "title": "GFGCF: complete research snapshot, pointwise pressure and orbit-sparsity reductions",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/11",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-25T06:27:27Z",
-      "updated": "2026-12-25T19:06:35Z",
-      "head_sha": "efff173e2a3f540f4db22befa54ee066e60a363a",
+      "updated": "2026-12-25T21:00:29Z",
+      "head_sha": "35bc753cb3adcc39f5ddfd968b0a0e8a4fc477a7",
       "branch": "research/gfgcf-2026-12-25",
       "category": "gfg",
-      "metadataBacklinks": [],
-      "relatedPapers": [],
+      "metadataBacklinks": [
+        "gfgcf-arithmetic-separation-symbolic-complexity",
+        "gfgcf-critical-pressure-and-orbit-sparsity",
+        "gfgcf-fractional-moments-survivor-counts",
+        "gfgcf-functional-graph-arithmetic-framework",
+        "gfgcf-pointwise-cycle-exclusions",
+        "gfgcf-supercritical-pressure-repetition-and-sparsity"
+      ],
+      "relatedPapers": [
+        "gfgcf-arithmetic-near-neutrality-record-packing",
+        "gfgcf-arithmetic-separation-symbolic-complexity",
+        "gfgcf-critical-pressure-and-orbit-sparsity",
+        "gfgcf-depth-normalized-pressure-packing",
+        "gfgcf-exponential-slope-matching-barrier",
+        "gfgcf-fractional-moments-survivor-counts",
+        "gfgcf-functional-graph-arithmetic-framework",
+        "gfgcf-joint-congruence-nonmatching-packing",
+        "gfgcf-joint-horizon-pressure-height",
+        "gfgcf-lift-staircase-symbolic-entropy",
+        "gfgcf-mixed-radix-pointwise-obstructions",
+        "gfgcf-multiscale-overlap-adaptive-pressure",
+        "gfgcf-pointwise-cycle-exclusions",
+        "gfgcf-prime-adic-height-records",
+        "gfgcf-record-excursion-height-lattice-strip",
+        "gfgcf-supercritical-pressure-repetition-and-sparsity",
+        "gfgcf-synchronized-image-capacity",
+        "gfgcf-uniform-cycle-pressure"
+      ],
       "relatedDrafts": [
         {
           "title": "GFG-10P-R — Arithmetic-compatible critical pressure exclusion",
@@ -7338,7 +7478,7 @@
           "status": "pinned research manuscript/source on PR head"
         }
       ],
-      "paperStatus": "pinned PR-head research sources; publication receipts remain separate"
+      "paperStatus": "metadata backlink (not a proof/identity verification)"
     },
     {
       "repository": "ilakkmanoharan/ilak-conjectures",
@@ -7346,9 +7486,9 @@
       "title": "FDA-C2-R Phase VI: arithmetic mismatch, sliding-strip entropy and growth ceilings",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/10",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-25T03:08:14Z",
-      "updated": "2026-12-25T06:32:30Z",
+      "updated": "2026-12-25T20:30:21Z",
       "head_sha": "ff8dc5c2747e3f7d45ad39236d07c9a28f915b59",
       "branch": "research/fda-sliding-strip-entropy",
       "category": "gfg",
@@ -7419,9 +7559,9 @@
       "title": "FDA-C2-R Phase V: irregular parity profiles and entropy-gap exclusions",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/9",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-25T01:53:03Z",
-      "updated": "2026-12-25T02:51:44Z",
+      "updated": "2026-12-25T20:30:28Z",
       "head_sha": "3619edeb3bd30f910842b9c9b71499147bcbd15d",
       "branch": "research/fda-irregular-parity-obstruction",
       "category": "gfg",
@@ -7452,9 +7592,9 @@
       "title": "FDA-C2-R: entropy record-growth bound and smooth logarithmic parity-profile exclusion",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/8",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-25T01:34:44Z",
-      "updated": "2026-12-25T01:34:44Z",
+      "updated": "2026-12-25T20:30:24Z",
       "head_sha": "6cb37bda9025ff5cb932d63cac149bded7d32a44",
       "branch": "research/dyadic-record-growth-exclusion",
       "category": "gfg",
@@ -7480,9 +7620,9 @@
       "title": "Research draft: arithmetic exceptional-set exclusion and coprime-six record-growth criterion",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/7",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-25T01:02:59Z",
-      "updated": "2026-12-25T13:56:36Z",
+      "updated": "2026-12-25T20:30:17Z",
       "head_sha": "199285d411e49d91133316e2ff4138c673832c83",
       "branch": "research/arithmetic-exceptional-exclusion",
       "category": "gfg",
@@ -7503,14 +7643,16 @@
       "title": "Research draft: Yang–Mills Wilson physical-scale block certificates",
       "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/6",
       "visibility": "public archive",
-      "status": "open for review",
+      "status": "draft",
       "created": "2026-12-24T22:59:33Z",
-      "updated": "2026-12-25T19:37:28Z",
-      "head_sha": "11384ff2ea52a3b7ab97d60ecef6d2cb28bfeec3",
+      "updated": "2026-12-25T20:42:50Z",
+      "head_sha": "b88f7e530b01d874937e17fe9e2ef0ec318073eb",
       "branch": "research/yang-mills-physical-scale-20261224",
       "category": "yang-mills",
       "metadataBacklinks": [],
-      "relatedPapers": [],
+      "relatedPapers": [
+        "wilson-midpoint-free-energy-obstruction"
+      ],
       "relatedDrafts": [
         {
           "title": "YM-53B.6f–j / YM-54–55 — action-budget refinement, physical coarse transfer and time-axis reconstruction",
@@ -7574,6 +7716,23 @@
         }
       ],
       "paperStatus": "pinned PR-head research sources; publication receipts remain separate"
+    },
+    {
+      "repository": "ilakkmanoharan/ilak-conjectures",
+      "number": 13,
+      "title": "Organize public research by concept and cross-link PRs with manuscripts",
+      "url": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/13",
+      "visibility": "public archive",
+      "status": "merged",
+      "created": "2026-12-25T20:29:34Z",
+      "updated": "2026-12-25T20:30:31Z",
+      "head_sha": "60119a9384826f2110a116ffb1daaba042af5570",
+      "branch": "docs/concept-index-2026-12-25",
+      "category": "formal",
+      "metadataBacklinks": [],
+      "relatedPapers": [],
+      "relatedDrafts": [],
+      "paperStatus": "archive/index documentation (not mathematical paper)"
     }
   ]
 }

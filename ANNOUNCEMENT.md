@@ -2,7 +2,7 @@
 
 I have made **Ilak Conjectures** public: [github.com/ilakkmanoharan/ilak-conjectures](https://github.com/ilakkmanoharan/ilak-conjectures). It is a living record of my research across mathematics, mathematical physics, formal verification, scientific AI, and distributed spatial intelligence.
 
-As of the 24–25 December 2026 archive snapshots, it brings together **95 archived preprints, 353 historical GitHub PR records, 96 selected research/draft/source files, and seven recent public research PRs** containing newer manuscripts and verification evidence. The collection links to source papers, formal reductions, Lean declarations, reproducible experiments, independent-review requests, and open mathematical obligations. Many papers are preprints and many contributions are conditional or finite; none of those statuses should be confused with a complete solution to a major open problem.
+As of the 24–25 December 2026 archive snapshots, it brings together **114 archived preprints, 353 historical GitHub PR records, 96 selected research/draft/source files, and seven recent public research PRs and one merged organizational PR** containing newer manuscripts and verification evidence. The collection links to source papers, formal reductions, Lean declarations, reproducible experiments, independent-review requests, and open mathematical obligations. Many papers are preprints and many contributions are conditional or finite; none of those statuses should be confused with a complete solution to a major open problem.
 
 ## What is inside
 

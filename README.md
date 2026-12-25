@@ -6,15 +6,16 @@ A public research record for conjectures, exact reductions, conditional hypothes
 
 ## Start by concept
 
-- [Concept-based research map](CONCEPTS.md) — all 95 preprints classified into 13 research concepts.
-- [PR → paper provenance index](PR_PAPER_INDEX.md) — 353 historical records + seven currently retrieved archive PRs; exact metadata backlinks, related reading and explicit gaps.
+- [Concept-based research map](CONCEPTS.md) — all 114 preprints classified into 13 research concepts.
+- [PR → paper provenance index](PR_PAPER_INDEX.md) — 353 historical records + eight retrieved archive PRs; exact metadata backlinks, related reading and explicit gaps.
 - [Recent research manuscripts](RECENT_RESEARCH.md) — immutable source and PDF links for PRs #6–12, including GFGCF, FDA, Wilson Yang–Mills, and RS-28–35.
 - [Publication and venue pipeline](submissions/PUBLICATION_QUEUE.md) — candidate manuscripts, paper-match gaps, venue requirements and review gates.
 - [Public announcement](ANNOUNCEMENT.md).
+- [Cross-venue receipt register](SYNC_RECEIPTS.md) — versioned source, publication and review-status links.
 
 ## Explore
 
-- [95 published preprints](PAPERS.md) — 94 historical original texts and metadata, plus the new Phase 2 manuscript, existing licenses and canonical sources.
+- [114 published preprints](PAPERS.md) — 95 previously archived papers and 19 additional exact source manuscripts, existing licenses and canonical sources.
 - [353 authored GitHub PR records](PULL_REQUESTS.md) — including drafts, merged, closed and open; private links stay access-controlled.
 - [Additional research and draft source archive](DRAFTS.md) — 96 author-owned research, book and formal source files.
 - [External venues](VENUES.md) — CCC, alphaXiv, Zenodo, DeepMind, Mathlib, CSLib, TauCeti, LeftToSolve.

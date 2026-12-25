@@ -72,10 +72,31 @@ Ternary and Hilbert maps, Cantor/Koch/Peano families, cycle-entry conjectures, a
 
 GFGCF and the record-growth program: directed orbit graphs, finite and pointwise survivor obstructions, pressure, packing, cycle strips, arithmetic lifting and entropy. Global positive-integer convergence remains open.
 
-- 0 archived preprints; 5 PR records in the primary category.
+- 18 archived preprints; 5 PR records in the primary category.
 - [All PRs in this concept](PR_PAPER_INDEX.md#gfg).
 
 - [FDA record-growth PRs #7–10 and GFGCF PR #11](RECENT_RESEARCH.md#gfg-and-record-growth).
+
+### Published preprints (December 25)
+
+- [Arithmetic Pressure Separation, Coefficient-to-Descent Transfer, and Pointwise Record Packing](https://sci-layer.vercel.app/articles/gfgcf-arithmetic-near-neutrality-record-packing) — [archived manuscript](papers/gfgcf-arithmetic-near-neutrality-record-packing/manuscript.md); v1; All rights reserved.
+- [Arithmetic Separation and Symbolic Complexity in Supercritical Residue-Affine Dynamics](https://sci-layer.vercel.app/articles/gfgcf-arithmetic-separation-symbolic-complexity) — [archived manuscript](papers/gfgcf-arithmetic-separation-symbolic-complexity/manuscript.md); v1; All rights reserved.
+- [Critical Pressure Exclusion, Superlinear Escape, and Orbit Sparsity in Residue-Affine Dynamics](https://sci-layer.vercel.app/articles/gfgcf-critical-pressure-and-orbit-sparsity) — [archived manuscript](papers/gfgcf-critical-pressure-and-orbit-sparsity/manuscript.md); v1; All rights reserved.
+- [Depth-Normalized Adaptive Pressure Packing and Local Residence Time](https://sci-layer.vercel.app/articles/gfgcf-depth-normalized-pressure-packing) — [archived manuscript](papers/gfgcf-depth-normalized-pressure-packing/manuscript.md); v1; All rights reserved.
+- [Exponential Slope Separation and the Matching-Factor Barrier](https://sci-layer.vercel.app/articles/gfgcf-exponential-slope-matching-barrier) — [archived manuscript](papers/gfgcf-exponential-slope-matching-barrier/manuscript.md); v1; All rights reserved.
+- [Arithmetic-Compatible Fractional Moments and Finite Survivor Counts](https://sci-layer.vercel.app/articles/gfgcf-fractional-moments-survivor-counts) — [archived manuscript](papers/gfgcf-fractional-moments-survivor-counts/manuscript.md); v1; All rights reserved.
+- [Generalized Functional Graph Convergence: Graph Reductions and Arithmetic Itinerary Rigidity](https://sci-layer.vercel.app/articles/gfgcf-functional-graph-arithmetic-framework) — [archived manuscript](papers/gfgcf-functional-graph-arithmetic-framework/manuscript.md); v1; All rights reserved.
+- [Joint Congruence Certificates, Nonmatching Packing and One-Sided Cycle Confinement](https://sci-layer.vercel.app/articles/gfgcf-joint-congruence-nonmatching-packing) — [archived manuscript](papers/gfgcf-joint-congruence-nonmatching-packing/manuscript.md); v1; All rights reserved.
+- [Joint-Horizon Collision Roots, Logarithmic Orbit Quotas and Four-Expansion Cycle Exclusion](https://sci-layer.vercel.app/articles/gfgcf-joint-horizon-pressure-height) — [archived manuscript](papers/gfgcf-joint-horizon-pressure-height/manuscript.md); v1; not specified in source metadata.
+- [Arithmetic Lifting, Symbolic Entropy, and the Positive-Seed Obstruction in Collatz-Type Dynamics](https://sci-layer.vercel.app/articles/gfgcf-lift-staircase-symbolic-entropy) — [archived manuscript](papers/gfgcf-lift-staircase-symbolic-entropy/manuscript.md); v1; All rights reserved.
+- [Mixed-Radix Lifting and Pointwise Obstruction Certificates for Collatz-Type Dynamics](https://sci-layer.vercel.app/articles/gfgcf-mixed-radix-pointwise-obstructions) — [archived manuscript](papers/gfgcf-mixed-radix-pointwise-obstructions/manuscript.md); v1; All rights reserved.
+- [Arithmetic-Compatible Multiscale Overlap: Centered Cylinders and Adaptive Pressure–Modulus Stopping](https://sci-layer.vercel.app/articles/gfgcf-multiscale-overlap-adaptive-pressure) — [archived manuscript](papers/gfgcf-multiscale-overlap-adaptive-pressure/manuscript.md); v1; All rights reserved.
+- [Pointwise Pressure Bounds and Exact Competing-Cycle Exclusions in Residue-Affine Maps](https://sci-layer.vercel.app/articles/gfgcf-pointwise-cycle-exclusions) — [archived manuscript](papers/gfgcf-pointwise-cycle-exclusions/manuscript.md); v1; All rights reserved.
+- [Prime-Adic Height Separation, Tilted Future Records, and Six-Expansion Cycle Exclusion](https://sci-layer.vercel.app/articles/gfgcf-prime-adic-height-records) — [archived manuscript](papers/gfgcf-prime-adic-height-records/manuscript.md); v1; not specified in source metadata.
+- [Arithmetic Record Excursions and Exact Near-Neutral Cycle Lattice Strips](https://sci-layer.vercel.app/articles/gfgcf-record-excursion-height-lattice-strip) — [archived manuscript](papers/gfgcf-record-excursion-height-lattice-strip/manuscript.md); v1; CC BY 4.0.
+- [Arithmetic-Compatible Supercritical Pressure in Residue-Affine Dynamics: Repeating Cylinders, Template Defects, and Orbit Compression](https://sci-layer.vercel.app/articles/gfgcf-supercritical-pressure-repetition-and-sparsity) — [archived manuscript](papers/gfgcf-supercritical-pressure-repetition-and-sparsity/manuscript.md); v1; All rights reserved.
+- [Synchronized Image Capacity, Weighted Arithmetic Packing and Single-Expansion Cycle Exclusion](https://sci-layer.vercel.app/articles/gfgcf-synchronized-image-capacity) — [archived manuscript](papers/gfgcf-synchronized-image-capacity/manuscript.md); v1; CC BY 4.0.
+- [Uniform Orbit Compression and Near-Neutral Cycle Pressure](https://sci-layer.vercel.app/articles/gfgcf-uniform-cycle-pressure) — [archived manuscript](papers/gfgcf-uniform-cycle-pressure/manuscript.md); v1; All rights reserved.
 
 ## Beal and generalized Fermat arithmetic
 
@@ -125,7 +146,7 @@ Exact SAT solvers, neural ranking, clause learning, cache lower bounds and resid
 
 LemmaPilot, LemmaLib, Lean/Mathlib/CSLib interfaces, reproducibility, problem reduction, checkers, proof credit and research governance.
 
-- 3 archived preprints; 27 PR records in the primary category.
+- 3 archived preprints; 28 PR records in the primary category.
 - [All PRs in this concept](PR_PAPER_INDEX.md#formal).
 
 ### Papers
@@ -138,11 +159,15 @@ LemmaPilot, LemmaLib, Lean/Mathlib/CSLib interfaces, reproducibility, problem re
 
 Wilson lattice, conditional transfer/localization, physical-scale block contraction, Laplace/Fourier spectral criteria, twists and midpoint free energy. Uniform interacting bounds and continuum reconstruction remain open.
 
-- 0 archived preprints; 10 PR records in the primary category.
+- 1 archived preprints; 10 PR records in the primary category.
 - [All PRs in this concept](PR_PAPER_INDEX.md#yang-mills).
 
 - [Wilson lattice and mass-gap PR #6 research manuscripts](RECENT_RESEARCH.md#yangmills).
 - [Earlier scalar and spectral evidence](drafts/lemmapilot/research/ym-priority-2026-12-22) · [spectral blocks](drafts/lemmapilot/research/ym-spectral-block-2026-12-22).
+
+### Published preprints (December 25)
+
+- [Midpoint Free Energy of Global Center Transport on the Wilson Lattice: An Endpoint Obstruction and Localized Conditional Criterion](https://sci-layer.vercel.app/articles/wilson-midpoint-free-energy-obstruction) — [archived manuscript](papers/wilson-midpoint-free-energy-obstruction/manuscript.md); v1; CC-BY-4.0.
 
 ## Spacetime geometry, gravity and recursive Einstein–scalar dynamics
 
