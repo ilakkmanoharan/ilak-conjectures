@@ -1,0 +1,15 @@
+test_conditional_inverse_and_center_endpoint (test_sector_twist.SectorTwist.test_conditional_inverse_and_center_endpoint) ... ok
+test_defect_bound_exact_squared_cross_term (test_sector_twist.SectorTwist.test_defect_bound_exact_squared_cross_term) ... ok
+test_entropy_budget_arithmetic (test_sector_twist.SectorTwist.test_entropy_budget_arithmetic) ... ok
+test_exact_independent_endpoint_twirl (test_sector_twist.SectorTwist.test_exact_independent_endpoint_twirl) ... ok
+test_flat_twirl_mean_nonzero (test_sector_twist.SectorTwist.test_flat_twirl_mean_nonzero) ... ok
+test_non_tree_holonomy_defect_and_trace (test_sector_twist.SectorTwist.test_non_tree_holonomy_defect_and_trace) ... ok
+test_sector_relative_return_and_exact_energy (test_sector_twist.SectorTwist.test_sector_relative_return_and_exact_energy) ... ok
+test_temporal_tree_frame_trace (test_sector_twist.SectorTwist.test_temporal_tree_frame_trace) ... ok
+test_tree_alignment_exact_spatial_cancellation (test_sector_twist.SectorTwist.test_tree_alignment_exact_spatial_cancellation) ... ok
+test_twist_probability_budget_constants (test_sector_twist.SectorTwist.test_twist_probability_budget_constants) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.631s
+
+OK
