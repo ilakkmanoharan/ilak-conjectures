@@ -1,0 +1,16 @@
+declaration	kernel_axioms	source_or_generator	original_log_utc	github_job_id
+CollatzFourBlocks.offset_bounds	propext, Classical.choice, Quot.sound	CollatzFourBlocks.lean	2026-12-20T00:12:57.4604081Z	156001454282
+CollatzFourBlocks.terminal_order	propext, Classical.choice, Quot.sound	CollatzFourBlocks.lean	2026-12-20T00:12:57.4605080Z	156001454282
+CollatzFourBlocks.terminal_canonical	propext, Classical.choice, Quot.sound	CollatzFourBlocks.lean	2026-12-20T00:12:57.4605922Z	156001454282
+CollatzFourBlocks.step_five_on_class	propext, Quot.sound	CollatzFourBlocks.lean	2026-12-20T00:12:57.4606419Z	156001454282
+CollatzFourBlocks.cutoff_witness	none	CollatzFourBlocks.lean	2026-12-20T00:12:57.4606878Z	156001454282
+CollatzFourBlocks.cutoff_of_certificate	propext, Classical.choice, Quot.sound	CollatzFourBlocks.lean	2026-12-20T00:12:57.4607335Z	156001454282
+CollatzFourBlocks.cutoff_small	propext, Classical.choice, Quot.sound	CollatzFourBlocks.lean	2026-12-20T00:12:57.4607845Z	156001454282
+CollatzFourBlocks.excludesBelowFast_sound	propext, Classical.choice, Quot.sound	FastChecker.lean	2026-12-20T00:12:59.1298062Z	156001454282
+CollatzFourBlocks.followKernel_eq	propext, Classical.choice, Quot.sound	KernelFastSound.lean	2026-12-20T00:13:01.0714909Z	156001454282
+CollatzFourBlocks.kernelSearch_eq	propext, Classical.choice, Quot.sound	KernelFastSound.lean	2026-12-20T00:13:01.0715625Z	156001454282
+CollatzFourBlocks.combineStrictCertificates	propext, Quot.sound	Depth20Kernel.lean	2026-12-20T00:13:01.8782705Z	156001454282
+CollatzFourBlocks.strictWitness20	none	Depth20Kernel.lean	2026-12-20T00:13:01.8783339Z	156001454282
+CollatzFourBlocks.strictMinimumOfCertificate20	propext, Classical.choice, Quot.sound	Depth20Kernel.lean	2026-12-20T00:13:01.8783863Z	156001454282
+CollatzFourBlocks.strictExactCertificate20	propext, Classical.choice, Quot.sound	generate_depth20_kernel.py	2026-12-20T00:13:05.2359242Z	156001454282
+CollatzFourBlocks.strictExactMinimum20	propext, Classical.choice, Quot.sound	generate_depth20_kernel.py	2026-12-20T00:13:05.2360450Z	156001454282
