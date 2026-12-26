@@ -2,6 +2,13 @@
 
 Newly published and live-verified: [Phase 2 Collatz–Fractal Atlas](https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling) · [PDF](https://sci-layer.vercel.app/papers/collatz-fractal-atlas-survivor-entropy-coupling/paper.pdf). Existing links below come from the author's public article metadata, not claims of newly submitted or newly accepted records. Exact PR status is in [PULL_REQUESTS.md](PULL_REQUESTS.md). For papers with several versions/venues, preserve the DOI and use version updates rather than submitting identical research again.
 
+## The Universe as Computation — venue fit and formal evidence
+
+- [SciLayer preprint, Version 2](https://sci-layer.vercel.app/articles/universe-as-computation) — Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA, ORCID 0009-0008-8073-5416. [Versioned metadata](https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/universe-as-computation/metadata.json) identifies Version 1 as CC BY 4.0 and Version 2 as all rights reserved. Version 2 is an AI-assisted conceptual research preprint, not peer reviewed or an experimentally validated physical theory.
+- [CSLib Frontier PR #21624](https://github.com/cslib-community/cslib-frontier/pull/21624) — merged and approved. Its unique factor-chain characterization relates to the manuscript's finite-state predictive-closure result. Approval applies to the formal theorem, not the broader paper.
+- [Formal Papers 2026 contribution rules](https://github.com/google-deepmind/formal-papers/blob/main/CONTRIBUTING.md) — no submission for this paper verified. Version 2's all-rights-reserved license is outside the listed source licenses. A possible Version 1 route would require a separate, nonduplicative Lean package for its mathematical theorem, source-faithfulness review, and passing venue build/audits; the conceptual and empirical sections alone do not qualify.
+- [Formal Conjectures contribution rules](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md) — no submission for this paper verified. The manuscript's open physical and biological hypotheses need precise, nonvacuous mathematical statements and scope review before any individual conjecture can be proposed. Do not upload the monograph or the proved factor-chain theorem as a new open conjecture.
+
 ## Collatz Conjecture Challenge (CCC)
 
 - [The 17-of-35 Cantor Cycle-Entry Conjecture](https://ccchallenge.org/#Manoharan2026m) — CCC bibliography
