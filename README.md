@@ -1,6 +1,6 @@
 # Ilak Conjectures
 
-**Ilakkuvaselvi Manoharan** · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416) · Research archive, 24 December 2026.
+**Sole author of this research archive: Ilakkuvaselvi Manoharan** · Independent Researcher, Naperville, Illinois, USA · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416).
 
 A public research record for conjectures, exact reductions, conditional hypotheses, axioms/assumption registers, formal lemmas, finite experiments, and publication and PR provenance. It is not a declaration that any major open conjecture has been solved.
 
