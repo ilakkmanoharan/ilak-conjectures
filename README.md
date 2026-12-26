@@ -24,6 +24,12 @@ A public research record for conjectures, exact reductions, conditional hypothes
 - [Lean sources](research/fractal-atlas-phase2/FractalDynamicsAtlas.lean) · [exact experiment](research/fractal-atlas-phase2/experiments/phase2.py) · [evidence](research/fractal-atlas-phase2/experiments/phase2-evidence.json)
 - [Roadmap](ROADMAP.md) · [TauCeti roadmap draft for human review](submissions/tauceti-roadmap-draft.md).
 
+## How to read this archive
+
+This repository is the author's research index and source archive. Start with [PAPERS.md](PAPERS.md) for preprints, [PULL_REQUESTS.md](PULL_REQUESTS.md) for GitHub contributions, and [PR_PAPER_INDEX.md](PR_PAPER_INDEX.md) to distinguish a paper's own source from related follow-up work. A paper, a bibliographic listing, a Lean-checked lemma, and a merged PR are separate records; none alone establishes peer review or proves an open conjecture.
+
+Venue links in [VENUES.md](VENUES.md) record the destination and its observed status. In particular, a CCChallenge bibliography entry is not a Formal Papers submission. A Formal Papers PR concerns a specific Lean package for an eligible paper; a Formal Conjectures PR concerns a formal statement of an open problem. Related PRs should be cited as related work unless they actually contain the paper's claimed result. Check the linked venue record for its current review and merge state before describing acceptance.
+
 ## Evidence and licenses
 
 Proof status is declaration-specific: **Lean checked**, **paper proof**, **conditional reduction**, **finite experimental evidence**, **conjecture** and **physical hypothesis**. Independent review remains distinct from a successful kernel check. All universal Collatz and fractal-cycle-entry conjectures remain open. The catalogue gives a shared arithmetic framework, not proof that the universe is elliptical.
