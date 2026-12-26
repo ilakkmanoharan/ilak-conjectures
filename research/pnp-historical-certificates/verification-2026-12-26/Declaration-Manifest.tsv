@@ -1,0 +1,623 @@
+source_id	declaration	source_line	reported_axioms	evidence_id
+S18	SatBoundary.filterMap_eq_of_agree	26	Quot.sound, propext	E01
+S18	SatBoundary.any_eq_of_agree	36	propext	E01
+S18	SatBoundary.residual_eq_of_agree_on_boundary	48	Quot.sound, propext	E01
+S18	SatBoundary.SharedVariableExample.z_true	97	none	E01
+S18	SatBoundary.SharedVariableExample.z_false	100	none	E01
+S18	SatBoundary.SharedVariableExample.x_false	104	none	E01
+S18	SatBoundary.SharedVariableExample.x_true	108	none	E01
+S18	SatBoundary.SharedVariableExample.matching_pair_merges	112	none	E01
+S18	SatBoundary.SharedVariableExample.mismatching_pair_is_contradictory	116	Quot.sound, propext	E01
+S18	SatBoundary.SharedVariableFamily.pair_vars	138	Quot.sound, propext	E01
+S18	SatBoundary.SharedVariableFamily.restrict_none_assigned	152	propext	E01
+S18	SatBoundary.SharedVariableFamily.filterMap_eq_self	166	propext	E01
+S18	SatBoundary.SharedVariableFamily.ungate	173	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.SharedVariableFamily.pair_step	201	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.SharedVariableFamily.total_tasks	225	Quot.sound, propext	E01
+S18	SatBoundary.ResidualSubsumption.entails_of_clause_subsumption	244	none	E01
+S18	SatBoundary.ResidualSubsumption.discard_entailed_branch	253	none	E01
+S18	SatBoundary.ResidualSubsumption.patterns_eq_of_entails	276	Quot.sound	E01
+S18	SatBoundary.SharedCircuits.factor_shared_guard	291	none	E01
+S18	SatBoundary.SharedCircuits.gated_group_is_true	304	none	E01
+S18	SatBoundary.SharedCircuits.split_bool	313	none	E01
+S18	SatBoundary.HiddenSelectors.eliminate_selectors	333	propext	E01
+S18	SatBoundary.HiddenSelectors.compilePairs_correct	375	Quot.sound, propext	E01
+S18	SatBoundary.HiddenSelectors.compilePairs_gates	384	Quot.sound, propext	E01
+S18	SatBoundary.SharedCircuits.factor_independent_constraint	402	propext	E01
+S18	SatBoundary.SharedCircuits.shared_choice_is_necessary	411	none	E01
+S18	SatBoundary.SharedCircuits.one_value_for_both_iff	428	none	E01
+S18	SatBoundary.SharedCircuits.input_cannot_share_both_values	437	none	E01
+S18	SatBoundary.InputCache.keys_length	455	propext	E01
+S18	SatBoundary.InputCache.keys_nodup	460	Quot.sound, propext	E01
+S18	SatBoundary.ResidualCache.residualKey_injective	484	propext	E01
+S18	SatBoundary.ResidualCache.distinct_residual_keys	495	Quot.sound, propext	E01
+S18	SatBoundary.AdaptiveOrdering.full_expansion_leaves	518	propext	E01
+S18	SatBoundary.AdaptiveOrdering.split_on_chosen_variable	526	none	E01
+S18	SatBoundary.ConflictCaching.prune_by_learned_clause	552	propext	E01
+S18	SatBoundary.ConflictCaching.cached_unsat_after_learning	564	none	E01
+S18	SatBoundary.ConflictCaching.satisfies_rename_iff	583	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.prune_by_renamed_cache	600	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.mem_mapImages	622	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.length_flatMap_constant	630	propext	E01
+S18	SatBoundary.ConflictCaching.mapImages_length	638	propext	E01
+S18	SatBoundary.ConflictCaching.unitCacheHit_iff	663	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.unitCacheHit_unsat	683	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.binaryConflict_unsat	707	Quot.sound, propext	E01
+S18	SatBoundary.ImplicationCache.path_sound	733	propext	E01
+S18	SatBoundary.ImplicationCache.cycle_unsat	748	propext	E01
+S18	SatBoundary.ImplicationCache.padded_binary_conflict_unsat	759	Quot.sound, propext	E01
+S18	SatBoundary.ImplicationCache.learn_common_clause	791	propext	E01
+S18	SatBoundary.ImplicationCache.learn_resolvent	818	propext	E01
+S18	SatBoundary.ImplicationCache.normalized_clause_codes	839	propext	E01
+S18	SatBoundary.ConflictCaching.learn_preserves_models	856	propext	E01
+S18	SatBoundary.ConflictCaching.same_models_after_learning	870	propext	E01
+S18	SatBoundary.ConflictCaching.sameModels_false_iff_unsat	887	propext	E01
+S18	SatBoundary.ConflictCaching.subsumesCNF_sound	911	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.mutual_subsumption_sound	919	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.hiddenUnit_same_models	927	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.merge_via_learned_subsumption	945	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.hiddenUnit_merge_after_learning	954	Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.positive_clause_cannot_drop_variable	973	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.ConflictCaching.distinct_progress_budget	992	none	E01
+S18	SatBoundary.InputCache.mem_keys_iff	1004	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.InputCache.fixed_key_width_lower_bound	1016	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.AdaptiveOrdering.dense_boundary	1044	none	E01
+S18	SatBoundary.AdaptiveOrdering.set_pure_literal	1068	propext	E01
+S18	SatBoundary.ImplicationCache.learn_binary_conflict_from_padded	1102	Quot.sound, propext	E01
+S18	SatBoundary.ImplicationCache.hiddenChain_unsat	1126	Quot.sound, propext	E01
+S18	SatBoundary.ImplicationCache.learned_path_conflict	1159	Quot.sound, propext	E01
+S18	SatBoundary.ImplicationCache.matched_feature_scores	1180	none	E01
+S18	SatBoundary.TaskBound.mem_keys_of_length	1192	Quot.sound, propext	E01
+S18	SatBoundary.TaskBound.frontier_length_le	1201	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.TaskBound.children_length	1229	Quot.sound, propext	E01
+S18	SatBoundary.TaskBound.sum_le_length_mul	1238	Quot.sound, propext	E01
+S18	SatBoundary.TaskBound.fixed_order_task_bound	1251	Classical.choice, Quot.sound, propext	E01
+S18	SatBoundary.SharedVariableExample.delayed_merge	1283	none	E01
+S18	SatBoundary.AdaptiveOrdering.equality_block_delays_merge	1297	none	E01
+S18	SatBoundary.AdaptiveOrdering.equality_block_merges_at_end	1308	none	E01
+S18	SatBoundary.AdaptiveOrdering.xor_one_choice_stalls	1323	none	E01
+S18	SatBoundary.AdaptiveOrdering.xor_two_choices_merge	1327	none	E01
+S26	SatNeuralReduction.sum_le_count_mul	28	Quot.sound, propext	E01
+S26	SatNeuralReduction.checked_reduction	38	Quot.sound, propext	E01
+S26	SatNeuralReduction.probes_from_expanded_misses	65	Quot.sound, propext	E01
+S26	SatNeuralReduction.phase_work_model	73	Quot.sound, propext	E01
+S25	SatNeuralCache.varIndex_injective	27	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.residual_is_restriction	64	Quot.sound, propext	E01
+S25	SatNeuralCache.residual_width	76	Quot.sound, propext	E01
+S25	SatNeuralCache.root_size	91	Quot.sound, propext	E01
+S25	SatNeuralCache.residual_unsat	107	propext	E01
+S25	SatNeuralCache.markerEq	119	propext	E01
+S25	SatNeuralCache.markerMem	123	Quot.sound, propext	E01
+S25	SatNeuralCache.residual_injective	143	Quot.sound, propext	E01
+S25	SatNeuralCache.mem_openSlots	166	propext	E01
+S25	SatNeuralCache.fewerSlots	170	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.setAgrees	200	propext	E01
+S25	SatNeuralCache.reachesUnderPolicy	207	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.reachesComplete	236	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.exponentialKeys	242	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.sumBound	265	Quot.sound, propext	E01
+S25	SatNeuralCache.rootInputSize	275	Quot.sound, propext	E01
+S25	SatNeuralCache.noPolynomialKeyBound	294	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.CacheRun.accounting	330	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.CacheRun.totalWork	359	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.whereEveryProbeCosts	367	Quot.sound, propext	E01
+S25	SatNeuralCache.exponentialCacheWork	376	Classical.choice, Quot.sound, propext	E01
+S25	SatNeuralCache.codePoolSize	394	propext	E01
+S25	SatNeuralCache.boundedWidthCacheWork	411	Classical.choice, Quot.sound, propext	E01
+S27	SatRenamingCache.actualResidual	63	Quot.sound, propext	E01
+S27	SatRenamingCache.connected	82	Quot.sound, propext	E01
+S27	SatRenamingCache.residualWidth	121	Quot.sound, propext	E01
+S27	SatRenamingCache.unsatisfiable	143	propext	E01
+S27	SatRenamingCache.degreeCons	159	none	E01
+S27	SatRenamingCache.degreeAppend	162	propext	E01
+S27	SatRenamingCache.degreeFlatMap	166	propext	E01
+S27	SatRenamingCache.sumSingle	173	propext	E01
+S27	SatRenamingCache.sumZeros	185	none	E01
+S27	SatRenamingCache.tagNegDegree	191	propext	E01
+S27	SatRenamingCache.tagAnchorPosDegree	213	propext	E01
+S27	SatRenamingCache.blockNegDegree	236	propext	E01
+S27	SatRenamingCache.blockAnchorPosDegree	257	propext	E01
+S27	SatRenamingCache.tailNegBound	271	Quot.sound, propext	E01
+S27	SatRenamingCache.anchorNeg	275	Quot.sound, propext	E01
+S27	SatRenamingCache.anchorPos	292	Quot.sound, propext	E01
+S27	SatRenamingCache.notAnchorSmall	306	Quot.sound, propext	E01
+S27	SatRenamingCache.permFlatten	356	propext	E01
+S27	SatRenamingCache.innerPermFlatten	366	none	E01
+S27	SatRenamingCache.formulaRenamingPreservesOccurrences	372	propext	E01
+S27	SatRenamingCache.componentSatisfiable	390	Classical.choice, Quot.sound, propext	E01
+S27	SatRenamingCache.innerPermSatisfies	412	propext	E01
+S27	SatRenamingCache.formulaRenamingSatisfiable	435	Classical.choice, Quot.sound, propext	E01
+S27	SatRenamingCache.mapCount	467	propext	E01
+S27	SatRenamingCache.residualsDistinctUnderRenaming	484	Classical.choice, Quot.sound, propext	E01
+S27	SatRenamingCache.connectedResidualsClauseBound	531	Quot.sound, propext	E01
+S27	SatRenamingCache.exponentialRenamedKeys	563	Classical.choice, Quot.sound, propext	E01
+S27	SatRenamingCache.exponentialRenamedProbes	585	Classical.choice, Quot.sound, propext	E01
+S16	SatAdaptiveCache.conflictFirstUnits	12	Quot.sound, propext	E01
+S16	SatAdaptiveCache.restrictGrid	32	Classical.choice, Quot.sound, propext	E01
+S16	SatAdaptiveCache.relabelHoles	83	none	E01
+S16	SatAdaptiveCache.swapHole_involutive	104	propext	E01
+S16	SatAdaptiveCache.restrictAnyHole	119	Classical.choice, Quot.sound, propext	E01
+S16	SatAdaptiveCache.zeroHoleConflict	132	propext	E01
+S16	SatAdaptiveCache.mergedRowBranches_exact	143	Quot.sound, propext	E01
+S19	SatCacheFrontier.FullPrefix.frontier_length	15	Quot.sound, propext	E01
+S19	SatCacheFrontier.frontierCacheLowerBound	26	Classical.choice, Quot.sound, propext	E01
+S24	SatLogWidth.readback_spec	17	Quot.sound, propext	E01
+S24	SatLogWidth.sum_twos	26	propext	E01
+S24	SatLogWidth.rows_length	32	propext	E01
+S24	SatLogWidth.rows_cover	41	Classical.choice, Quot.sound, propext	E01
+S24	SatLogWidth.compatible_spec	89	Quot.sound, propext	E01
+S24	SatLogWidth.agrees_of_map_eq	114	Quot.sound, propext	E01
+S24	SatLogWidth.key_sound	127	Quot.sound, propext	E01
+S24	SatLogWidth.formula_covered	136	Quot.sound, propext	E01
+S24	SatLogWidth.holds_transport	150	none	E01
+S24	SatLogWidth.table_spec	156	Classical.choice, Quot.sound, propext	E01
+S24	SatLogWidth.decideSAT_spec	211	Classical.choice, Quot.sound, propext	E01
+S24	SatLogWidth.table_length_le	228	propext	E01
+S24	SatLogWidth.slots_le	254	Quot.sound, propext	E01
+S24	SatLogWidth.log_width_work	290	Quot.sound, propext	E01
+S21	SatLogWidth.checkCovered_spec	11	Quot.sound, propext	E01
+S21	SatLogWidth.checkOverlap_spec	15	Quot.sound, propext	E01
+S21	SatLogWidth.checkTree_spec	35	Quot.sound, propext	E01
+S21	SatLogWidth.checkDecomposition_spec	47	Classical.choice, Quot.sound, propext	E01
+S21	SatLogWidth.checkedSAT_spec	55	Classical.choice, Quot.sound, propext	E01
+S21	SatLogWidth.overlapKey_spec	71	Quot.sound, propext	E01
+S23	SatLogWidth.BitTrie.contains_insert	31	Quot.sound, propext	E01
+S23	SatLogWidth.BitTrie.contains_build	48	Quot.sound, propext	E01
+S23	SatLogWidth.indexed_match	71	Quot.sound, propext	E01
+S23	SatLogWidth.indexedTable_eq	84	Quot.sound, propext	E01
+S23	SatLogWidth.checkedIndexedSAT_eq	97	Quot.sound, propext	E01
+S23	SatLogWidth.BitTrie.lookupSteps_le	111	Quot.sound, propext	E01
+S23	SatLogWidth.BitTrie.insertSteps_eq	130	Quot.sound, propext	E01
+S23	SatLogWidth.overlapKey_length_le	137	propext	E01
+S23	SatLogWidth.bag_le_width	151	propext	E01
+S23	SatLogWidth.indexedSlots_le	156	Quot.sound, propext	E01
+S23	SatLogWidth.indexed_log_width_work	184	Quot.sound, propext	E01
+S20	SatLogWidth.clauseCount_le_cells	15	Quot.sound, propext	E01
+S20	SatLogWidth.literalCount_le_cells	20	Quot.sound, propext	E01
+S20	SatLogWidth.support_le_cells	31	Quot.sound, propext	E01
+S20	SatLogWidth.cnfCells_append	38	propext	E01
+S20	SatLogWidth.placedCells_le	43	Quot.sound, propext	E01
+S20	SatLogWidth.memberVisits_le	55	Quot.sound, propext	E01
+S20	SatLogWidth.overlapSlots_le	66	Quot.sound, propext	E01
+S20	SatLogWidth.bagCells	85	Quot.sound, propext	E01
+S20	SatLogWidth.nodeSlots_le	90	Quot.sound, propext	E01
+S20	SatLogWidth.treeCheckSlots_le	113	Quot.sound, propext	E01
+S20	SatLogWidth.permutationVisits_le	143	Quot.sound, propext	E01
+S20	SatLogWidth.permutationCharge_le	161	Quot.sound, propext	E01
+S20	SatLogWidth.checkerSlots_le	175	Quot.sound, propext	E01
+S20	SatLogWidth.checker_bit_bound	199	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.getNat_put	23	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.getList_put	56	propext	E01
+S22	SatLogWidth.Encoded.getLit_put	83	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.getCNF_put	92	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.getTree_put	115	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.putList_length_ge	137	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.putList_count_le	147	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.cnfCells_eq	153	propext	E01
+S22	SatLogWidth.Encoded.cnfBits_ge	159	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.treeBits_ge	165	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.nodes_le_cells	175	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.decode_encode	196	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.decode_canonical	218	Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.run_encode	248	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.run_sound	254	Classical.choice, Quot.sound, propext	E01
+S22	SatLogWidth.Encoded.packet_bit_bound	278	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.fromRev_append	52	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.parseDigits_value	63	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.numeral_tape_sim	86	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.numeral_sim	110	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.match_sim	134	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.trie_lookup_sim	167	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.machineNat_eq	193	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.readTree_eq	216	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.eqBits_eq	234	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.machineDecode_eq	246	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.putNat_injective	250	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.member_eq	259	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.checkTreeUsing_eq	283	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.clauseBits_injective	289	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.clauseBEq_eq	302	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.machineCheck_eq	315	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.machineLookup_eq	323	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.machineTable_eq	339	Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.stagedRun_eq	350	Classical.choice, Quot.sound, propext	E01
+S17	SatLogWidth.BitMachine.dispatchFuel_le	374	Quot.sound, propext	E01
+S28	SatResolutionCache.rename_subset	24	Quot.sound, propext	E01
+S28	SatResolutionCache.transport	32	Quot.sound, propext	E01
+S28	SatResolutionCache.transport_refutation	45	Quot.sound, propext	E01
+S28	SatResolutionCache.liftGuard	54	Quot.sound, propext	E01
+S28	SatResolutionCache.liftRefutation	87	Quot.sound, propext	E01
+S28	SatResolutionCache.restrict_covered	97	Quot.sound, propext	E01
+S28	SatResolutionCache.liftRestrictedRefutation	118	Quot.sound, propext	E01
+S28	SatResolutionCache.learnFromCache	127	Quot.sound, propext	E01
+S28	SatResolutionCache.splitRefutation	139	Quot.sound, propext	E01
+S28	SatResolutionCache.expandInputs	157	Quot.sound, propext	E01
+S28	SatResolutionCache.expandCache	179	Quot.sound, propext	E01
+S31	SatResolutionDag.Step.mono	22	none	E01
+S31	SatResolutionDag.Trace.append	28	propext	E01
+S31	SatResolutionDag.translated_subset	38	Quot.sound, propext	E01
+S31	SatResolutionDag.resolve_subset	46	Quot.sound, propext	E01
+S31	SatResolutionDag.translateStep	56	Quot.sound, propext	E01
+S31	SatResolutionDag.translateTrace	72	Quot.sound, propext	E01
+S31	SatResolutionDag.cacheBlock	90	Quot.sound, propext	E01
+S31	SatResolutionDag.restrictionCovers	102	Quot.sound, propext	E01
+S31	SatResolutionDag.compile	138	Quot.sound, propext	E01
+S31	SatResolutionDag.compileRefutation	165	Quot.sound, propext	E01
+S31	SatResolutionDag.Trace.removeDuplicates	173	Quot.sound, propext	E01
+S31	SatResolutionDag.Trace.boundBySupport	202	Classical.choice, Quot.sound, propext	E01
+S31	SatResolutionDag.Trace.removeSubsumed	211	propext	E01
+S31	SatResolutionDag.Trace.removeSubsumedRefutation	241	propext	E01
+S31	SatResolutionDag.Trace.toPlain	263	Quot.sound, propext	E01
+S31	SatResolutionDag.compilePlainRefutation	298	Quot.sound, propext	E01
+S31	SatResolutionDag.GuardFamily.subset_iff	310	Quot.sound, propext	E01
+S31	SatResolutionDag.GuardFamily.assignments_length	330	propext	E01
+S31	SatResolutionDag.GuardFamily.assignments_nodup	335	Quot.sound, propext	E01
+S31	SatResolutionDag.GuardFamily.oneLine	357	propext	E01
+S31	SatResolutionDag.GuardFamily.containsFalse	367	propext	E01
+S31	SatResolutionDag.GuardFamily.coversConflict	376	Quot.sound, propext	E01
+S31	SatResolutionDag.GuardFamily.replay	391	Quot.sound, propext	E01
+S31	SatResolutionDag.GuardFamily.exponentialGuards	403	Quot.sound, propext	E01
+S38	SatResolutionSlice.Step.dependencies	8	Quot.sound, propext	E01
+S38	SatResolutionSlice.slice	28	Quot.sound, propext	E01
+S38	SatResolutionSlice.sliceRefutation	60	Quot.sound, propext	E01
+S38	SatResolutionSlice.filterCover	76	Quot.sound, propext	E01
+S38	SatResolutionSlice.relevantGuard_false	86	Quot.sound, propext	E01
+S38	SatResolutionSlice.replayRelevant	104	Quot.sound, propext	E01
+S38	SatResolutionSlice.replaySliced	120	Quot.sound, propext	E01
+S38	SatResolutionSlice.unassignedWitnesses	140	Classical.choice, Quot.sound, propext	E01
+S38	SatResolutionSlice.sublists_length	160	propext	E01
+S38	SatResolutionSlice.sublist_mem	166	Quot.sound, propext	E01
+S38	SatResolutionSlice.linePool_length	178	propext	E01
+S38	SatResolutionSlice.linePool_mem	187	Quot.sound, propext	E01
+S38	SatResolutionSlice.BoundedReplay.traceAndSupport	212	Quot.sound, propext	E01
+S38	SatResolutionSlice.boundedReplay_refutation	237	Classical.choice, Quot.sound, propext	E01
+S38	SatResolutionSlice.pivotAbsent	257	propext	E01
+S38	SatResolutionSlice.stripPivot	264	Quot.sound, propext	E01
+S38	SatResolutionSlice.removeWeakening	274	Quot.sound, propext	E01
+S38	SatResolutionSlice.removeWeakeningRefutation	314	Classical.choice, Quot.sound, propext	E01
+S38	SatResolutionSlice.boundedReplayPure	322	Classical.choice, Quot.sound, propext	E01
+S38	SatResolutionSlice.lowerBoundTransfers	332	Classical.choice, Quot.sound, propext	E01
+S38	SatResolutionSlice.paddedHitsCollapse	342	Quot.sound, propext	E01
+S33	SatResolutionParameters.negative_nodup	14	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.negative_only	20	Quot.sound, propext	E01
+S33	SatResolutionParameters.filter_ne_length	27	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.Shape.next	42	Quot.sound, propext	E01
+S33	SatResolutionParameters.baseShape	48	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.resolventShape	54	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.traceShape	77	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.pureLowerBound	88	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.replayTradeoff	94	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.excludesFixedBudgets	102	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.allTrueResidual	116	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.fixedHitFootprint	133	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.negative_succ	150	propext	E01
+S33	SatResolutionParameters.ordinaryPrefix	156	Quot.sound, propext	E01
+S33	SatResolutionParameters.ordinaryRefutation	186	Quot.sound, propext	E01
+S33	SatResolutionParameters.pureExact	192	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.prefixAssigned	203	Quot.sound, propext	E01
+S33	SatResolutionParameters.trimmedStepGuard	208	Quot.sound, propext	E01
+S33	SatResolutionParameters.keepNextNegative	218	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.cachePrefix	229	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.cacheRefutation	271	Classical.choice, Quot.sound, propext	E01
+S33	SatResolutionParameters.rename_id	277	propext	E01
+S33	SatResolutionParameters.singleHitRefutation	286	Classical.choice, Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.flatMap_length	30	Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.flattened_length	40	Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.inputSize	49	Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.var_injective_on_holes	71	Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.pair_mem	82	Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.unsatisfiable	102	Classical.choice, Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.transfer	156	Classical.choice, Quot.sound, propext	E01
+S34	SatResolutionPigeonhole.superpolynomialReplay	175	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.criticalExists	27	Quot.sound, propext	E01
+S30	SatResolutionCritical.Critical.swapOmitted	45	propext	E01
+S30	SatResolutionCritical.emptyBad	75	Quot.sound, propext	E01
+S30	SatResolutionCritical.edgeOfSwap	81	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.mem_badRows	111	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.mem_goodRows	116	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.rows_partition	121	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.picked_spec	138	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.allEdges	143	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.widthFromBadRows	189	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.expandLiteral_correct	214	Quot.sound, propext	E01
+S30	SatResolutionCritical.expand_correct	253	Quot.sound, propext	E01
+S30	SatResolutionCritical.resolutionSound	264	Quot.sound, propext	E01
+S30	SatResolutionCritical.badResolution	278	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.divModVar	293	Quot.sound, propext	E01
+S30	SatResolutionCritical.initialBad	301	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.initialBadCount	348	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.badCountResolution	374	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.emptyBadCount	387	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.bottleneck	398	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.pigeonholeWideLine	427	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.sumMapAdd	445	Quot.sound, propext	E01
+S30	SatResolutionCritical.sumIndicators	451	Quot.sound, propext	E01
+S30	SatResolutionCritical.doubleCount	458	Quot.sound, propext	E01
+S30	SatResolutionCritical.sumLower	473	Quot.sound, propext	E01
+S30	SatResolutionCritical.sumUpper	483	Quot.sound, propext	E01
+S30	SatResolutionCritical.greedyEdge	496	Classical.choice, Quot.sound, propext	E01
+S30	SatResolutionCritical.restrictEdges_correct	546	Quot.sound, propext	E01
+S30	SatResolutionCritical.greedyRestriction	583	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.insert_ne	10	Quot.sound, propext	E01
+S35	SatResolutionRestriction.delete_insert	14	Quot.sound, propext	E01
+S35	SatResolutionRestriction.insert_delete	19	Quot.sound, propext	E01
+S35	SatResolutionRestriction.insert_lt	24	Quot.sound, propext	E01
+S35	SatResolutionRestriction.delete_lt	29	Quot.sound, propext	E01
+S35	SatResolutionRestriction.liftCritical	41	Quot.sound, propext	E01
+S35	SatResolutionRestriction.reduceWellFormed	108	Quot.sound, propext	E01
+S35	SatResolutionRestriction.reduceTruth	126	Quot.sound, propext	E01
+S35	SatResolutionRestriction.Dag.add	182	propext	E01
+S35	SatResolutionRestriction.restrictDag	195	Quot.sound, propext	E01
+S35	SatResolutionRestriction.restrictRepeated	234	Quot.sound, propext	E01
+S35	SatResolutionRestriction.Plan.empty	244	Quot.sound, propext	E01
+S35	SatResolutionRestriction.restrictRefutation	250	Quot.sound, propext	E01
+S35	SatResolutionRestriction.expandWellFormed	263	Quot.sound, propext	E01
+S35	SatResolutionRestriction.fromPure	283	Quot.sound, propext	E01
+S35	SatResolutionRestriction.pureRefutationRestricts	300	Quot.sound, propext	E01
+S35	SatResolutionRestriction.reject_some	327	none	E01
+S35	SatResolutionRestriction.restrictBase	330	Quot.sound, propext	E01
+S35	SatResolutionRestriction.mem_badList	349	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.badListNodup	361	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.badListInference	366	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.parentCount	380	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.baseSmall	391	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.dagBottleneck	409	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.dagWideLine	433	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.initialBaseGood	458	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.mem_grid	481	Quot.sound, propext	E01
+S35	SatResolutionRestriction.gridLength	493	Quot.sound, propext	E01
+S35	SatResolutionRestriction.nodupMap	501	Quot.sound, propext	E01
+S35	SatResolutionRestriction.gridNodup	507	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.dagGridWideLine	525	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.reduceWidth	558	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.wideLines_length	594	Quot.sound, propext	E01
+S35	SatResolutionRestriction.wideMem	598	Quot.sound, propext	E01
+S35	SatResolutionRestriction.countAfterRestriction	609	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.discardBlockPositive	662	Quot.sound, propext	E01
+S35	SatResolutionRestriction.countPositive	665	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.greedyStep	679	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.runGreedy	725	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.exponentialCount	741	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.reduceTo	779	Quot.sound, propext	E01
+S35	SatResolutionRestriction.refutationExponentialWith	790	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.refutationExponential	823	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.pigeonholeExponentialOfLe	828	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.pigeonholeExponential	835	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.pigeonholeReplayExponential	841	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.pairsQuadratic	849	Quot.sound, propext	E01
+S35	SatResolutionRestriction.sizeCubic	858	Quot.sound, propext	E01
+S35	SatResolutionRestriction.lePowerTwo	876	Quot.sound, propext	E01
+S35	SatResolutionRestriction.squareLePowerTwo	884	Quot.sound, propext	E01
+S35	SatResolutionRestriction.polynomialVsExponential	898	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.pigeonholeSuperpolynomialResolution	942	Classical.choice, Quot.sound, propext	E01
+S35	SatResolutionRestriction.pigeonholeSuperpolynomialReplay	950	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.criticalOfBoolean	35	Quot.sound, propext	E01
+S39	SatResolutionStrong.ClauseDagWith.addBoolean	50	Quot.sound, propext	E01
+S39	SatResolutionStrong.expandDag	56	Quot.sound, propext	E01
+S39	SatResolutionStrong.baseWithExtras	79	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.strongerExponentialWith	92	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.strongerExponential	115	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.distinctPair	130	Quot.sound, propext	E01
+S39	SatResolutionStrong.functionalityValid	143	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.ontoValid	156	Quot.sound, propext	E01
+S39	SatResolutionStrong.functionalOntoExponentialWith	166	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.functionalOntoExponential	175	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.holesForFanIn_cubic	187	Quot.sound, propext	E01
+S39	SatResolutionStrong.growingFanInExponential	196	Classical.choice, Quot.sound, propext	E01
+S39	SatResolutionStrong.unboundedFanInOneLine	206	Classical.choice, Quot.sound, propext	E01
+S36	SatResolutionRup.flip_flip	15	none	E01
+S36	SatResolutionRup.consistentCons	38	propext	E01
+S36	SatResolutionRup.Propagates.consistent	53	propext	E01
+S36	SatResolutionRup.notTautOfSubset	62	none	E01
+S36	SatResolutionRup.represented	71	none	E01
+S36	SatResolutionRup.resolveRejected	76	propext	E01
+S36	SatResolutionRup.unwind	89	Quot.sound, propext	E01
+S36	SatResolutionRup.compile	130	Quot.sound, propext	E01
+S36	SatResolutionRup.compileRefutation	161	Classical.choice, Quot.sound, propext	E01
+S36	SatResolutionRup.coveredByPivot	171	Quot.sound, propext	E01
+S36	SatResolutionRup.learnResolvent	180	Classical.choice, Quot.sound, propext	E01
+S36	SatResolutionRup.fromPure	212	Classical.choice, Quot.sound, propext	E01
+S36	SatResolutionRup.equalBudget	223	Classical.choice, Quot.sound, propext	E01
+S36	SatResolutionRup.pigeonholeRupExponential	235	Classical.choice, Quot.sound, propext	E01
+S36	SatResolutionRup.pigeonholeRupSuperpolynomial	243	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.mem_keep	24	propext	E01
+S37	SatResolutionRupAdditions.keepSubset	28	propext	E01
+S37	SatResolutionRupAdditions.survivalSubset	34	none	E01
+S37	SatResolutionRupAdditions.survivesCons	38	propext	E01
+S37	SatResolutionRupAdditions.keepCons	46	propext	E01
+S37	SatResolutionRupAdditions.dropCons	50	propext	E01
+S37	SatResolutionRupAdditions.rejectProjection	54	propext	E01
+S37	SatResolutionRupAdditions.projectedMem	68	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.projectWitness	74	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.projectPropagation	89	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.projectConflict	133	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.propagatedVariablesNodup	144	Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.propagatedInRange	164	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.projectedPropagationBudget	176	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.keepTautological	185	propext	E01
+S37	SatResolutionRupAdditions.keepNonTautological	197	propext	E01
+S37	SatResolutionRupAdditions.projectTrace	215	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.pairEndpoints	255	Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.varInRange	266	Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.pigeonholeLiteralBound	273	Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.projectPigeonhole	287	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.pigeonholeAdditionProduct	309	Classical.choice, Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.squareStep	319	Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.vocabularyGrowth	325	Quot.sound, propext	E01
+S37	SatResolutionRupAdditions.pigeonholeAdditionExponential	344	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.falsifiesCons	36	propext	E01
+S32	SatResolutionDrat.flipFalse	44	propext	E01
+S32	SatResolutionDrat.propagationSound	49	propext	E01
+S32	SatResolutionDrat.rupSound	62	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.repairOnlyLosesComplement	81	propext	E01
+S32	SatResolutionDrat.ratPreservesSatisfiability	95	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.dratPreservesSatisfiability	121	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.projectRup	140	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.asymmetricSurvives	146	propext	E01
+S32	SatResolutionDrat.keepAsymmetric	154	propext	E01
+S32	SatResolutionDrat.projectRatOn	165	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.vacuousRat	177	none	E01
+S32	SatResolutionDrat.pivotAbsent	184	none	E01
+S32	SatResolutionDrat.extensionRat	192	propext	E01
+S32	SatResolutionDrat.asymmetricBlocked	202	Quot.sound, propext	E01
+S32	SatResolutionDrat.introduceAnd	217	Quot.sound, propext	E01
+S32	SatResolutionDrat.introduceCookGate	253	Quot.sound, propext	E01
+S32	SatResolutionDrat.resolventRup	294	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.extendedResolutionToDrat	325	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.pigeonholeDratUpperOfExtended	334	Classical.choice, Quot.sound, propext	E01
+S32	SatResolutionDrat.freshPivotBreaksProjection	349	Classical.choice, Quot.sound, propext	E01
+S29	SatResolutionCook.flip_pos	20	none	E01
+S29	SatResolutionCook.flip_neg	21	none	E01
+S29	SatResolutionCook.Has.ofMem	27	none	E01
+S29	SatResolutionCook.Has.mono	30	none	E01
+S29	SatResolutionCook.rejectsGuard	42	propext	E01
+S29	SatResolutionCook.rejectsUnit	45	Quot.sound, propext	E01
+S29	SatResolutionCook.addRejected	49	none	E01
+S29	SatResolutionCook.rejectedAppend	53	propext	E01
+S29	SatResolutionCook.UnitPlan.normalize	63	Quot.sound, propext	E01
+S29	SatResolutionCook.UnitPlan.finish	95	Quot.sound, propext	E01
+S29	SatResolutionCook.UnitPlan.addReason	103	propext	E01
+S29	SatResolutionCook.UnitPlan.addList	113	propext	E01
+S29	SatResolutionCook.rowMember	136	Quot.sound, propext	E01
+S29	SatResolutionCook.rowStep	140	Quot.sound, propext	E01
+S29	SatResolutionCook.Inputs.mono	203	none	E01
+S29	SatResolutionCook.collisionAidRup	212	Quot.sound, propext	E01
+S29	SatResolutionCook.collisionRup	232	Quot.sound, propext	E01
+S29	SatResolutionCook.nativeFormula	286	Quot.sound, propext	E01
+S29	SatResolutionCook.oldRows	291	Quot.sound, propext	E01
+S29	SatResolutionCook.collisionJobMem	296	Quot.sound, propext	E01
+S29	SatResolutionCook.oldCollisions	301	Quot.sound, propext	E01
+S29	SatResolutionCook.pairBounds	314	Quot.sound, propext	E01
+S29	SatResolutionCook.collisionJobsValid	330	Classical.choice, Quot.sound, propext	E01
+S29	SatResolutionCook.gateMember	344	Quot.sound, propext	E01
+S29	SatResolutionCook.gateFresh	348	propext	E01
+S29	SatResolutionCook.addGates	360	Quot.sound, propext	E01
+S29	SatResolutionCook.addCollisions	397	Quot.sound, propext	E01
+S29	SatResolutionCook.addRows	418	Quot.sound, propext	E01
+S29	SatResolutionCook.oldVarBound	435	propext	E01
+S29	SatResolutionCook.gridFresh	441	Classical.choice, Quot.sound, propext	E01
+S29	SatResolutionCook.reduceGrid	462	Classical.choice, Quot.sound, propext	E01
+S29	SatResolutionCook.twicePairs	518	Quot.sound, propext	E01
+S29	SatResolutionCook.roundCostExact	534	Quot.sound, propext	E01
+S29	SatResolutionCook.refuteGrid	550	Classical.choice, Quot.sound, propext	E01
+S29	SatResolutionCook.pigeonholeDrat	564	Classical.choice, Quot.sound, propext	E01
+S29	SatResolutionCook.additionCountClosed	574	Quot.sound, propext	E01
+S29	SatResolutionCook.additionCountQuartic	585	Quot.sound, propext	E01
+S42	SatTseitinCache.parity_append	18	propext	E01
+S42	SatTseitinCache.restrictParity	29	Quot.sound, propext	E01
+S42	SatTseitinCache.leafPropagates	40	propext	E01
+S42	SatTseitinCache.parity_zero	48	propext	E01
+S42	SatTseitinCache.triangle_zero	55	propext	E01
+S42	SatTseitinCache.triangle_cache_collision	62	Quot.sound, propext	E01
+S42	SatTseitinCache.foldAbsent	77	propext	E01
+S42	SatTseitinCache.pivotOrder_injective	93	Classical.choice, Quot.sound, propext	E01
+S42	SatTseitinCache.labelledCharges_count	125	Classical.choice, Quot.sound, propext	E01
+S42	SatTseitinCache.baseColors	174	propext	E01
+S42	SatTseitinCache.refinementCertificate	177	propext	E01
+S42	SatTseitinCache.distinctFinalColors	185	propext	E01
+S42	SatTseitinCache.fruchtRigid	191	Quot.sound, propext	E01
+S42	SatTseitinCache.explored_sound	240	Quot.sound, propext	E01
+S42	SatTseitinCache.connectedCertificate	254	propext	E01
+S42	SatTseitinCache.fruchtRemainingConnected	259	Quot.sound, propext	E01
+S42	SatTseitinCache.fruchtCNFCollision	295	none	E01
+S42	SatTseitinCache.noResidualUnitsOrConflict	304	none	E01
+S45	SatTseitinGirth.disagreement_sublist	13	Quot.sound, propext	E01
+S45	SatTseitinGirth.disagreement_empty	28	Classical.choice, Quot.sound, propext	E01
+S45	SatTseitinGirth.disagreement_parity	47	Classical.choice, Quot.sound, propext	E01
+S45	SatTseitinGirth.charge_collision_iff	83	Classical.choice, Quot.sound, propext	E01
+S45	SatTseitinGirth.collision_requires_distance	102	Classical.choice, Quot.sound, propext	E01
+S45	SatTseitinGirth.below_distance_injective	113	Classical.choice, Quot.sound, propext	E01
+S45	SatTseitinGirth.below_distance_count	125	Classical.choice, Quot.sound, propext	E01
+S45	SatTseitinGirth.walk_boundary	151	none	E01
+S45	SatTseitinGirth.closed_walk_even	165	propext	E01
+S45	SatTseitinGirth.fixtureCNFCollision	201	none	E01
+S45	SatTseitinGirth.fixtureResidualStable	205	none	E01
+S43	SatTseitinExpansion.expansionSum	12	Quot.sound, propext	E01
+S43	SatTseitinExpansion.giantExists	26	Quot.sound, propext	E01
+S43	SatTseitinExpansion.outsideBudget	40	Quot.sound, propext	E01
+S43	SatTseitinExpansion.keepOddAcrossBridge	49	Quot.sound, propext	E01
+S43	SatTseitinExpansion.keepOddAcrossNonbridge	56	none	E01
+S43	SatTseitinExpansion.cutSum	60	Quot.sound, propext	E01
+S43	SatTseitinExpansion.nonbridgeDeletionBudget	74	Quot.sound, propext	E01
+S43	SatTseitinExpansion.HistoryPrefix.leavesLower	101	Quot.sound, propext	E01
+S43	SatTseitinExpansion.historiesBeforeCaching	115	Quot.sound, propext	E01
+S43	SatTseitinExpansion.HistoryPrefix.minForks_mem	127	Quot.sound, propext	E01
+S43	SatTseitinExpansion.exponentialHistoriesFromPartitions	145	Quot.sound, propext	E01
+S43	SatTseitinExpansion.sumBound	153	Quot.sound, propext	E01
+S43	SatTseitinExpansion.collisionBudget	165	Quot.sound, propext	E01
+S43	SatTseitinExpansion.exponentAfterMerging	173	Quot.sound, propext	E01
+S44	SatTseitinFibers.noHitParity	23	propext	E01
+S44	SatTseitinFibers.retainedPivots_independent	33	propext	E01
+S44	SatTseitinFibers.recoverSelected	53	Classical.choice, Quot.sound, propext	E01
+S44	SatTseitinFibers.assignmentsComplete	79	Quot.sound, propext	E01
+S44	SatTseitinFibers.alignedFiberBound	98	Classical.choice, Quot.sound, propext	E01
+S44	SatTseitinFibers.bucketSumBound	123	Quot.sound, propext	E01
+S44	SatTseitinFibers.canonicalFiberBound	136	Quot.sound, propext	E01
+S44	SatTseitinFibers.keyCountFromAlignedCovers	141	Quot.sound, propext	E01
+S44	SatTseitinFibers.xorSum_add	159	none	E01
+S44	SatTseitinFibers.xorSum_zero	172	none	E01
+S44	SatTseitinFibers.xorSum_single	181	propext	E01
+S44	SatTseitinFibers.collapsedCharge	200	propext	E01
+S40	SatTseitinAlignment.labelledDeletionDetermined	16	propext	E01
+S40	SatTseitinAlignment.hiddenEncodingSound	36	propext	E01
+S40	SatTseitinAlignment.filterCountUnion	52	Quot.sound, propext	E01
+S40	SatTseitinAlignment.alignmentDefect	67	Quot.sound, propext	E01
+S40	SatTseitinAlignment.exteriorBitsFromExpansion	84	Quot.sound, propext	E01
+S40	SatTseitinAlignment.alignmentClassBound	98	Classical.choice, Quot.sound, propext	E01
+S40	SatTseitinAlignment.fruchtLabelInjective	129	propext	E01
+S40	SatTseitinAlignment.insertOrdered_perm	149	none	E01
+S40	SatTseitinAlignment.orderBy_perm	159	none	E01
+S40	SatTseitinAlignment.fruchtDifferentCuts	174	none	E01
+S40	SatTseitinAlignment.fruchtSameCanonicalResidual	178	propext	E01
+S40	SatTseitinAlignment.fruchtSortedLiteralPerm	183	none	E01
+S40	SatTseitinAlignment.fruchtSortedClausePerm	186	none	E01
+S40	SatTseitinAlignment.fruchtNoPropagation	189	none	E01
+S40	SatTseitinAlignment.fruchtAlignmentDefect	198	propext	E01
+S40	SatTseitinAlignment.fruchtConnectedPaths	211	none	E01
+S46	SatTseitinRobustAlignment.supportFromDefect	7	propext	E01
+S46	SatTseitinRobustAlignment.supportFromResidual	15	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.anchoredLength	46	Classical.choice, Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.anchoredOrderExists	58	Classical.choice, Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.sumLengths	91	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.extensionsBound	101	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.extensionsCover	118	Classical.choice, Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.fixedSupportBound	143	Classical.choice, Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.smallSupportsCover	183	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.smallSupportsSound	202	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.factorWeight	224	propext	E01
+S46	SatTseitinRobustAlignment.supportWeightCount	234	propext	E01
+S46	SatTseitinRobustAlignment.sumCompare	249	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.actualAlignmentBound	261	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.connectedResidualAlignmentBound	274	Classical.choice, Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.alignmentAndDeletionBound	329	Classical.choice, Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.keysWithRobustAlignmentBudget	340	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.supportWeightLower	353	Quot.sound, propext	E01
+S46	SatTseitinRobustAlignment.cubicEstimateLimit	371	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.commonNeighborUnique	9	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.forcedByTwoAnchors	25	none	E01
+S41	SatTseitinBoundarySupports.forcedByOccupiedNeighbors	38	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.actualSupportPasses	58	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.candidatesBound	110	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.anchorCandidate	125	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.predecessorCandidate	133	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.sumLe	152	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.extensionsBound	162	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.traceIncluded	184	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.alignmentsOnSupport	195	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.withPredecessors_length	228	propext	E01
+S41	SatTseitinBoundarySupports.annotatedTrace	237	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.anchoredInjectiveBound	317	Classical.choice, Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.sumCompare	341	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.feasibleSupportBound	353	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.passesB_complete	368	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.fixtureTableCorrect	401	propext	E01
+S41	SatTseitinBoundarySupports.commonListUnique	406	Quot.sound, propext	E01
+S41	SatTseitinBoundarySupports.fixtureIntersection	415	propext	E01
+S41	SatTseitinBoundarySupports.fixtureSmallSupports	421	propext	E01
+S41	SatTseitinBoundarySupports.fixtureSmallAlignment	429	Classical.choice, Quot.sound, propext	E01
+S12	BinaryTree.numLeaves_le_two_pow_height	6	propext, Classical.choice, Quot.sound	E02
+S13	SatCatalogue.BinaryTreeEvidence.fullExpansion_height	15	propext, Classical.choice, Quot.sound	E02
+S13	SatCatalogue.BinaryTreeEvidence.fullExpansion_numLeaves	21	propext	E02
+S14	forcedByTwoAnchorsOfFiveLeEgirth	15	propext, Classical.choice, Quot.sound	E03
+S15	SatWalkParityAudit.walk_boundary_from_mathlib	66	propext, Classical.choice, Quot.sound	E04
+S15	SatWalkParityAudit.closed_walk_even_from_mathlib	74	propext, Classical.choice, Quot.sound	E04
