@@ -1,0 +1,25 @@
+# RS-02 through RS-38: exact cumulative Lean verification provenance
+
+Historical verification reconciled 26 December 2026, 06:36 CST.
+
+Research credited to Ilakkuvaselvi Manoharan (ORCID https://orcid.org/0009-0008-8073-5416). As disclosed in the original RS research records and manuscripts, the research, formalization and exposition were AI-assisted/AI-generated; independent mathematical and author review remain pending. No new proof is asserted in this evidence-only update.
+
+## Exact checked source and actual verdict
+
+The [canonical fork CI run](https://github.com/ilakkmanoharan/mathlib4/actions/runs/51866939976) and [actual job log](https://github.com/ilakkmanoharan/mathlib4/actions/runs/51866939976/job/160354768997) completed successfully on 25 December 2026 at 23:54 UTC (17:54 CST). The log explicitly checked out 72266312ea747507ec49ebb5a980b73bdb967c19, built Mathlib and ran `lake env lean MathlibTest/RecursiveMetricLimit.lean` with Lean 4.37.0-rc2, release 97c12b4b3a30da846df0acb6ea9bedffa21428ea.
+
+- [Exact checked public source](https://github.com/ilakkmanoharan/mathlib4/blob/72266312ea747507ec49ebb5a980b73bdb967c19/MathlibTest/RecursiveMetricLimit.lean), Git blob 9f5fd1b9a9b38799492a5906d038a30e3ad697d2, SHA-256 9410c51ba6b02b8e4638b3690099518938373160c30446e57c35a8498c2cc600. Both hashes independently recomputed from all 174,550 source bytes.
+- Exact same Git blob in the private LemmaPilot archive at 3490e84581331d8590e80395506cfb9f83a1c4c5, [public LemmaLib copy](https://github.com/ilakkmanoharan/lemmalib/blob/e7fad328988b77d0f7e126a0c3328cb704b13232/research/rs38-geometric-bondi-20261225/RecursiveMetricLimit.lean), [public ilak-conjectures copy](https://github.com/ilakkmanoharan/ilak-conjectures/blob/3b5124f2c0965aaede65d08d438e84957d0b0037/research/rs38-geometric-bondi-20261225/RecursiveMetricLimit.lean), and corresponding SpacetimeGeometryLab draft.
+- [Declaration manifest](RS38-Verified-Declaration-Manifest-2026-12-26.tsv) records all 525 actual, distinct named axiom reports. Each was matched against one source declaration and one unique `#print axioms` line; no report absent, duplicated, or unmatched. Five report no axioms; 520 use a subset of propext, Classical.choice, Quot.sound; none report sorryAx, native evaluator or custom axioms.
+- The workflow's own Python guard prints **"All 334 declared theorem/definition axiom reports passed."** That is a static explicit expected-list count, not the actual full output count. The 525 count is established here by matching the full exact source's 525 print declarations to the 525 actual timestamped lines of the original log, checking each reported axiom list. This is a retrospective audit of the successful historical run, not fresh Lean execution. No raw log is republished.
+- This is an owner-fork research certificate, not upstream Mathlib proof acceptance, official LeftToSolve submission, a physical result, or a proof of global coupled field dynamics.
+
+## Outstanding RS-39 and RS-40 declarations
+
+The later Mathlib fork [draft PR #11](https://github.com/ilakkmanoharan/mathlib4/pull/11) head 81f99b11d556c862edf00a271412c3349694dda5 has a different file blob, 6cffa6f627ffb45c2db8f6ad8f3a7e146cdf245e, with 569 unique print commands: the previously checked 525 plus 24 RS-39 and 20 RS-40 candidate names. No successful checker run was found for that later exact revision. While workflow metadata currently shows active, prior research records document a workflow availability blocker; this is not evidence of a completed new run. The 44 candidates are excluded from the verified manifest, and no duplicate/check-bypass or dummy commit was created. A fresh run on the exact current source with actual full axiom-reconciliation is required.
+
+## Mathematical scope and publication
+
+The restricted certificates formalize statements about metric kernels, explicit algebraic models, conditional tail/transport bounds, perturbative identities and numerical certificate infrastructure. They do not establish global Einstein–scalar well-posedness/stability, geometric optical extraction or nonlinear Bondi news. The source uses explicit conditions; synthetic checks are not observational validation or numerical relativity. The [RS-38 public preprint and source packet](https://doi.org/10.5281/zenodo.25643319) is an existing CC BY 4.0 publication, not an independently reviewed theorem. RS-39 [preprint](https://doi.org/10.5281/zenodo.25643726) and RS-40 [preprint](https://doi.org/10.5281/zenodo.25644994) retain their distinct candidate status.
+
+Historical evidence only is being indexed across the existing related owner research branches and native backups. No new paper/DOI, upstream filing, or alteration of proof source is warranted by this audit. The general project archives and SpacetimeGeometryLab are relevant; FractalDynamicsAtlas and CCChallenge are not. No unrelated venue PR or manuscript was duplicated. Existing official submission blocker [Strong BSD #274551](https://github.com/lefttosolve2/open-math-agents/pull/274551) is unchanged.
