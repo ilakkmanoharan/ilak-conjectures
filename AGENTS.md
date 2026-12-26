@@ -28,3 +28,7 @@ This section takes precedence over blanket destination lists above whenever they
 - Preserve earlier revisions and historical PRs; do not delete or rewrite them to implement new routing. Stop adding new out-of-scope material. Fix only the current routing metadata without destroying provenance.
 
 Future research agents should apply this checklist automatically without another reminder.
+
+## Topic-aware research routing — owner directive 2026-12-25
+
+Maximize eligible dissemination while keeping topics separate. SpacetimeGeometryLab is exclusively for spacetime geometry, gravitation, Einstein–matter and directly related papers/PRs. FractalDynamicsAtlas and CCChallenge are exclusively for Collatz, generalizations, and directly fractal-inspired papers/PRs. Do not append unrelated Yang–Mills, spacetime or other research to those topic-specific review branches. General research archives (LemmaPilot, LemmaPilot-backup, LemmaLib, LemmaLib-backup, ilak-conjectures, Book Writing, LemmaPilot-evidence) may carry distinct topical packets. External owner forks must use topical research-only staging and obey upstream venue scope, proof-check, overlap and contribution requirements. Do not treat an archival PR as upstream submission or acceptance. Preserve provenance, original evidence and contributor credit. Do not delete historical research records or publish private data. [Canonical rulebook update](https://github.com/ilakkmanoharan/LemmaPilot/pull/90).
