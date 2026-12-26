@@ -35,6 +35,10 @@
     {
       "label": "VerifierAdapter.lean",
       "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/d09782453c66f9e413bd9b25e011cc710e6c1ad7/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
+    },
+    {
+      "label": "Pinned Cook–Levin verifier-adapter source and historical check evidence",
+      "href": "https://github.com/ilakkmanoharan/lemmalib/blob/ec04d656745e0ddc7cdf40779de07837b48ed5cd/lean/pnp-cook-levin-bridge/ARCHIVE-EVIDENCE.md"
     }
   ],
   "journal": "SciLayer Systems",
