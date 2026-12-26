@@ -1,0 +1,5 @@
+{
+  "alternate_prefix_comparisons": 31000,
+  "maximum_witness_replays": 93,
+  "cycle_bound_replays": 2
+}

@@ -1,0 +1,12 @@
+{
+  "period_cap": 10000,
+  "verified_bound": 4000000,
+  "eliminated_periods": 10000,
+  "unresolved": [],
+  "largest_upper": {
+    "upper": 3323101,
+    "period": 9971,
+    "odd": 6291
+  },
+  "scope": "non-target primitive shortcut cycles only; bound arithmetic, does not prove absence of all cycles"
+}
