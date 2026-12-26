@@ -13,3 +13,7 @@ For **every substantive research progress event and every related PR**, includin
 
 This is a standing project workflow, not an exemption from privacy, venue eligibility, consent, or accurate mathematical/research reporting. For historical PRs, preserve the prior revision and cross-link related work without duplicating unrelated active submissions.
 
+
+
+## Research dissemination / author indexing
+Follow RESEARCH_ROUTING_RULEBOOK.md; maintain author public ORCID and Google Scholar profile only with authorized access, preserve scope, no duplicate or ineligible postings.
