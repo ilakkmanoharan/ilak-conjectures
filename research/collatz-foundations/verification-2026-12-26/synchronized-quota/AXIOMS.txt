@@ -1,0 +1,16 @@
+GitHub Codespaces verification, 2026-12-15
+Lean 4.33.1 (x86_64-unknown-linux-gnu), commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+lean +leanprover/lean4:v4.33.1 -o Solution.olean Solution.lean
+LEAN_PATH=. lean +leanprover/lean4:v4.33.1 Audit.lean
+Public theorem audit:
+
+'CollatzQuota.shortcut_clock' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.six_step_quota' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.odd_step_quota' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.exact_stopping_time' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.seeds_distinct' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.weighted_size' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.lower_size' depends on axioms: [propext, Quot.sound]
+'CollatzQuota.stopping_time_bound' depends on axioms: [propext, Quot.sound]
+
+Solution.lean SHA-256: 9eab7b50a27526ec42f0a3895f966bf126dd615517132c7a2ce590d492a1288f

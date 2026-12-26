@@ -1,0 +1,14 @@
+GitHub Codespaces, Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6.
+Mathlib revision: 0df444a360eaa60ab8c11dca51a86af692955474 (v4.33.1).
+Command from the pinned Mathlib project's directory: lake env lean /absolute/path/to/Descent.lean
+The checked Codespaces copy was named Foundations.lean and had the same bytes as Descent.lean.
+Exit status: 0.
+
+'TensorGeometryRoadmap.energy_descent_implies_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorGeometryRoadmap.eventual_descent_iff_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorGeometryRoadmap.affine_compose' depends on axioms: [propext]
+'TensorGeometryRoadmap.affine_endpoint_descends_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorGeometryRoadmap.affine_whole_set_descends_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorGeometryRoadmap.affine_nat_descent' depends on axioms: [propext]
+'TensorGeometryRoadmap.cycle_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TensorGeometryRoadmap.least_stable_iff_common' depends on axioms: [propext, Classical.choice, Quot.sound]
