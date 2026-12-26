@@ -16,7 +16,7 @@ A public research record for conjectures, exact reductions, conditional hypothes
 ## Explore
 
 - [114 published preprints](PAPERS.md) — 95 previously archived papers and 19 additional exact source manuscripts, existing licenses and canonical sources.
-- [353 authored GitHub PR records](PULL_REQUESTS.md) — including drafts, merged, closed and open; private links stay access-controlled.
+- [353 historical authored GitHub PR records plus 92 recent PR links](PULL_REQUESTS.md) — including drafts, merged, closed and open; private links stay access-controlled.
 - [Additional research and draft source archive](DRAFTS.md) — 96 author-owned research, book and formal source files.
 - [External venues](VENUES.md) — CCC, alphaXiv, Zenodo, DeepMind, Mathlib, CSLib, TauCeti, LeftToSolve.
 - [Published Phase 2 SciLayer paper](https://sci-layer.vercel.app/articles/collatz-fractal-atlas-survivor-entropy-coupling) · [PDF](https://sci-layer.vercel.app/papers/collatz-fractal-atlas-survivor-entropy-coupling/paper.pdf).
