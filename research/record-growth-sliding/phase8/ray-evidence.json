@@ -1,0 +1,125 @@
+{
+  "blocks_checked": 1020,
+  "coefficient_scan_checks": {
+    "coefficient-evidence-100m.json": {
+      "exact_thresholds_checked": 512,
+      "record_witnesses_replayed": 19
+    },
+    "coefficient-evidence.json": {
+      "exact_thresholds_checked": 512,
+      "record_witnesses_replayed": 15
+    }
+  },
+  "exact_factor_distinctness": [
+    {
+      "minimum_unique_factor_length": 64,
+      "starts": 129
+    },
+    {
+      "minimum_unique_factor_length": 88,
+      "starts": 257
+    },
+    {
+      "minimum_unique_factor_length": 90,
+      "starts": 513
+    },
+    {
+      "minimum_unique_factor_length": 122,
+      "starts": 1025
+    },
+    {
+      "minimum_unique_factor_length": 154,
+      "starts": 2049
+    },
+    {
+      "minimum_unique_factor_length": 168,
+      "starts": 4097
+    },
+    {
+      "minimum_unique_factor_length": 206,
+      "starts": 8193
+    }
+  ],
+  "forced_lift_blocks": 255,
+  "horizon": 16384,
+  "initial_ones": 64,
+  "lift_jumps": 8235,
+  "max_gap_since_lift": 12,
+  "max_integer_profile_error": 3,
+  "note": "Constructed symbolic ray, not an orbit of any fixed positive integer.",
+  "parity_word_sha256": "7ac7daa5e3758b847a1df0dcd0ef95929bce86bf586cd9459b11ef422aa733a4",
+  "prefix_residue_replays": [
+    {
+      "endpoint_bit_length": 102,
+      "horizon": 64,
+      "last_lift": 64,
+      "odd_count": 64,
+      "representative_bit_length": 64,
+      "representative_digest": "12a3ae445661ce5dee78d0650d33362dec29c4f82af05e7e57fb595bbbacf0ca"
+    },
+    {
+      "endpoint_bit_length": 166,
+      "horizon": 128,
+      "last_lift": 127,
+      "odd_count": 105,
+      "representative_bit_length": 127,
+      "representative_digest": "5242a4fe05442c8f49672e9c23e0884137b9498357a8236323a68928b76aff76"
+    },
+    {
+      "endpoint_bit_length": 294,
+      "horizon": 256,
+      "last_lift": 254,
+      "odd_count": 187,
+      "representative_bit_length": 254,
+      "representative_digest": "5f222889bcc34862a6ff628e8dd92aaae46a86df00d0c20aebcea023ed725632"
+    },
+    {
+      "endpoint_bit_length": 554,
+      "horizon": 512,
+      "last_lift": 510,
+      "odd_count": 351,
+      "representative_bit_length": 510,
+      "representative_digest": "9281f2fdc245bf1369ed9134f1b80f4bae5028844ebd815285e59ea966ca6758"
+    },
+    {
+      "endpoint_bit_length": 1072,
+      "horizon": 1024,
+      "last_lift": 1024,
+      "odd_count": 676,
+      "representative_bit_length": 1024,
+      "representative_digest": "4fd5f818a55ef894ca79357dfc000f501bfc378933961d677a3c1ea542065b84"
+    },
+    {
+      "endpoint_bit_length": 2099,
+      "horizon": 2048,
+      "last_lift": 2048,
+      "odd_count": 1324,
+      "representative_bit_length": 2048,
+      "representative_digest": "970b298cb9841eada2c4ffcf5994d618110b73f9e7b055671034eef385d59236"
+    },
+    {
+      "endpoint_bit_length": 4152,
+      "horizon": 4096,
+      "last_lift": 4096,
+      "odd_count": 2620,
+      "representative_bit_length": 4096,
+      "representative_digest": "c32df56dd6357cd2111791d842dbe1b9409a27ec5ab0311fbee024d17ef87fb7"
+    },
+    {
+      "endpoint_bit_length": 8253,
+      "horizon": 8192,
+      "last_lift": 8191,
+      "odd_count": 5208,
+      "representative_bit_length": 8191,
+      "representative_digest": "f24195815f5020680ddea776d462cd6070522e960cd1d0c9b367cd1506d080fc"
+    },
+    {
+      "endpoint_bit_length": 16454,
+      "horizon": 16384,
+      "last_lift": 16383,
+      "odd_count": 10382,
+      "representative_bit_length": 16383,
+      "representative_digest": "7e94cc9aabce90e927e0f75e9454d894b29e90cc4372833872f717d6ae821a19"
+    }
+  ]
+}

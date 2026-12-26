@@ -1,0 +1,1 @@
+PASS: byte-identical independent depth-nine searches; depth-eight cross-check; edge counts and direct lag witnesses; exact residue count and bounds.
