@@ -1,0 +1,113 @@
+source_id	declaration	reported_axioms	evidence_id	grade
+S01	LemmaPilot.Collatz.classical_simulates_shortcut	propext, Quot.sound	E01	historical-named-note-no-original-digest
+S02	LemmaPilot.Collatz.ternary_cycle_trace	none	E01	historical-named-note-no-original-digest
+S02	LemmaPilot.Collatz.ternary_least_period	propext, Quot.sound	E01	historical-named-note-no-original-digest
+S02	LemmaPilot.Collatz.ternary_entry_iff_first_descent	propext, Quot.sound	E01	historical-named-note-no-original-digest
+S03	hilbert_six_growth_constant	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_survival_density_constant	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_cycle_length_from_counts	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_offset_tracks_residue	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_floor_equivalence	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_restricted_floor	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_filter_constants	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_four_seed_step	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_four_seed_gap	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_translated_digit	propext, Classical.choice, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_small_starts_divisible_after_shift	propext	E02	historical-named-note-no-original-digest
+S03	hilbert_cycle_power_comparisons	propext	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_step_growth_constants	propext	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_inverse	propext	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_offset_certificate	propext	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_complexity_power_gap	propext	E02	historical-named-note-no-original-digest
+S03	hilbert_residue_class_spacing	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_binary_exit_lifts_distinct	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_larger_child_exceeds_modulus	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_lift_positive_seed_obstruction	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_distinct_tags_block_aligned_match	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_prefix_offset	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_consecutive_prefix_lower_bound	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_original_seed_lower_bound	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S03	hilbert_seven_filter_zero_propagates	propext, Quot.sound	E02	historical-named-note-no-original-digest
+S04	TernaryExactStopping.exact_stopping_in_each_class	propext, Quot.sound	E03	historical-original-source-digest-matched
+S04	TernaryExactStopping.zero_run	propext	E03	historical-original-source-digest-matched
+S04	TernaryExactStopping.four_power_mod_three	propext	E03	historical-original-source-digest-matched
+S04	TernaryExactStopping.three_power_mod_seven_ne_zero	propext, Quot.sound	E03	historical-original-source-digest-matched
+S04	TernaryExactStopping.class_witness	propext, Quot.sound	E03	historical-original-source-digest-matched
+S05	TernaryExpandingBlocks.repeated_block_dvd	propext, Classical.choice, Quot.sound	E03	historical-original-source-digest-matched
+S05	TernaryExpandingBlocks.growth	propext, Classical.choice, Quot.sound	E03	historical-original-source-digest-matched
+S05	TernaryExpandingBlocks.repeated_block	propext, Classical.choice, Quot.sound	E03	historical-original-source-digest-matched
+S06	TernaryFractionalWindows.one_step_nesting	propext, Classical.choice, Quot.sound	E03	historical-original-source-digest-matched
+S06	TernaryFractionalWindows.paired_step_nesting	propext, Classical.choice, Quot.sound	E03	historical-original-source-digest-matched
+S06	TernaryFractionalWindows.two_tests_do_not_force_the_step	none	E03	historical-original-source-digest-matched
+S07	TernaryPairedCeiling.residue_flips	propext, Quot.sound	E03	historical-original-source-digest-matched
+S07	TernaryPairedCeiling.paired_ceiling	propext, Quot.sound	E03	historical-original-source-digest-matched
+S07	TernaryPairedCeiling.multiple_of_seven	propext, Quot.sound	E03	historical-original-source-digest-matched
+S07	TernaryPairedCeiling.paired_recurrence	propext, Quot.sound	E03	historical-original-source-digest-matched
+S12	hilbert_six_growth_constant	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_survival_density_constant	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_small_starts_divisible_after_shift	propext	E04	historical-original-source-digest-matched
+S12	hilbert_cycle_power_comparisons	propext	E04	historical-original-source-digest-matched
+S12	hilbert_cycle_length_from_counts	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_residue_class_spacing	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_binary_exit_lifts_distinct	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_larger_child_exceeds_modulus	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_lift_positive_seed_obstruction	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_step_growth_constants	propext	E04	historical-original-source-digest-matched
+S12	hilbert_distinct_tags_block_aligned_match	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_prefix_offset	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_inverse	propext	E04	historical-original-source-digest-matched
+S12	hilbert_seven_offset_certificate	propext	E04	historical-original-source-digest-matched
+S12	hilbert_seven_consecutive_prefix_lower_bound	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_complexity_power_gap	propext	E04	historical-original-source-digest-matched
+S12	hilbert_seven_offset_tracks_residue	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_floor_equivalence	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_restricted_floor	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_original_seed_lower_bound	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_filter_zero_propagates	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_filter_constants	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_four_seed_step	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_four_seed_gap	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_translated_digit	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_pair_gap	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_pair_subset_constant	propext	E04	historical-original-source-digest-matched
+S12	hilbert_seven_constant_digit_forces_gap	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_midpoint_step	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_three_shift_coefficient	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_affine_digit_relation	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_affine_slope	propext, Quot.sound	E04	historical-original-source-digest-matched
+S12	hilbert_seven_affine_rigidity	propext, Classical.choice, Quot.sound	E04	historical-original-source-digest-matched
+S08	CollatzPeriodicParity.block_identity	propext, Quot.sound	E05	historical-named-note-no-original-digest
+S08	CollatzPeriodicParity.block_divisibility	propext, Quot.sound	E05	historical-named-note-no-original-digest
+S09	TernaryExitPhase.expanding_phase	propext, Quot.sound	E06	historical-named-note-no-original-digest
+S09	TernaryExitPhase.contracting_phase	propext, Quot.sound	E06	historical-named-note-no-original-digest
+S09	TernaryExitPhase.first_two_contractions	propext, Classical.choice, Quot.sound	E06	historical-named-note-no-original-digest
+S09	TernaryExitPhase.return_requires_three	propext, Classical.choice, Quot.sound	E06	historical-named-note-no-original-digest
+S10	CollatzAperiodicResidue.states_eq_of_close_congruent	propext, Classical.choice, Quot.sound	E07	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.phase_cycles	none	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.append	none	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.block_exact	propext, Quot.sound	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.block_phase	propext, Quot.sound	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.block_growth	propext, Quot.sound	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.shift	propext, Quot.sound	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.power_inverse	propext, Quot.sound	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.arbitrary_five_step_blocks	propext, Quot.sound	E08	historical-named-note-no-original-digest
+S11	TernaryPhaseGaps.block_itinerary	propext, Classical.choice, Quot.sound	E08	historical-named-note-no-original-digest
+S13	CollatzRepeatResidue.cancel_odd	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S13	CollatzRepeatResidue.repeat_residue	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S14	CollatzTailDensity.shortcut_prefix	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S14	CollatzTailDensity.densitySlack_pays	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S14	CollatzTailDensity.residue27_residual	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S15	CollatzTailDensity.product_above_cutoff	propext, Quot.sound	E09	historical-named-note-no-original-digest
+S15	CollatzTailDensity.small_seed_hits_one	propext, Quot.sound	E09	historical-named-note-no-original-digest
+S15	CollatzTailDensity.residue27_q9_densitySlack	propext, Quot.sound	E09	historical-named-note-no-original-digest
+S15	CollatzTailDensity.densitySlack_hits_cutoff	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S15	CollatzTailDensity.densitySlack_iff_hits_one	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S15	CollatzTailDensity.small_tail_residual	propext, Classical.choice, Quot.sound	E09	historical-named-note-no-original-digest
+S16	CollatzFourBlock.midpoint_propagates	propext, Quot.sound	E10	historical-named-note-no-original-digest
+S16	CollatzFourBlock.surviving_progression_gap	propext, Quot.sound	E10	historical-named-note-no-original-digest
+S16	CollatzFourBlock.no_infinite_surviving_progression	propext, Quot.sound	E10	historical-named-note-no-original-digest
+S18	CollatzResidue27.oddCount_add_pow	propext, Quot.sound	E11	historical-named-note-no-original-digest
+S18	CollatzResidue27.credit_at_sixteen	propext, Quot.sound	E11	historical-named-note-no-original-digest
+S18	CollatzResidue27.credit_by_sixteen	propext, Quot.sound	E11	historical-named-note-no-original-digest
+S18	CollatzResidue27.ordinary_witness	propext, Classical.choice, Quot.sound	E11	historical-named-note-no-original-digest
+S18	CollatzResidue27.residual_second_wave	propext, Classical.choice, Quot.sound	E11	historical-named-note-no-original-digest
