@@ -25,3 +25,7 @@ LeftToSolve author: https://lefttosolve.com/a/ilakkmanoharan
 ORCID: https://orcid.org/0009-0008-8073-5416
 
 Keep conjectures, conditional reductions, exact analytical proofs, kernel-checked source, finite tests and upstream acceptance separate. Public routing follows the owner-approved scope. No private-only theory content, credentials, conversations unrelated to research, or unreleased proofs are exported. Existing private-only materials retain their previous access restrictions.
+
+## 27 December 2026 follow-up
+
+- [YM-GR-01 / 04 / 06 / 05 — four individual manuscripts, checked Lean companions and reproducibility evidence](interaction-rotation-curvature/ym-gr-followup/README.md). All 20 named discrete supporting theorems passed in pinned Lean 4.33.1 CI; 16 finite regression tests passed. Continuum and quantum obligations remain open.
