@@ -1,0 +1,3 @@
+# Historical PR reconciliation — ilak-conjectures
+
+Inventory date 2026-12-27. 23 available PRs indexed; 0 descriptions with no explicit paper/manuscript/preprint/PDF mention; 0 of these changed-file inventories completed; 0 had candidate manuscript/PDF paths. 0 had no candidate paper among the examined changed files, which is not proof a corresponding paper is absent elsewhere. 0 diff scans exceeded the bounded page limit. Inspect the per-PR list, classify research vs operational, resolve existing source and DOI before generating missing papers. Preserve prior timestamps. No historical PR content was overwritten solely on the basis of the heuristic.
