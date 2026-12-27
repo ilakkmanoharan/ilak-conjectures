@@ -236,3 +236,17 @@ Snapshot: 2026-12-27 (America/Chicago). Owner PRs retrieved across all states. T
 - Lean changed-path candidates (2; not a new kernel check): [new-conjectures-catelog/CCGV_reductions_candidate.lean](https://github.com/ilakkmanoharan/ilak-conjectures/blob/863d6bc9ca0b9383a6fe46981cd57f9acde005ac/new-conjectures-catelog/CCGV_reductions_candidate.lean); [new-conjectures-catelog/verification/CCGV-core-2026-12-27/CCGV_core_verified.lean](https://github.com/ilakkmanoharan/ilak-conjectures/blob/863d6bc9ca0b9383a6fe46981cd57f9acde005ac/new-conjectures-catelog/verification/CCGV-core-2026-12-27/CCGV_core_verified.lean).
 - Read audit files: [new-conjectures-catelog/ROUTING_RECEIPTS.md](https://github.com/ilakkmanoharan/ilak-conjectures/blob/863d6bc9ca0b9383a6fe46981cd57f9acde005ac/new-conjectures-catelog/ROUTING_RECEIPTS.md) (blob `9fbc273144ebe393ce20207cc5acbec6079f56e4`); [new-conjectures-catelog/ROUTING_RECEIPTS-FOLLOWUP.md](https://github.com/ilakkmanoharan/ilak-conjectures/blob/863d6bc9ca0b9383a6fe46981cd57f9acde005ac/new-conjectures-catelog/ROUTING_RECEIPTS-FOLLOWUP.md) (blob `891eaadacaaea298b849863de8c5a4d9641ec3ad`); [new-conjectures-catelog/CCGV-RELEASE-RECEIPT-2026-12-27.md](https://github.com/ilakkmanoharan/ilak-conjectures/blob/863d6bc9ca0b9383a6fe46981cd57f9acde005ac/new-conjectures-catelog/CCGV-RELEASE-RECEIPT-2026-12-27.md) (blob `6692798b03e071b5305e8b45660136c414c3dbfe`).
 - Recorded CI evidence: https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52182552895.
+
+## Remediation additions after inventory snapshot
+
+### Exact H2 manuscript association (YM-32 and YM-33)
+
+- [Existing SciLayer preprint](https://sci-layer.vercel.app/articles/yang-mills-conditional-spectral-reductions); [prior finite-measure preprint](https://doi.org/10.5281/zenodo.25641912); [exact public sources and selected checker receipts](https://github.com/ilakkmanoharan/ilak-conjectures/blob/2bcb14250944900533c4bb26a743dc2b83a15ca3/research/yang-mills-wilson-2026-12-24/h2-certificates/README.md).
+- Exact current original Lean source blobs matched the published archive: H2-32 `e8298596b1931928f950d426c2d790ce0d2a6486`; H2-33 `4d34bc2664c9a14c23d6dfcddce34d35dbacf2ec`. The original and post-merge checker verdicts are recorded as accepted with permitted standard axioms, not a new run.
+
+Neither physical H1 hypothesis nor the full mass gap is proved.
+
+### SG and RS companion manuscripts
+
+- [Metric Distortion, Causal Boundaries and Dimension: Fifteen Scoped Reductions in Spacetime Geometry](https://github.com/ilakkmanoharan/ilak-conjectures/blob/e0a57f2ab70fe16b8b2a9f898fcad63e16e3085a/research-audit/2026-12-27/manuscripts/SG01-SG15_PAPER.md) — source-grounded archival research manuscript; covers all numbered results, with original Lean/test scope and pinned public provenance. [Existing public archive PR #24](https://github.com/ilakkmanoharan/lemmalib/pull/24). No new DOI or kernel run; SciLayer source staged pending venue release/review.
+- [Recursive Metric Refinement, Curvature and Spectral Dimension: Eleven Mathematical Reductions and Control Experiments](https://github.com/ilakkmanoharan/ilak-conjectures/blob/d6117376bf5aa912d49b0c94710154b3b6d1d09a/research-audit/2026-12-27/manuscripts/RS01-RS11_PAPER.md) — source-grounded archival research manuscript; covers all numbered results, with original Lean/test scope and pinned public provenance. [Existing public archive PR #25](https://github.com/ilakkmanoharan/lemmalib/pull/25). No new DOI or kernel run; SciLayer source staged pending venue release/review.
