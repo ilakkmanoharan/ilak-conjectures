@@ -37,3 +37,8 @@ Maximize eligible dissemination while keeping topics separate. SpacetimeGeometry
 ## Author-profile and bibliographic routing — owner directive (2026-12-25)
 
 For all eligible public research releases, record the canonical preprint DOI and ORCID https://orcid.org/0009-0008-8073-5416 (Ilakkuvaselvi Manoharan). Check and update the owner's ORCID Works and Google Scholar profile https://scholar.google.com/citations?user=15tm5G8AAAAJ when authorized and authenticated, deduplicate by DOI/title, and label preprints honestly; never report manual addition as indexing or publication as peer review. Record receipt or blocker. Do not publish private credentials or make personal attestations for the owner. Topic-specific routing and venue policies take priority over numerical dissemination targets.
+
+
+## Append-only new conjectures catalog (owner directive, 2026-12-27)
+
+For every authorized new conjecture, preserve the source conversation in `theroy/` and extend `new-conjectures-catelog/MASTER-LIST.md` and its machine-readable register by concept with a source-chat URL (or explicit unknown), objective introduction, distinct paper, proof status, next obligation, focused PR and verified routing receipts. Follow `new-conjectures-catelog/AGENTS.md`. Keep original discussion immutable and respect private-only and topic restrictions. Do not invent chat links or conflate proposed hypotheses, checked reductions, published preprints and upstream acceptance.
