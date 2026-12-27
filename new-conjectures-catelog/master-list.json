@@ -2146,6 +2146,66 @@
         "CCChallenge": "not applicable"
       },
       "upstream": "No eligible nonduplicate contribution confirmed"
+    },
+    {
+      "id": "CCGV-07B",
+      "title": "Local Euler–Poisson disk waves",
+      "concept": "Galactic dynamics",
+      "status": "Analytical conditional reduction; restricted integer Lean support verified; full physics open",
+      "description": "Local Euler–Poisson disk waves",
+      "source_chat": "https://chatgpt.com/share/6b318db5-ca3c-83ea-832b-504c40f36e16",
+      "followup_chat": null,
+      "paper": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/802a950e3759f6c8e1ac0ed56c5742b2354a4241/research/CCGV-07B/Research_Paper.pdf",
+      "manuscript": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/802a950e3759f6c8e1ac0ed56c5742b2354a4241/research/CCGV-07B/manuscript.md",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/21",
+      "commit": "802a950e3759f6c8e1ac0ed56c5742b2354a4241",
+      "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
+      "next": "Nonlinear Euler–Poisson and collisionless disk continuation"
+    },
+    {
+      "id": "CCGV-08B",
+      "title": "Covariant interaction workload",
+      "concept": "Computational spacetime",
+      "status": "Analytical conditional reduction; restricted integer Lean support verified; full physics open",
+      "description": "Covariant interaction workload",
+      "source_chat": "https://chatgpt.com/share/6b318db5-ca3c-83ea-832b-504c40f36e16",
+      "followup_chat": null,
+      "paper": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/fee1d89b375e8802225450656915371b3f7c8eb3/research/CCGV-08B/Research_Paper.pdf",
+      "manuscript": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/fee1d89b375e8802225450656915371b3f7c8eb3/research/CCGV-08B/manuscript.md",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/19",
+      "commit": "fee1d89b375e8802225450656915371b3f7c8eb3",
+      "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
+      "next": "Covariant conserved action and independent calibration"
+    },
+    {
+      "id": "CCGV-11B",
+      "title": "Double-null Yang–Mills flux thresholds",
+      "concept": "Yang–Mills and general relativity",
+      "status": "Analytical conditional reduction; restricted integer Lean support verified; full physics open",
+      "description": "Double-null Yang–Mills flux thresholds",
+      "source_chat": "https://chatgpt.com/share/6b318db5-ca3c-83ea-832b-504c40f36e16",
+      "followup_chat": null,
+      "paper": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/a806d9cc5249e6b6359eabd718827c29d3cbba54/research/CCGV-11B/Research_Paper.pdf",
+      "manuscript": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/a806d9cc5249e6b6359eabd718827c29d3cbba54/research/CCGV-11B/manuscript.md",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/18",
+      "commit": "a806d9cc5249e6b6359eabd718827c29d3cbba54",
+      "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
+      "next": "Compatible characteristic data and trapped-sphere existence"
+    },
+    {
+      "id": "CCGV-12B",
+      "title": "SLACS exploratory lensing–dynamics comparison",
+      "concept": "Observational distinguishability",
+      "status": "Analytical conditional reduction; restricted integer Lean support verified; full physics open",
+      "description": "SLACS exploratory lensing–dynamics comparison",
+      "source_chat": "https://chatgpt.com/share/6b318db5-ca3c-83ea-832b-504c40f36e16",
+      "followup_chat": null,
+      "paper": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/8293f6c2c7a6d7a52f1cc5996de18fe39624953e/research/CCGV-12B/Research_Paper.pdf",
+      "manuscript": "https://github.com/ilakkmanoharan/ilak-conjectures/blob/8293f6c2c7a6d7a52f1cc5996de18fe39624953e/research/CCGV-12B/manuscript.md",
+      "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/20",
+      "commit": "8293f6c2c7a6d7a52f1cc5996de18fe39624953e",
+      "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
+      "next": "Raw strong-lens data, stellar kinematics and full comparison"
     }
   ]
 }
