@@ -34,3 +34,21 @@ This section supersedes the earlier venue-status entries, preserving the origina
 - **Publication strategy:** One consolidated alphaXiv parent record and one SciLayer collection, not nine overlapping records. All eight standalone module papers are in the public canonical packet; repository pull requests link the individual papers and proofs.
 - **Scope and limitations:** Sixteen elementary supporting Lean statements, 6,351 synthetic regression cases, eight open research hypotheses. Publication is not peer review, empirical confirmation, or proof of the physical hypotheses. No new mathematics or proof-source changes in this receipts-only update. Hosted CI and backup synchronization of these receipt commits are checked separately.
 - **Next decisive objective:** Derive a quantitative causal/continuum correspondence with local conserved flux, operationally identifiable observables and falsifiable predictions, and obtain independent mathematical review before any broader physical claim.
+
+
+## Verified Zenodo publication — 2026-12-27 (America/Chicago)
+
+Supersedes prior pending Zenodo entries. Zenodo published v1.0, public CC BY 4.0: [record](https://zenodo.org/records/25704476) · [DOI](https://doi.org/10.5281/zenodo.25704476). All nine PDFs downloaded from the pinned public release were uploaded; published file list shows matching MD5 checksums for every original. The parent and eight overlapping standalone notes share one record/DOI, with each module separately downloadable; no separate alphaXiv module records claimed. Standing author authorization and explicit CC BY 4.0 approval were provided. AI-assisted preprint with restricted formal supporting claims and open physical hypotheses; no independent scientific validation or peer review asserted. [Current receipt](https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/theory/CSBAD/PUBLICATION_RECEIPTS.md).
+
+
+### CSBAD Zenodo published file receipt
+
+- [CSBAD_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD_Research_Paper.pdf?download=1) — MD5 `3416f1ff2cc0d67226f2ea1309ccf938`.
+- [CSBAD-01_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-01_Research_Paper.pdf?download=1) — MD5 `769636f5cf878b6425dc2ffc6e021fe1`.
+- [CSBAD-02_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-02_Research_Paper.pdf?download=1) — MD5 `5dfdcb2970543689118ce38a07c29a70`.
+- [CSBAD-03_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-03_Research_Paper.pdf?download=1) — MD5 `87c5b5b9967e16edb81088f42fd2777b`.
+- [CSBAD-04_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-04_Research_Paper.pdf?download=1) — MD5 `12f71389c613d33657c6d3d5adb31854`.
+- [CSBAD-05_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-05_Research_Paper.pdf?download=1) — MD5 `ece34b6327eb4017f5416754c4968efc`.
+- [CSBAD-06_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-06_Research_Paper.pdf?download=1) — MD5 `15401a920f209c6d7af9023d8ba1eb67`.
+- [CSBAD-07_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-07_Research_Paper.pdf?download=1) — MD5 `42cf7ef251cb0008528dd6b3af0b62b8`.
+- [CSBAD-08_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-08_Research_Paper.pdf?download=1) — MD5 `fe513f19ba6d59a140cc316444ebe530`.
