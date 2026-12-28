@@ -199,3 +199,7 @@ Deduplicate by exact version, DOI, author, manuscript/PDF, and checksum. Verify 
 Published and explicitly verified Open on 2026-12-27: **Exact Future-Minimum Cells, Density-Height Equivalence, and Eight-Expansion Cycle Exclusion** — [Zenodo](https://zenodo.org/records/25641728) · [DOI](https://doi.org/10.5281/zenodo.25641728). Initial observed dashboard totals above predate this publication; at least 94 open published Zenodo entries are now established from this audit, subject to later account changes. alphaXiv pending. See [checksum receipt](PUBLICATION_RECEIPTS.md).
 
 Second additional published and independently checked Open record: **Productive Record-Cell Graphs, Joint Congruence Obstructions, and Ten-Expansion Cycle Exclusion** — [Zenodo](https://zenodo.org/records/25642477) · [DOI](https://doi.org/10.5281/zenodo.25642477). This brings the observed published open-record count from this audit to at least 95, subject to later dashboard changes. alphaXiv pending. [Checksum receipt](PUBLICATION_RECEIPTS.md).
+
+### CSBAD — verified subsequent publication
+
+**Computational Spacetime and Biological Agent Dynamics** — [alphaXiv public AI Track preprint](https://www.alphaxiv.org/abs/2612.computational-spacetime-biological-dynamics), CC BY 4.0; [canonical parent and eight public module PDFs](https://github.com/ilakkmanoharan/ilak-conjectures/tree/64b668fad6cba3078cd70406065ebbb61a71fceb/theory/CSBAD). Zenodo file upload awaiting completion; no DOI claimed. [Detailed receipt](PUBLICATION_RECEIPTS.md).
