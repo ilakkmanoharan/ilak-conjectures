@@ -51,6 +51,10 @@ Receipt batch: 2026-12-27. These six alphaXiv AI Track preprint pages and relate
 - DOI: https://doi.org/10.5281/zenodo.25638691
 - Version/evidence: Matching research title and author; PDF byte identity was not checked. Conditional/restricted estimates; the fully coupled global stability and Bondi extraction problems remain open.
 
+## Broader catalogue inventory
+
+[Cross-venue coverage audit (32 alphaXiv records, 93 Open Zenodo records, and catalogue gaps)](VENUE_COVERAGE.md). Observed account listings are distinguished from the six individually checked public publication pages above.
+
 ## Scope and next audit
 
 This receipt covers six publications, not the complete research archive. The wider [Ilak Conjectures paper catalogue](https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/PAPERS.md) contains 114 SciLayer entries; later research packets may be indexed separately. Verify each missing venue link against existing title, author, DOI and exact edition before submitting any additional manuscript. A missing link is not evidence a deposit does not exist. For new alphaXiv submissions, obtain any required author attestations and choose the appropriate track. Retain related-edition labels and outstanding requirements rather than promoting them to verified identity or publication.
