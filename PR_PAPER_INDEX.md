@@ -1,5 +1,7 @@
 # Pull requests and paper provenance
 
+[Current alphaXiv and Zenodo venue inventory with matching titles and gap register](VENUE_COVERAGE.md) · [Verified publication receipt batch](PUBLICATION_RECEIPTS.md). Use these for newer venue links without rewriting historical PR states. Closed/merged PRs are indexed rather than edited.
+
 Historical snapshot: all 353 catalogue records plus seven research PRs #6–12. The December 25 addendum below refreshes the public archive PR identities, adds the merged organization PR #13, and links the 19 new publications. The machine-readable concept catalog contains the union. Historical states are the 24 Dec snapshot; the current archive PR heads are pinned as retrieved on 25 Dec. This is not a live status refresh of 353 remote PRs. A **metadata backlink** means the paper's stored metadata explicitly names the PR, not necessarily that it proves its claim. **Related reading** is an editorial association; never infer paper identity, proof status or acceptance from it. **Pinned source** links were resolved from the branch Git tree. Private source PR links may require access; private content is not republished. Missing exact links remain visible as gaps.
 
 ## collatz
