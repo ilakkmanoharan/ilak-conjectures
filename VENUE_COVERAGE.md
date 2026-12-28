@@ -193,3 +193,7 @@ The following catalogue entries need title/edition reconciliation and/or a missi
 ## Next steps
 
 Deduplicate by exact version, DOI, author, manuscript/PDF, and checksum. Verify publication-rights and required author attestations, AI disclosure and scientific scope. Review existing drafts first, preserve public sources and historic proof evidence, skip duplicate deposits, and confirm every live public-page receipt before recording new publications. No PR merge or new kernel verification is asserted here.
+
+## New record since initial dashboard audit
+
+Published and explicitly verified Open on 2026-12-27: **Exact Future-Minimum Cells, Density-Height Equivalence, and Eight-Expansion Cycle Exclusion** — [Zenodo](https://zenodo.org/records/25641728) · [DOI](https://doi.org/10.5281/zenodo.25641728). Initial observed dashboard totals above predate this publication; at least 94 open published Zenodo entries are now established from this audit, subject to later account changes. alphaXiv pending. See [checksum receipt](PUBLICATION_RECEIPTS.md).
