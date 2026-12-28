@@ -69,3 +69,14 @@ This receipt covers six publications, not the complete research archive. The wid
 - [Public source PDF](https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/gfgcf-2026-12-25/research/gfgcf-s7lmahijk-20261225/GFG10PR7S7LMAHIJK_Future_Minimum_Density.pdf) matched exact downloaded Git blob 4da9ed85db47cfaec379c254100c391a0faa3580; PDF MD5 e41f7cfb9ce438e88149f1ea5c7df39a (436,122 bytes). Source ZIP MD5 66e95a0c6e14b8c49c9469d6b9cadfa9 (389,830 bytes); all 25 SHA256SUMS entries verified, embedded PDF exact match. Source packet contains manuscript, code, evidence, tests and manifest; not a raw conversation archive.
 - [Research PR](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/48) · [Original CI](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51851971389). Seven restricted Lean declarations and six original regression tests are reported in the paper, not rerun during this publication task. Universal convergence remains open.
 - alphaXiv: publication pending; no public alphaXiv receipt for this title was observed in the account audit.
+
+## Additional Zenodo publication — 2026-12-27 (second GFG manuscript)
+
+**Productive Record-Cell Graphs, Joint Congruence Obstructions, and Ten-Expansion Cycle Exclusion** (GFG-10P-R7-S7-L-M-A-H-I-J-K-L)
+
+- Zenodo: https://zenodo.org/records/25642477
+- DOI: https://doi.org/10.5281/zenodo.25642477
+- License: CC BY 4.0; v1.0; public Open preprint; ORCID 0009-0008-8073-5416.
+- [Public source PDF](https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/gfgcf-2026-12-25/research/gfgcf-s7lmahijkl-20261225/GFG10PR7S7LMAHIJKL_Productive_Record_Cells.pdf) matched downloaded Git blob defdd68e67bff0382f9862fcab48a71094a4ba1f; PDF MD5 6a76ca276df143bf9592c44363608ffa (318,304 bytes). Source ZIP MD5 df31e717fe43fc31cf164f43e684ecc6 (324,672 bytes); all 37 SHA256SUMS entries verified, embedded PDF exact match.
+- [Research PR](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/48) · [Original verification CI](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51857443661). Conditional real-log transfer, exact finite cycle covers and restricted formalizations. No unrestricted convergence or K-L4 proof claimed; no new proof run during this publication task.
+- alphaXiv: pending; no public alphaXiv receipt observed for this title.
