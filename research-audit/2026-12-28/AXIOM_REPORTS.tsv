@@ -1,0 +1,263 @@
+pr	report_path	report_blob	declaration	archived_axioms	evidence_type
+85	theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/evidence/HISTORICAL_LEAN_AUDIT.json	fe9a05a9b7b196c28bbf2a57055ac9746ecbc4b8	LemmaPilot.ActionBudget.two_sided_positive	none	historical selected declaration; source blob matches
+85	theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/evidence/HISTORICAL_LEAN_AUDIT.json	fe9a05a9b7b196c28bbf2a57055ac9746ecbc4b8	LemmaPilot.ActionBudget.two_sided_budget	propext	historical selected declaration; source blob matches
+85	theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/evidence/HISTORICAL_LEAN_AUDIT.json	fe9a05a9b7b196c28bbf2a57055ac9746ecbc4b8	LemmaPilot.ActionBudget.coarse_fine_energy	none	historical selected declaration; source blob matches
+85	theory/YM-THEORY-01/research-areas/04-spectral-assembly/lemmas/YM-53B6F/packet/evidence/HISTORICAL_LEAN_AUDIT.json	fe9a05a9b7b196c28bbf2a57055ac9746ecbc4b8	LemmaPilot.ActionBudget.strict_physical_budget	propext, Quot.sound	historical selected declaration; source blob matches
+84	theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B/packet/evidence/HISTORICAL_LEAN_AUDIT.json	8ed6f86081902f173e053aa60d8d9db00edf4ffb	LemmaPilot.WeakCoupling.quadratic_pivot	propext, Quot.sound	historical selected declaration; source blob matches
+84	theory/YM-THEORY-01/research-areas/03-neutral-sector/lemmas/YM-53B4B/packet/evidence/HISTORICAL_LEAN_AUDIT.json	8ed6f86081902f173e053aa60d8d9db00edf4ffb	LemmaPilot.WeakCoupling.combined_slack	propext, Quot.sound	historical selected declaration; source blob matches
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.left_right_product	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.right_left_product	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.disjoint_commutator	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.tensor_unitary	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.left_unitary	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.right_observable_fixed	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.unitary_product	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.unitary_pow	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.gram_preserved	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.gram_real_probability	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.probability_preserved	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.compose_support	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.power_support	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.nonzero_amplitude_walk	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.circuit_unitary	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.circuit_support	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.circuit_probability	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.walk_concat	propext	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.walk_single	none	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.walk_reverse	propext	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.distance_attained	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.distance_le_walk	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.distance_zero_iff	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.distance_symmetric	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.distance_triangle	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.outside_distance_zero	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.permGate_unitary	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.permGate_mul_apply	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.swap_respects	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.walk_realized	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.minimum_arrival	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.arrival_iff_walk	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.remote_expectation_fixed	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.arrival_exists	propext, Classical.choice, Quot.sound	archived-output-text
+82	research/UQSD-01.03/evidence/lean.log	14bca7a16ea03393f26918e6a3f0611fe8d7c152	UQSD.operational_distance_eq	propext, Classical.choice, Quot.sound	archived-output-text
+81	research/ym-wilson-w6-20261228/W6-54/evidence/lean-audit.log	0eff864cd0e54ac1aef88489fb98f55dfe1d5a78	W654.high_energy_budget	propext, Quot.sound	archived-output-text
+81	research/ym-wilson-w6-20261228/W6-54/evidence/lean-audit.log	0eff864cd0e54ac1aef88489fb98f55dfe1d5a78	W654.low_mass_budget	propext, Quot.sound	archived-output-text
+81	research/ym-wilson-w6-20261228/W6-54/evidence/lean-audit.log	0eff864cd0e54ac1aef88489fb98f55dfe1d5a78	W654.probe_remainder	propext, Quot.sound	archived-output-text
+80	research/ym-wilson-w6-20261228/W6-E1/evidence/lean-audit.log	4fd2877ea6e425e2d2e702662daacc00d3886619	W6E1.absorb_budget	propext	archived-output-text
+80	research/ym-wilson-w6-20261228/W6-E1/evidence/lean-audit.log	4fd2877ea6e425e2d2e702662daacc00d3886619	W6E1.weighted_first	none	archived-output-text
+80	research/ym-wilson-w6-20261228/W6-E1/evidence/lean-audit.log	4fd2877ea6e425e2d2e702662daacc00d3886619	W6E1.weighted_second	none	archived-output-text
+79	research/ym-wilson-w6-20261228/W6-55/evidence/lean-audit.log	600f00abfb23991dac895179d0ba34ce3d34029c	W655.accumulation	propext, Quot.sound	archived-output-text
+79	research/ym-wilson-w6-20261228/W6-55/evidence/lean-audit.log	600f00abfb23991dac895179d0ba34ce3d34029c	W655.scaled_accumulation	propext	archived-output-text
+79	research/ym-wilson-w6-20261228/W6-55/evidence/lean-audit.log	600f00abfb23991dac895179d0ba34ce3d34029c	W655.two_link_error	none	archived-output-text
+78	research/ym-wilson-w6-20261228/W6-D1/evidence/lean-audit.log	cda82bf669d41bbc40d246cb2700d0c4080480c3	W6D1.prod_cap	propext, Quot.sound	archived-output-text
+78	research/ym-wilson-w6-20261228/W6-D1/evidence/lean-audit.log	cda82bf669d41bbc40d246cb2700d0c4080480c3	W6D1.selected_product_cap	propext, Quot.sound	archived-output-text
+78	research/ym-wilson-w6-20261228/W6-D1/evidence/lean-audit.log	cda82bf669d41bbc40d246cb2700d0c4080480c3	W6D1.two_stage_budget	none	archived-output-text
+61	research/UQSD-12/evidence/lean.log	2895d6ce2acf5313fede5a6d79d482c7b6fc0c67	UQSD12.matched_common_drift	propext, Quot.sound	archived-output-text
+61	research/UQSD-12/evidence/lean.log	2895d6ce2acf5313fede5a6d79d482c7b6fc0c67	UQSD12.differential_bias	propext, Quot.sound	archived-output-text
+60	research/UQSD-08/evidence/lean.log	93bb2990e661cf17cfc75b4ab6baac987cbcdbb5	UQSD08.stencil_even	propext, Quot.sound	archived-output-text
+60	research/UQSD-08/evidence/lean.log	93bb2990e661cf17cfc75b4ab6baac987cbcdbb5	UQSD08.odd_cancel	propext, Quot.sound	archived-output-text
+58	research/UQSD-04/evidence/lean.log	f9aab3feee4618a21e2da0edf9e60ec51b04b7b2	UQSD04.orthogonal_record_cross_zero	propext	archived-output-text
+58	research/UQSD-04/evidence/lean.log	f9aab3feee4618a21e2da0edf9e60ec51b04b7b2	UQSD04.identical_record_cross	propext	archived-output-text
+59	research/UQSD-03/evidence/lean.log	d49a66e0aaf2829825ea4d182aced84ae011a52e	UQSD03.antisymmetric_dark_mode	propext, Quot.sound	archived-output-text
+59	research/UQSD-03/evidence/lean.log	d49a66e0aaf2829825ea4d182aced84ae011a52e	UQSD03.mode_nonzero	none	archived-output-text
+57	research/UQSD-02/evidence/lean.log	8533b4910017d7a278b6b5fd3fb23e5f991b603e	UQSD02.local_agreement	propext	archived-output-text
+57	research/UQSD-02/evidence/lean.log	8533b4910017d7a278b6b5fd3fb23e5f991b603e	UQSD02.zero_outside_cone	propext, Quot.sound	archived-output-text
+56	research/UQSD-06/evidence/lean.log	81d35d3c9568dc6bd4982bf7ed3d54a6949a9d40	UQSD06.constant_mode	propext, Quot.sound	archived-output-text
+56	research/UQSD-06/evidence/lean.log	81d35d3c9568dc6bd4982bf7ed3d54a6949a9d40	UQSD06.affine_mode	propext, Quot.sound	archived-output-text
+55	research/UQSD-10/evidence/lean.log	5853e39cf2836d180e5e146820794e1a279f8261	UQSD10.cube_bianchi	propext, Quot.sound	archived-output-text
+54	research/UQSD-09/evidence/lean.log	0ac38756e26fe8c1b9fdfd80182e244c3fd16827	UQSD09.plaquette_gauge_invariant	propext, Quot.sound	archived-output-text
+54	research/UQSD-09/evidence/lean.log	0ac38756e26fe8c1b9fdfd80182e244c3fd16827	UQSD09.pure_gauge_flat	propext, Quot.sound	archived-output-text
+53	research/UQSD-11/evidence/lean.log	cb91e3e5efa7900dda8bd9be38ec93b64ba5ed96	UQSD11.record_involutive	none	archived-output-text
+53	research/UQSD-11/evidence/lean.log	cb91e3e5efa7900dda8bd9be38ec93b64ba5ed96	UQSD11.blank_record	none	archived-output-text
+52	research/UQSD-01/evidence/lean.log	5d3bd73e25f62485e670e3090c1af4bcad3f52b2	UQSD01.disjoint_updates_commute	propext, Quot.sound	archived-output-text
+50	research/UQSD-05/evidence/lean.log	d6401bde94726644003ecbc3b456b2537aa8ecab	UQSD05.momentum_balance	propext, Quot.sound	archived-output-text
+50	research/UQSD-05/evidence/lean.log	d6401bde94726644003ecbc3b456b2537aa8ecab	UQSD05.detection_need_not_stop	none	archived-output-text
+49	research/UQSD-07/evidence/lean.log	9631135e8d9e3cee3719bd42539a8ecc2748e0de	UQSD07.nonnegative	propext, Quot.sound	archived-output-text
+49	research/UQSD-07/evidence/lean.log	9631135e8d9e3cee3719bd42539a8ecc2748e0de	UQSD07.symmetric	propext, Quot.sound	archived-output-text
+49	research/UQSD-07/evidence/lean.log	9631135e8d9e3cee3719bd42539a8ecc2748e0de	UQSD07.separates	propext, Classical.choice, Quot.sound	archived-output-text
+49	research/UQSD-07/evidence/lean.log	9631135e8d9e3cee3719bd42539a8ecc2748e0de	UQSD07.triangle	propext, Quot.sound	archived-output-text
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Charged.floorResidual	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Charged.floorSum	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Charged.exponentBudget	propext, Classical.choice, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Charged.twoEdgePhase	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Charged.physicalCertificate	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Influence.fourDimensionalIncidence	none	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Influence.incidenceSum	none	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Influence.scaledDobrushin	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Influence.randomScanStep	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Influence.tensorizationRearrange	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Entropy.plaquetteCount	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Entropy.orientationBudget	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Entropy.firstMomentBudget	none	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Entropy.momentDomination	none	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Entropy.centeredBudget	propext, Classical.choice, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Reconstruction.nullPreserved	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Reconstruction.continuityResidual	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Reconstruction.bandContradiction	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Reconstruction.zeroContraction	propext, Quot.sound	archived-report-quotation
+32	research/ym-wilson-actual-20261227/LEAN_AUDIT.md	b91e7ac04dc9cf418e950854cca38b4f307f177a	YMActual.Reconstruction.rotationObstruction	none	archived-report-quotation
+28	new-conjectures-catelog/verification/CCGV-core-2026-12-27/LEAN_AUDIT.txt	92950f76488bb5cdf8050c8b442aa9c372178bb4	CCGVCore.scaled_radial_recurrence	propext, Quot.sound	archived-output-text
+28	new-conjectures-catelog/verification/CCGV-core-2026-12-27/LEAN_AUDIT.txt	92950f76488bb5cdf8050c8b442aa9c372178bb4	CCGVCore.scaled_radial_bound	propext, Quot.sound	archived-output-text
+28	new-conjectures-catelog/verification/CCGV-core-2026-12-27/LEAN_AUDIT.txt	92950f76488bb5cdf8050c8b442aa9c372178bb4	CCGVCore.radial_scale_commutes	propext, Quot.sound	archived-output-text
+21	research/CCGV-07B/LEAN_AUDIT.md	b4abedba848eb1ce2a13739b1dab5e665e02cc22	CCGV07B.shear_phase_step	propext, Quot.sound	archived-report-quotation
+21	research/CCGV-07B/LEAN_AUDIT.md	b4abedba848eb1ce2a13739b1dab5e665e02cc22	CCGV07B.shear_crosses_zero	propext, Quot.sound	archived-report-quotation
+20	research/CCGV-12B/LEAN_AUDIT.md	25a6875c60ad5958bfd92b4fae3987454359fbf7	CCGV12B.shift_degeneracy	propext, Quot.sound	archived-report-quotation
+20	research/CCGV-12B/LEAN_AUDIT.md	25a6875c60ad5958bfd92b4fae3987454359fbf7	CCGV12B.distinct_pairs_same_sum	propext, Classical.choice, Quot.sound	archived-report-quotation
+19	research/CCGV-08B/LEAN_AUDIT.md	2c19fed3b323221e8f421e4c2c1ed3fc9305f83d	CCGV08B.moment_nonidentifiable	propext, Quot.sound	archived-report-quotation
+19	research/CCGV-08B/LEAN_AUDIT.md	2c19fed3b323221e8f421e4c2c1ed3fc9305f83d	CCGV08B.disjoint_count_additivity	propext, Quot.sound	archived-report-quotation
+18	research/CCGV-11B/LEAN_AUDIT.md	324065746e29d12088ee4ac80286114ba106afc3	CCGV11B.two_flux_capture	propext, Classical.choice, Quot.sound	archived-report-quotation
+18	research/CCGV-11B/LEAN_AUDIT.md	324065746e29d12088ee4ac80286114ba106afc3	CCGV11B.lower_flux_capture	propext, Quot.sound	archived-report-quotation
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_append	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_perm	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_pos	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_pow	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_scale	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_cross	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.ratio_step	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.sorted_harmonic	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.sorted_strict_of_nodup	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.distinct_harmonic	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.local_cube_offset	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.local_cube	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.distinct_cube_correction	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.odds_succ	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.twice_step	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.orbit_product	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.odd_list_bound	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.odd_list_nodup	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.odd_count_le	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prefix_cube_bound	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.cube_escape_exclusion	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.escape_from_drift	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.prod_odd_strict	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.cycle_gap	propext, Classical.choice, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.cycle_cube_balance	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.cycle_minimum_cap_core	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.cycle_minimum_cap	propext, Classical.choice, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.clearB_correct	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.prefixB_correct	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.exact_prefix_32	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.lower_prefix_32	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.half_bound	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.fall_bound	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.odd_seed_extended_survival	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.all_odd_linear_lower	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.orbit_add	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.step_pos	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.orbit_pos	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.survive_iff_not_clear	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.repeat_persists	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.nodup_subset_length	propext, Classical.choice, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.interval_injective_bound	propext, Classical.choice, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.finite_window_trichotomy	propext, Classical.choice, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.conditional_prefix_bound	propext, Classical.choice, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.descent_implies_collatz	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.odd_step	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.odd_prefix	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD17.odd_seed_survives	propext, Quot.sound	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.orbit_eq	propext	sanitized-historical-report
+83	research/CSAD-18/LEAN_AUDIT.md	e5dea841ba3821ac4e1d99d38edf6089efe5f02d	CSAD18.drift_and_no_repeat_clear	propext, Classical.choice, Quot.sound	sanitized-historical-report
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.cone_invariance	propext, Classical.choice, Quot.sound	archived-report-quotation
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.fourth_power_injective	propext, Classical.choice, Quot.sound	archived-report-quotation
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.stencil_quadratic	propext, Classical.choice, Quot.sound	archived-report-quotation
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.stencil_error	propext, Classical.choice, Quot.sound	archived-report-quotation
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.volume_scale	propext, Classical.choice, Quot.sound	archived-report-quotation
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.curvature_numerator_difference	propext, Classical.choice, Quot.sound	archived-report-quotation
+77	theory/CSBAD-03E/LEAN_AUDIT.md	b03f1795c71fdfef129c201ed63812fd49598dbb	CSBAD03E.curvature_scale	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.on_shell_conservation	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.identifiable	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.confounded	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.projected_model	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.bounded_interval	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.budget_add	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.robust_upper	propext, Classical.choice, Quot.sound	archived-report-quotation
+76	theory/CSBAD-07E/LEAN_AUDIT.md	2c6d2f6a5cbd2d7033a93383d72f846f698ff958	CSBAD07E.standardized_sensitivity	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.rotated_norm	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.output_trace	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.two_branch_complete_loss	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.kraus_completeness	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.fidelity_bounds	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.fidelity_monotone	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.recovery_lower_bound	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.exact_recovery_requires_full_access	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.perfect_correlation_example	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.mixture_bound	propext, Classical.choice, Quot.sound	archived-report-quotation
+75	theory/CSBAD-04E/LEAN_AUDIT.md	25a5d9dc3d8e050bb9592aa591f603f21e0d962b	CSBAD04E.two_step_memory_revival	propext, Classical.choice, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.clearB_correct	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.prefixB_correct	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.exact_prefix_32	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.lower_prefix_32	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.half_bound	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.fall_bound	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.odd_seed_extended_survival	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.all_odd_linear_lower	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.orbit_add	propext	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.step_pos	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.orbit_pos	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.survive_iff_not_clear	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.repeat_persists	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.nodup_subset_length	propext, Classical.choice, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.interval_injective_bound	propext, Classical.choice, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.finite_window_trichotomy	propext, Classical.choice, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.conditional_prefix_bound	propext, Classical.choice, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.descent_implies_collatz	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.odd_step	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.odd_prefix	propext, Quot.sound	archived-report-quotation
+71	research/CSAD-17/LEAN_AUDIT.md	648b0a032f27d3e6eabeab303bfb0e07e764a1a7	CSAD17.odd_seed_survives	propext, Quot.sound	archived-report-quotation
+70	research/ym-wilson-w5-20261228/W5-D1/LEAN_AUDIT.md	292eae365e8dc95854762c7633de2294c4ca4261	YMW5.D1.mul_budget	propext, Quot.sound	archived-report-quotation
+70	research/ym-wilson-w5-20261228/W5-D1/LEAN_AUDIT.md	292eae365e8dc95854762c7633de2294c4ca4261	YMW5.D1.tail_budget	propext, Quot.sound	archived-report-quotation
+70	research/ym-wilson-w5-20261228/W5-D1/LEAN_AUDIT.md	292eae365e8dc95854762c7633de2294c4ca4261	YMW5.D1.loss_budget	propext, Quot.sound	archived-report-quotation
+69	research/ym-wilson-w5-20261228/W5-55/LEAN_AUDIT.md	e2ab8f33a62e8f119a28895ded3f8f92da431a5b	YMW5.S55.degree_budget	propext, Quot.sound	archived-report-quotation
+69	research/ym-wilson-w5-20261228/W5-55/LEAN_AUDIT.md	e2ab8f33a62e8f119a28895ded3f8f92da431a5b	YMW5.S55.equal_radius_anisotropy	none	archived-report-quotation
+69	research/ym-wilson-w5-20261228/W5-55/LEAN_AUDIT.md	e2ab8f33a62e8f119a28895ded3f8f92da431a5b	YMW5.S55.error_budget	propext, Quot.sound	archived-report-quotation
+68	research/ym-wilson-w5-20261228/W5-E1/LEAN_AUDIT.md	804b2b0a6780dd10a072c21e7e02fe0857b8522d	YMW5.E1.weighted_rows	propext, Quot.sound	archived-report-quotation
+68	research/ym-wilson-w5-20261228/W5-E1/LEAN_AUDIT.md	804b2b0a6780dd10a072c21e7e02fe0857b8522d	YMW5.E1.energy_budget	propext, Quot.sound	archived-report-quotation
+68	research/ym-wilson-w5-20261228/W5-E1/LEAN_AUDIT.md	804b2b0a6780dd10a072c21e7e02fe0857b8522d	YMW5.E1.diagonal_obstruction	none	archived-report-quotation
+67	research/ym-wilson-w5-20261228/W5-54/LEAN_AUDIT.md	a17bdcf4825f51eb92937c7480cd99ef1f681854	YMW5.S54.scaled_filter_energy	none	archived-report-quotation
+67	research/ym-wilson-w5-20261228/W5-54/LEAN_AUDIT.md	a17bdcf4825f51eb92937c7480cd99ef1f681854	YMW5.S54.band_budget	propext, Quot.sound	archived-report-quotation
+67	research/ym-wilson-w5-20261228/W5-54/LEAN_AUDIT.md	a17bdcf4825f51eb92937c7480cd99ef1f681854	YMW5.S54.resampling_numerator	none	archived-report-quotation
+61	research/UQSD-12/LEAN_AUDIT.md	44fdc9405d375653704eadd674138e7b01fc683b	UQSD12.matched_common_drift	propext, Quot.sound	archived-report-quotation
+61	research/UQSD-12/LEAN_AUDIT.md	44fdc9405d375653704eadd674138e7b01fc683b	UQSD12.differential_bias	propext, Quot.sound	archived-report-quotation
+60	research/UQSD-08/LEAN_AUDIT.md	8664cc5ba27899cad30bc7273c9e3e4d737af32c	UQSD08.stencil_even	propext, Quot.sound	archived-report-quotation
+60	research/UQSD-08/LEAN_AUDIT.md	8664cc5ba27899cad30bc7273c9e3e4d737af32c	UQSD08.odd_cancel	propext, Quot.sound	archived-report-quotation
+58	research/UQSD-04/LEAN_AUDIT.md	801c899b98498930bd567940070efa90df2d0d0b	UQSD04.orthogonal_record_cross_zero	propext	archived-report-quotation
+58	research/UQSD-04/LEAN_AUDIT.md	801c899b98498930bd567940070efa90df2d0d0b	UQSD04.identical_record_cross	propext	archived-report-quotation
+59	research/UQSD-03/LEAN_AUDIT.md	a13db49b09708aab0062a2068766b62e0f45a403	UQSD03.antisymmetric_dark_mode	propext, Quot.sound	archived-report-quotation
+59	research/UQSD-03/LEAN_AUDIT.md	a13db49b09708aab0062a2068766b62e0f45a403	UQSD03.mode_nonzero	none	archived-report-quotation
+57	research/UQSD-02/LEAN_AUDIT.md	f6a2a96975e547a08daa7ec732a7dec64b0cf748	UQSD02.local_agreement	propext	archived-report-quotation
+57	research/UQSD-02/LEAN_AUDIT.md	f6a2a96975e547a08daa7ec732a7dec64b0cf748	UQSD02.zero_outside_cone	propext, Quot.sound	archived-report-quotation
+56	research/UQSD-06/LEAN_AUDIT.md	82dc06f81ab5ebfa62fd60ca30d75919c92ae530	UQSD06.constant_mode	propext, Quot.sound	archived-report-quotation
+56	research/UQSD-06/LEAN_AUDIT.md	82dc06f81ab5ebfa62fd60ca30d75919c92ae530	UQSD06.affine_mode	propext, Quot.sound	archived-report-quotation
+55	research/UQSD-10/LEAN_AUDIT.md	bc37119eb0078fc4e3c3b38bd99913b314072358	UQSD10.cube_bianchi	propext, Quot.sound	archived-report-quotation
+54	research/UQSD-09/LEAN_AUDIT.md	e4ba7269dc3d4eea919c82e4e31a9825f6a861a2	UQSD09.plaquette_gauge_invariant	propext, Quot.sound	archived-report-quotation
+54	research/UQSD-09/LEAN_AUDIT.md	e4ba7269dc3d4eea919c82e4e31a9825f6a861a2	UQSD09.pure_gauge_flat	propext, Quot.sound	archived-report-quotation
+53	research/UQSD-11/LEAN_AUDIT.md	0abdb2cb78a65b17ede7c9686e5951bd5751078b	UQSD11.record_involutive	none	archived-report-quotation
+53	research/UQSD-11/LEAN_AUDIT.md	0abdb2cb78a65b17ede7c9686e5951bd5751078b	UQSD11.blank_record	none	archived-report-quotation
+52	research/UQSD-01/LEAN_AUDIT.md	a248483ee10ed2c3fb9b103edcb6bda5a8ed3c9b	UQSD01.disjoint_updates_commute	propext, Quot.sound	archived-report-quotation
+50	research/UQSD-05/LEAN_AUDIT.md	bb448002169d664d71d34f8462de214f09530480	UQSD05.momentum_balance	propext, Quot.sound	archived-report-quotation
+50	research/UQSD-05/LEAN_AUDIT.md	bb448002169d664d71d34f8462de214f09530480	UQSD05.detection_need_not_stop	none	archived-report-quotation
+49	research/UQSD-07/LEAN_AUDIT.md	bfbda80b67a413337825c3df5e90db82fc526b04	UQSD07.nonnegative	propext, Quot.sound	archived-report-quotation
+49	research/UQSD-07/LEAN_AUDIT.md	bfbda80b67a413337825c3df5e90db82fc526b04	UQSD07.symmetric	propext, Quot.sound	archived-report-quotation
+49	research/UQSD-07/LEAN_AUDIT.md	bfbda80b67a413337825c3df5e90db82fc526b04	UQSD07.separates	propext, Classical.choice, Quot.sound	archived-report-quotation
+49	research/UQSD-07/LEAN_AUDIT.md	bfbda80b67a413337825c3df5e90db82fc526b04	UQSD07.triangle	propext, Quot.sound	archived-report-quotation
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.one_seed_le_moment	propext, Classical.choice, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.finite_window_moments_imply_collatz	propext, Classical.choice, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.moment_increment	propext, Classical.choice, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.finite_layer_cake	propext, Classical.choice, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.iter_add	propext	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.iter_pos	propext, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.persistent_trunc	propext, Classical.choice, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.rational_moment_excludes_persistent	propext, Classical.choice, Quot.sound	archived-output-text
+43	research/CSAD-12/lefttosolve/LEAN_AUDIT.txt	e94437a14a3a16ee68359b147989ffe92e3f6720	CSAD12.universal_moment_implies_collatz	propext, Classical.choice, Quot.sound	archived-output-text
+42	research/CSAD-11/lefttosolve/LEAN_AUDIT.txt	6476a26d6facd3981f57a4a450d0b3d6290cb85a	CSAD11.lane_index_iff	propext, Quot.sound	archived-output-text
+42	research/CSAD-11/lefttosolve/LEAN_AUDIT.txt	6476a26d6facd3981f57a4a450d0b3d6290cb85a	CSAD11.empty_lane	propext, Quot.sound	archived-output-text
+42	research/CSAD-11/lefttosolve/LEAN_AUDIT.txt	6476a26d6facd3981f57a4a450d0b3d6290cb85a	CSAD11.cap_iff	propext, Quot.sound	archived-output-text
+42	research/CSAD-11/lefttosolve/LEAN_AUDIT.txt	6476a26d6facd3981f57a4a450d0b3d6290cb85a	CSAD11.excluded_lift	propext, Quot.sound	archived-output-text
+42	research/CSAD-11/lefttosolve/LEAN_AUDIT.txt	6476a26d6facd3981f57a4a450d0b3d6290cb85a	CSAD11.lane_index_bound	propext, Quot.sound	archived-output-text
+42	research/CSAD-11/lefttosolve/LEAN_AUDIT.txt	6476a26d6facd3981f57a4a450d0b3d6290cb85a	CSAD11.inherited_cap	propext	archived-output-text
+41	research/CSAD-08/lefttosolve/LEAN_AUDIT.txt	9dd114451481d37ef2e9926e49d262a3185f7368	CSAD08.split_removed	propext, Quot.sound	archived-output-text
+41	research/CSAD-08/lefttosolve/LEAN_AUDIT.txt	9dd114451481d37ef2e9926e49d262a3185f7368	CSAD08.telescoping	propext, Quot.sound	archived-output-text
+40	research/CSAD-05/lefttosolve/LEAN_AUDIT.txt	3e4e3744ee077210d6082f9b26538dec6e1fd72b	CSAD05.lane_duplicate	propext, Quot.sound	archived-output-text
+40	research/CSAD-05/lefttosolve/LEAN_AUDIT.txt	3e4e3744ee077210d6082f9b26538dec6e1fd72b	CSAD05.doubled_step	propext, Quot.sound	archived-output-text
+40	research/CSAD-05/lefttosolve/LEAN_AUDIT.txt	3e4e3744ee077210d6082f9b26538dec6e1fd72b	CSAD05.orbit_affine	propext, Quot.sound	archived-output-text
+40	research/CSAD-05/lefttosolve/LEAN_AUDIT.txt	3e4e3744ee077210d6082f9b26538dec6e1fd72b	CSAD05.scaled_survival	propext, Quot.sound	archived-output-text
