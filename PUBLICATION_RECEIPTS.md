@@ -1,0 +1,56 @@
+# alphaXiv and Zenodo publication receipts
+
+**Ilakkuvaselvi Manoharan** · [ORCID 0009-0008-8073-5416](https://orcid.org/0009-0008-8073-5416)
+
+Receipt batch: 2026-12-27. These six alphaXiv AI Track preprint pages and related Zenodo records were opened and checked for public access in the publication workflow. All Zenodo records in this batch are public CC BY 4.0 deposits. The SAT alphaXiv submissions used non-exclusive hosting; RS-35 used CC BY 4.0. Record status is published preprint, not peer review, formal verification, or resolution of an open conjecture. Preserve original manuscript versions and licenses; do not create duplicate deposits merely to populate an index.
+
+## Parallel SAT Search with GPU Workers
+
+- alphaXiv: https://www.alphaxiv.org/abs/2612.parallel-sat-gpu-neural-guidance
+- Zenodo: https://zenodo.org/records/25700896
+- DOI: https://doi.org/10.5281/zenodo.25700896
+- SciLayer: https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers
+- Version/evidence: Exact SciLayer and Zenodo PDF match (MD5 fb0296b628370d60ce8514ab86db34a8).
+
+## Certified Clause Learning and Neural Ranking in SAT Search
+
+- alphaXiv: https://www.alphaxiv.org/abs/2612.certified-clause-learning-neural-sat
+- Zenodo: https://zenodo.org/records/25700918
+- DOI: https://doi.org/10.5281/zenodo.25700918
+- SciLayer: https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat
+- Version/evidence: Exact SciLayer and Zenodo PDF match (MD5 cf08376b20ff159b3ae69eef4c7e9152).
+
+## An Exact Neural Guided SAT Solver and Its Work Bounds
+
+- alphaXiv: https://www.alphaxiv.org/abs/2612.neural-guided-sat-solver-work-bounds
+- Zenodo: https://zenodo.org/records/25700932
+- DOI: https://doi.org/10.5281/zenodo.25700932
+- SciLayer: https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds
+- Version/evidence: Exact SciLayer and Zenodo PDF match (MD5 08a763883cfd2014d0ae1beed9b76a6e).
+
+## Residual Compression in SAT Search and the P versus NP Problem
+
+- alphaXiv: https://www.alphaxiv.org/abs/2612.sat-residual-compression-variable-ordering
+- Zenodo: https://zenodo.org/records/25585503
+- DOI: https://doi.org/10.5281/zenodo.25585503
+- SciLayer: https://sci-layer.vercel.app/articles/residual-compression-p-versus-np
+- Version/evidence: SciLayer v2 PDF matches Zenodo v1 PDF (MD5 6ffdf8bc4e5f62d479767c122937dc6b).
+
+## Recursive GPU Splitting for 3-SAT
+
+- alphaXiv: https://www.alphaxiv.org/abs/2612.recursive-gpu-splitting-3sat
+- Zenodo (related expanded edition): https://zenodo.org/records/25011967
+- DOI: https://doi.org/10.5281/zenodo.25011967
+- SciLayer: https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat
+- Version/evidence: Related longer-form Zenodo preprint; different PDF edition, not a file-identical duplicate. SciLayer MD5 046315075d14cbc3baf43cf29362b1b6; Zenodo MD5 44ba0676eea9cd05bcb755c5bafcdd48.
+
+## RS-35 — Null Tidal Budgets, Soft-Frequency Estimates and Obstructions to Cubic Bondi Radiation
+
+- alphaXiv: https://www.alphaxiv.org/abs/2612.null-tidal-budgets-cubic-bondi-radiation
+- Zenodo: https://zenodo.org/records/25638691
+- DOI: https://doi.org/10.5281/zenodo.25638691
+- Version/evidence: Matching research title and author; PDF byte identity was not checked. Conditional/restricted estimates; the fully coupled global stability and Bondi extraction problems remain open.
+
+## Scope and next audit
+
+This receipt covers six publications, not the complete research archive. The wider [Ilak Conjectures paper catalogue](https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/PAPERS.md) contains 114 SciLayer entries; later research packets may be indexed separately. Verify each missing venue link against existing title, author, DOI and exact edition before submitting any additional manuscript. A missing link is not evidence a deposit does not exist. For new alphaXiv submissions, obtain any required author attestations and choose the appropriate track. Retain related-edition labels and outstanding requirements rather than promoting them to verified identity or publication.
