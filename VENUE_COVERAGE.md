@@ -212,3 +212,10 @@ Second additional published and independently checked Open record: **Productive 
 - Computational Spacetime and Biological Agent Dynamics — [alphaXiv](https://www.alphaxiv.org/abs/2612.computational-spacetime-biological-dynamics) · [Zenodo](https://zenodo.org/records/25704476) (one parent and eight separate module PDFs). All three parent records are published CC BY 4.0. Live title, author, View Paper links, and license verified; no new proof run or peer-review claim. Previously pending alphaXiv and Zenodo statuses superseded.
 
 These additions do not establish complete catalogue coverage; the earlier inventory is historical and missing/related-edition rows require title/author/DOI/PDF reconciliation.
+
+
+## AR-E6-FORMAL and CIRAC — synchronized publication receipts (2026-12-27)
+
+- Exact Parity Cylinders and Mechanical-Word Complexity: A Kernel-Checked AR-E6 Supplement — [alphaXiv](https://www.alphaxiv.org/abs/2612.parity-cylinders-mechanical-word-complexity) · [Zenodo](https://zenodo.org/records/25703567) · [DOI](https://doi.org/10.5281/zenodo.25703567).
+- Irrational Rotations, Arithmetic Closure and Conditional Divergence Obstructions for Collatz — [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-irrational-rotations-arithmetic-closure) · [Zenodo](https://zenodo.org/records/25703590) · [DOI](https://doi.org/10.5281/zenodo.25703590).
+- Both published CC BY 4.0; live record and checksum verification established in the [same-day pinned research publication register](https://github.com/ilakkmanoharan/ilak-conjectures/blob/f46b6de5b7217477d52b35a657ff927fe4112b1b/research/AR-E6-FORMAL-CIRAC-2026-12-27-RECEIPTS.md). This reconciliation links those existing receipts, not a new proof or independent review. Unrestricted Collatz convergence remains open.
