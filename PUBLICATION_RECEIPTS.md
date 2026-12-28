@@ -97,3 +97,10 @@ This receipt covers six publications, not the complete research archive. The wid
 - [CSBAD-06_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-06_Research_Paper.pdf?download=1) — MD5 `15401a920f209c6d7af9023d8ba1eb67`.
 - [CSBAD-07_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-07_Research_Paper.pdf?download=1) — MD5 `42cf7ef251cb0008528dd6b3af0b62b8`.
 - [CSBAD-08_Research_Paper.pdf](https://zenodo.org/records/25704476/files/CSBAD-08_Research_Paper.pdf?download=1) — MD5 `fe513f19ba6d59a140cc316444ebe530`.
+
+
+## AR-E6-FORMAL and CIRAC — synchronized publication receipts (2026-12-27)
+
+- Exact Parity Cylinders and Mechanical-Word Complexity: A Kernel-Checked AR-E6 Supplement — [alphaXiv](https://www.alphaxiv.org/abs/2612.parity-cylinders-mechanical-word-complexity) · [Zenodo](https://zenodo.org/records/25703567) · [DOI](https://doi.org/10.5281/zenodo.25703567).
+- Irrational Rotations, Arithmetic Closure and Conditional Divergence Obstructions for Collatz — [alphaXiv](https://www.alphaxiv.org/abs/2612.collatz-irrational-rotations-arithmetic-closure) · [Zenodo](https://zenodo.org/records/25703590) · [DOI](https://doi.org/10.5281/zenodo.25703590).
+- Both published CC BY 4.0; live record and checksum verification established in the [same-day pinned research publication register](https://github.com/ilakkmanoharan/ilak-conjectures/blob/f46b6de5b7217477d52b35a657ff927fe4112b1b/research/AR-E6-FORMAL-CIRAC-2026-12-27-RECEIPTS.md). This reconciliation links those existing receipts, not a new proof or independent review. Unrestricted Collatz convergence remains open.
