@@ -58,3 +58,14 @@ Receipt batch: 2026-12-27. These six alphaXiv AI Track preprint pages and relate
 ## Scope and next audit
 
 This receipt covers six publications, not the complete research archive. The wider [Ilak Conjectures paper catalogue](https://github.com/ilakkmanoharan/ilak-conjectures/blob/main/PAPERS.md) contains 114 SciLayer entries; later research packets may be indexed separately. Verify each missing venue link against existing title, author, DOI and exact edition before submitting any additional manuscript. A missing link is not evidence a deposit does not exist. For new alphaXiv submissions, obtain any required author attestations and choose the appropriate track. Retain related-edition labels and outstanding requirements rather than promoting them to verified identity or publication.
+
+## Additional Zenodo publication — 2026-12-27
+
+**Exact Future-Minimum Cells, Density-Height Equivalence, and Eight-Expansion Cycle Exclusion** (GFG-10P-R7-S7-L-M-A-H-I-J-K)
+
+- Zenodo: https://zenodo.org/records/25641728
+- DOI: https://doi.org/10.5281/zenodo.25641728
+- License: CC BY 4.0; v1; public Open preprint; ORCID 0009-0008-8073-5416.
+- [Public source PDF](https://github.com/ilakkmanoharan/ilak-conjectures/blob/research/gfgcf-2026-12-25/research/gfgcf-s7lmahijk-20261225/GFG10PR7S7LMAHIJK_Future_Minimum_Density.pdf) matched exact downloaded Git blob 4da9ed85db47cfaec379c254100c391a0faa3580; PDF MD5 e41f7cfb9ce438e88149f1ea5c7df39a (436,122 bytes). Source ZIP MD5 66e95a0c6e14b8c49c9469d6b9cadfa9 (389,830 bytes); all 25 SHA256SUMS entries verified, embedded PDF exact match. Source packet contains manuscript, code, evidence, tests and manifest; not a raw conversation archive.
+- [Research PR](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/48) · [Original CI](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/actions/runs/51851971389). Seven restricted Lean declarations and six original regression tests are reported in the paper, not rerun during this publication task. Universal convergence remains open.
+- alphaXiv: publication pending; no public alphaXiv receipt for this title was observed in the account audit.
