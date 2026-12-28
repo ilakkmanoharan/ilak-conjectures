@@ -25,3 +25,24 @@ Author Ilakkuvaselvi Manoharan, ORCID 0009-0008-8073-5416; AI-assisted preprints
 
 ## Remaining mathematical obligations
 Full arbitrary-real floor/ceiling decoding, frequency and asymptotic formalization; actual balanced-cycle rotation construction and complete numerator identity; joint CIRAC rotation-residue obstruction and unrestricted cycle/divergence exclusion. No Collatz convergence proof. See both original immutable release directories and their status documents.
+
+## Direct publication and dependency-independent PR reconciliation — 2026-12-27 CT
+
+This section supersedes only the older SciLayer upload-only and owner-fork staging statuses, preserving historical receipts. AR-E6-FORMAL v0.2 and CIRAC v0.1 are separate papers.
+
+- AR-E6-FORMAL: https://sci-layer.vercel.app/articles/collatz-parity-cylinders-mechanical-word-complexity — live author byline and Published Preprint badge observed.
+- CIRAC: https://sci-layer.vercel.app/articles/collatz-irrational-rotations-arithmetic-closure — live author byline and Published Preprint badge observed.
+- Direct source and exact original PDFs committed to SciLayer production main at https://github.com/ilakkmanoharan/SciLayer/commit/5a776a4c841e1bae34973b501dcf22539e734859; GitHub Vercel check reported success: https://vercel.com/ilakkmanoharans-projects/sci-layer/BxHex4sBzKL3TvgpwpoXMu582Cs5. PDF blob SHAs `9424a2bf90d835916c814c88af04976c018561c1` and `cbd0e6f9bcd1fe11a51bd0ad25f875214562e873` match canonical GitHub sources. Public PDF link/download not independently verified; a formatting/download-link follow-up encountered concurrent main changes and was not pushed. No peer review claimed.
+- CCChallenge: original AR-E6 entry remains https://ccchallenge.org/#Manoharan2026-12-25p. CIRAC exact-title search returned 0 results; entered distinct DOI/title and submitted via Add Paper, but the service resurfaced similar author-key warning and did not create a verified record. Supplement remains blocked by earlier similar-key warning. Do not duplicate or bypass registration safeguards.
+
+### Owner-fork draft PRs created, commits pushed immediately
+- open-math-agents: https://github.com/ilakkmanoharan/open-math-agents/pull/35, draft stacked on `research/gfg-r7d-20261225`, head `25249a1a6129f70298d9997ba91797b1783d2341`; owner-side staging, not acceptance or actual upstream PR.
+- cslib-frontier: https://github.com/ilakkmanoharan/cslib-frontier/pull/12, draft stacked on `research/gfg-r7d-20261225`, head `35eb15a29ab634cf1ca6ba3a48526acdb5b581a7`; owner-side staging, not acceptance or actual upstream PR.
+- formal-conjectures: https://github.com/ilakkmanoharan/formal-conjectures/pull/8, draft stacked on `research/gfg-r7d-20261225`, head `53544600ad66d09bbc36d4a697fa11353d866ba2`; owner-side staging, not acceptance or actual upstream PR.
+- formal-papers-2026: https://github.com/ilakkmanoharan/formal-papers-2026/pull/10, draft stacked on `research/gfg-r7d-20261225`, head `f4f2718a1fc92a671974513d6897bee670aa8a6d`; owner-side staging, not acceptance or actual upstream PR.
+- mathlib4: https://github.com/ilakkmanoharan/mathlib4/pull/17, draft stacked on `research/gfg-r7d-20261225`, head `b8b0202f912223f33586cf03713be2208770290b`; owner-side staging, not acceptance or actual upstream PR.
+- TauCetiRoadmap: https://github.com/ilakkmanoharan/TauCetiRoadmap/pull/4, draft stacked on `research/gfg-r7d-20261225`, head `1a79c555e0ff7521a79f3570e533d433d76fcc2a`; owner-side staging, not acceptance or actual upstream PR.
+
+Formal Papers 2026 dedicated hosted standalone Lean 4.19.0 replay triggered: https://github.com/ilakkmanoharan/formal-papers-2026/actions/runs/52226962299 and https://github.com/ilakkmanoharan/formal-papers-2026/actions/runs/52226946009 ; at last observed check in progress. This is not whole-paper formalization or upstream inclusion. Actual upstream submission remains subject to exact target, scope, integration, contribution and review rules. arXiv independent review and Figshare duplicate-record review remain unresolved; no new submission claimed.
+
+Workflow directive recorded in primary AGENTS.md files and owner forks; immediate owner-side PR staging is required without waiting for parent merge, and SciLayer direct GitHub/Vercel route is mandatory, not portal submission. LemmaPilot and LemmaLib backup AGENTS.md source blob hashes matched primary policy changes; ilak-conjectures-backup policy copy not yet verified.
