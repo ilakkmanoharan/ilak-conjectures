@@ -2160,7 +2160,8 @@
       "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/21",
       "commit": "802a950e3759f6c8e1ac0ed56c5742b2354a4241",
       "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
-      "next": "Nonlinear Euler–Poisson and collisionless disk continuation"
+      "next": "Nonlinear Euler–Poisson and collisionless disk continuation",
+      "scilayer_upload_receipt": "https://sci-layer.vercel.app/submissions?submitted=ccgv-07b-self-consistent-local-euler-poisson-disk-waves-and-spiral-compression-my6ift25"
     },
     {
       "id": "CCGV-08B",
@@ -2175,7 +2176,8 @@
       "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/19",
       "commit": "fee1d89b375e8802225450656915371b3f7c8eb3",
       "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
-      "next": "Covariant conserved action and independent calibration"
+      "next": "Covariant conserved action and independent calibration",
+      "scilayer_upload_receipt": "https://sci-layer.vercel.app/submissions?submitted=ccgv-08b-operational-covariant-interaction-workloads-and-stress-energy-nonidentifiability-my6igfue"
     },
     {
       "id": "CCGV-11B",
@@ -2190,7 +2192,8 @@
       "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/18",
       "commit": "a806d9cc5249e6b6359eabd718827c29d3cbba54",
       "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
-      "next": "Compatible characteristic data and trapped-sphere existence"
+      "next": "Compatible characteristic data and trapped-sphere existence",
+      "scilayer_upload_receipt": "https://sci-layer.vercel.app/submissions?submitted=ccgv-11b-double-null-einstein-yang-mills-flux-thresholds-for-trapped-spheres-my6ih51x"
     },
     {
       "id": "CCGV-12B",
@@ -2205,7 +2208,8 @@
       "pr": "https://github.com/ilakkmanoharan/ilak-conjectures/pull/20",
       "commit": "8293f6c2c7a6d7a52f1cc5996de18fe39624953e",
       "lean_ci": "https://github.com/ilakkmanoharan/LemmaPilot/actions/runs/52190724176",
-      "next": "Raw strong-lens data, stellar kinematics and full comparison"
+      "next": "Raw strong-lens data, stellar kinematics and full comparison",
+      "scilayer_upload_receipt": "https://sci-layer.vercel.app/submissions?submitted=ccgv-12b-exploratory-joint-lensing-dynamics-comparison-with-15-slacs-galaxies-my6ihrlc"
     }
   ]
 }
