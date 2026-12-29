@@ -1,0 +1,25 @@
+name: LemmaPilot workflow offline smoke
+on:
+  push:
+    paths:
+      - 'research/workflow/**/*.py'
+      - 'research/workflow/examples/**'
+      - '.github/workflows/lemmapilot-workflow-smoke.yml'
+  pull_request:
+    paths:
+      - 'research/workflow/**/*.py'
+      - 'research/workflow/examples/**'
+      - '.github/workflows/lemmapilot-workflow-smoke.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Offline unit checks
+        run: python3 -m unittest discover -s research/workflow/tests -v
