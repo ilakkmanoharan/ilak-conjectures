@@ -25,8 +25,6 @@ Actual GitHub compare and encoded file readback, not inferred from PR links. E c
 | [#106](https://github.com/ilakkmanoharan/YangMillsResearch/pull/106) `7cddbe800aedea4b7e15d3b629acde970d8d6e09` | [#108](https://github.com/ilakkmanoharan/YangMillsResearch/pull/108) `ca7c249a9c5a10e64e8a621daf2927198c11e411` | ahead, behind 0, ahead 4; merge base `7cddbe800aedea4b7e15d3b629acde970d8d6e09` |
 | [#107](https://github.com/ilakkmanoharan/YangMillsResearch/pull/107) `732adaec49efcecfcdb9445a95b31b0d5dd8a35c` | [#108](https://github.com/ilakkmanoharan/YangMillsResearch/pull/108) `ca7c249a9c5a10e64e8a621daf2927198c11e411` | ahead, behind 0, ahead 3; merge base `732adaec49efcecfcdb9445a95b31b0d5dd8a35c` |
 | [#132](https://github.com/ilakkmanoharan/YangMillsResearch/pull/132) `a3fc95affc3134044e1fecc748d169bf39fd9a5a` | [#133](https://github.com/ilakkmanoharan/YangMillsResearch/pull/133) `58ba5c2b5060f627f0e88cd3c203dc37d6573bea` | diverged, behind 1, ahead 3; merge base `b02237722f6fa2b466d297b1fe4cb8eca48383eb` |
-| [#62](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/62) `a7583ce29f6e313bb0d94f479782004bf25754e2` | [#64](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/64) `5fd593f248c60f9b2bf35b0ac972d818165b7786` | ahead, behind 0, ahead 7; merge base `a7583ce29f6e313bb0d94f479782004bf25754e2` |
-| [#63](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/63) `dc83c39443f669c67dc60fd6f17e4fff770a5bc7` | [#64](https://github.com/ilakkmanoharan/FractalDynamicsAtlas/pull/64) `5fd593f248c60f9b2bf35b0ac972d818165b7786` | ahead, behind 0, ahead 5; merge base `dc83c39443f669c67dc60fd6f17e4fff770a5bc7` |
 
 | Component → parent | Artifact | Component blob | Parent blob | Result |
 |---|---|---|---|---|
