@@ -123,3 +123,6 @@ Recorded publication links (as cited by PR author; live indexing/acceptance not 
 - https://doi.org/10.5281/zenodo.25633577
 - https://sci-layer.vercel.app/submissions?submitted=recursive-einstein-scalar-geometry-constraint-analyticity-odd-amplitude-radiation-and-null-my34vws8
 
+## December 30 — exact research and venue delta (review pending)
+
+See [public catalogue reconciliation](research-audit/2026-12-30/README.md) for exact PR-to-manuscript/PDF links, source/test/declaration provenance and current scope. [W6 D/E receipts and blockers](research-audit/2026-12-30/W6_RECEIPT_RECONCILIATION.md) reconcile existing live SciLayer V1 and manual Scholar records without claiming independent indexing or formal acceptance; preserve [#110](https://github.com/ilakkmanoharan/ilak-conjectures/pull/110). [CSAD-18 v0.2 review proposal](research-audit/2026-12-30/csad18/REVIEW_PACKET.md) preserves existing canonical v0.1 and dated scoped Lean addendum. No new DOI, deposit, official delivery, peer review, or global theorem asserted. Existing [#86](https://github.com/ilakkmanoharan/ilak-conjectures/pull/86) remains a separate earlier review; retain historical material.
