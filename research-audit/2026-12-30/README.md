@@ -8,3 +8,7 @@ Read current main `dfeca7aa87d83812117f103325f41cdda09cac70` AGENTS/rules, centr
 - UPSAM finite marginal/coherence/Kraus results are models, no physical validation. W6 finite restrictions conditional; open actual interacting Wilson geometry/measure, continuum mass gap. The archive #94–109 candidate source receipts include unexecuted scalar files; a written `#print axioms` is not an executed verdict. Later scoped receipts do not prove global claims. Check exact source and declared hypotheses before promotion.
 
 Review: validate changes against existing #86/#110 append-only catalog text and resolve overlapping docs without losing either. All PR statuses are time-scoped. No external eligibility or acceptance inferred, no duplicate venue write, no personal attestation or paid action.
+
+## 31 December follow-up
+
+- [W6 preprint edition and RS31/32 DOI/source reconciliation](2026-12-31-RECEIPT-RECONCILIATION.md) and [59 exact named historical declaration rows](RS31_RS32_DECLARATIONS.tsv). Distinguishes existing publication edition from the later H13T-I review packet; two fresh synthetic/arithmetic reproductions, not a fresh Lean or scientific approval. No new external receipt.
