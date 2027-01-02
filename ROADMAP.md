@@ -18,3 +18,12 @@ Snapshot 2026-12-24. Private source project FractalDynamicsAtlas retains live is
 - [ ] Human review of TauCeti roadmap proposal and venue-specific submissions.
 
 Workflow: Backlog → In progress → Review → Verified/completed (only the stated deliverable). A checked reduction does not close its open premise. All universal cycle-entry conjectures and physical geometry hypotheses remain open.
+
+## Phase III — arithmetic exceptional-set exclusion (review)
+
+- [x] Coprime-six odd-input spacing, rational ninth-power correction bound and record-growth necessary criterion (paper proof; six supporting modular Lean lemmas compiled).
+- [x] Direct rank-exit scans of 10.9 million distinct map/seed combinations across all 61 rows; primitive shortcut cycle periods 1–10,000 excluded using finite certificate.
+- [ ] Independently audit analytic correction proof, formalize full telescoping/CM9 test, and prove a positive-integer restriction on record-time slope surplus.
+- [ ] Exclude longer non-target cycles and all divergent positive integers; universal entry remains open.
+
+[Research draft and code](research/arithmetic-exceptional-exclusion/README.md).
