@@ -1,0 +1,21 @@
+CSAD-18.R3.H3 public archive #97 at 79dbffc54037bd3e923e8f1903c5eec597266efc
+Observed 2026-12-30 Central; isolated local replay, no full period scan or 47-million seed replay, no Lean execution or official acceptance.
+Commands: git hash-object experiments/wheel.py tests/test_wheel.py; python3 -V; python3 -m unittest discover -s tests -v; sha256sum experiments/wheel.py tests/test_wheel.py
+First two output lines are exact Git blobs verified against archive file readback. Last two are SHA-256 file hashes.
+
+080cb9ea2889936efd12588aa995e6a4ef043aeb
+cfe27c618852afa372e5b236d841f3a22452ad89
+Python 3.12.16
+test_cap_monotone_and_scan (test_wheel.WheelTests.test_cap_monotone_and_scan) ... ok
+test_exact_product (test_wheel.WheelTests.test_exact_product) ... ok
+test_local_ninth_bound (test_wheel.WheelTests.test_local_ninth_bound) ... ok
+test_minimum_residues (test_wheel.WheelTests.test_minimum_residues) ... ok
+test_replay_small (test_wheel.WheelTests.test_replay_small) ... ok
+test_wheel_order (test_wheel.WheelTests.test_wheel_order) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.020s
+
+OK
+dcb2702224db55af8c3e99a8b80813f72c74ca281f8c662b89331606e0308f4f  experiments/wheel.py
+55dfbc3e97adf7f93af287504eb6edeb134a9c2b1ae327aaf10296547b13f09c  tests/test_wheel.py

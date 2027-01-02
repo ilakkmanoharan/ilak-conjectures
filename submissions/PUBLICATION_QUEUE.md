@@ -98,3 +98,7 @@ Snapshot 25 December 2026. This is a curated editorial queue, not a report of ne
 ## December 25 expanded receipt register
 
 19 new preprints have been archived; consult [the exact paper catalogue](../PAPERS.md#december-25-additions-gfgcf-and-yangmills) and [synchronization receipts](../SYNC_RECEIPTS.md) before preparing additional venue submissions. Check prior-version DOI, licensing, relevance, proof scope and duplicate status individually. No new external submission is asserted by this index update.
+
+## December 30 — exact research and venue delta (review pending)
+
+See [public catalogue reconciliation](../research-audit/2026-12-30/README.md) for exact PR-to-manuscript/PDF links, source/test/declaration provenance and current scope. [W6 D/E receipts and blockers](../research-audit/2026-12-30/W6_RECEIPT_RECONCILIATION.md) reconcile existing live SciLayer V1 and manual Scholar records without claiming independent indexing or formal acceptance; preserve [#110](https://github.com/ilakkmanoharan/ilak-conjectures/pull/110). [CSAD-18 v0.2 review proposal](../research-audit/2026-12-30/csad18/REVIEW_PACKET.md) preserves existing canonical v0.1 and dated scoped Lean addendum. No new DOI, deposit, official delivery, peer review, or global theorem asserted. Existing [#86](https://github.com/ilakkmanoharan/ilak-conjectures/pull/86) remains a separate earlier review; retain historical material.
